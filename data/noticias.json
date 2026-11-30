@@ -1,6 +1,22 @@
 {
   "itens": [
     {
+      "c": "Economia",
+      "d": "2026-11-30",
+      "f": "Investing.com",
+      "r": "Mercado acompanha a equipe de Trabuco, contas públicas, Caged, PIB do 3º trimestre na quarta e payroll americano na sexta.",
+      "t": "Último pregão de novembro abre com foco na transição da Fazenda e semana de PIB",
+      "u": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-trabuco-contas-publicas-e-semana-de-pib-e-payroll-2140053"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-11-30",
+      "f": "Startupi",
+      "r": "Após dólar cair 7% na semana, atenção vai para medidas fiscais e PIB do 3º trimestre, com consenso perto de -0,2%.",
+      "t": "Depois do efeito Trabuco, semana testa Brasília e o PIB",
+      "u": "https://startupi.com.br/depois-do-efeito-trabuco-a-semana-do-teste-de-realidade-em-brasilia-e-no-pib/"
+    },
+    {
       "c": "Câmbio",
       "d": "2026-11-27",
       "f": "BPMoney",
@@ -57,28 +73,12 @@
       "u": "https://br.investing.com/news/forex-news/dolar-despenca-apos-trabuco-aceitar-comando-do-ministerio-da-fazenda-2139183"
     },
     {
-      "c": "Economia",
-      "d": "2026-11-27",
-      "f": "InfoMoney",
-      "r": "Agenda do dia combina repercussão da escolha de Trabuco para a Fazenda com dados de emprego e o IGP-M de novembro.",
-      "t": "Sexta-feira tem Trabuco na Fazenda, desemprego e IGP-M no radar",
-      "u": "https://www.infomoney.com.br/mercados/trabuco-fazenda-desemprego-igp-m-agenda-27112026/"
-    },
-    {
       "c": "Algodão",
       "d": "2026-11-26",
       "f": "Aquidauana Notícias / Cepea",
       "r": "Indicador Cepea/Esalq chegou a R$ 4,2797/lp em 25/11, alta de 3,62% no mês; à vista, R$ 4,2675/lp.",
       "t": "Pluma segue firme no Brasil, apoiada no dólar e nas exportações",
       "u": "https://aquidauananoticias.com.br/?p=27845"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-11-26",
-      "f": "InfoMoney",
-      "r": "Lula discute PEC sobre despesas obrigatórias; Trump propõe tarifas a 14 parceiros, incluindo taxação sobre açúcar e aeronaves brasileiras.",
-      "t": "Governo prepara PEC para conter gastos e reage a novas tarifas dos EUA",
-      "u": "https://www.infomoney.com.br/mercados/ipca-15-debate-fiscal-feriado-eua-agenda-26112026/"
     }
   ]
 }
