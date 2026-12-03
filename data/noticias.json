@@ -1,36 +1,68 @@
 {
  "itens": [
   {
+   "c": "Algodão",
+   "d": "2026-12-03",
+   "f": "BBM",
+   "r": "Embarques do ano estimados em 3,453 milhões de t; produção revista para 4,287 milhões de t e julho-dezembro para 1,639 milhão de t.",
+   "t": "Anea eleva previsão de exportação de algodão do Brasil em 2026",
+   "u": "https://www.bbmbolsa.com.br/anea-eleva-estimativa-de-exportacao-de-algodao-no-ultimo-levantamento-de-2026/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-03",
+   "f": "Wisevoter",
+   "r": "Março/27 fechou a 88,50 ¢/lb na quarta (-4 pontos), após tocar 89,80, maior nível desde setembro; alta de 925 pontos em seis pregões.",
+   "t": "Algodão em NY recua levemente após seis altas seguidas",
+   "u": "https://wisevoter.com/world/2026/12/03/cotton-futures-snap-six-session-rally"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-03",
+   "f": "IstoÉ Dinheiro",
+   "r": "Às 9h09 o dólar comercial subia 0,51%, a R$ 5,616 na venda; na quarta fechou a R$ 5,5872.",
+   "t": "Dólar sobe para R$ 5,61 com exterior e transição na Fazenda",
+   "u": "https://istoedinheiro.com.br/dolar-hoje-03-12-2026-alta-transicao-fazenda"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-03",
+   "f": "TradeMap",
+   "r": "Dólar PTAX avançou 0,27% nesta quinta; euro PTAX encerrou a R$ 6,0696, praticamente sem variação.",
+   "t": "PTAX do dólar sobe a R$ 5,6065; euro fica estável",
+   "u": "https://trademap.com.br/noticias/news-8673955"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-02",
+   "f": "Agrolink / Imea",
+   "r": "Frete rodoviário até Santos ficou em R$ 0,28 por t-km de janeiro a novembro; diesel acumula alta de 12,72% em 2026.",
+   "t": "Frete da pluma em Mato Grosso sobe 17,42% no ano",
+   "u": "https://www.agrolink.com.br/noticias/frete-da-pluma-de-algodao-sobe-17-42--em-mato-grosso_521813.html"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-02",
+   "f": "InfoMoney",
+   "r": "Primeira queda desde 2021, puxada por serviços e investimento; agro cresceu 0,6% e indústria 1,0%. Selic segue em 13,75%.",
+   "t": "PIB cai 0,4% no 3º trimestre e acende alerta de recessão",
+   "u": "https://www.infomoney.com.br/economia/pib-terceiro-trimestre-2026-ibge-021226/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-01",
+   "f": "NX1 / Itaú BBA",
+   "r": "Itaú BBA vê produção de 4,4 milhões de t, mas demanda têxtil fraca limita alta da pluma; área em MT cresce 3,8%.",
+   "t": "Brasil pode exportar 3,5 milhões de t de algodão em 2026/27",
+   "u": "https://nx1.com.br/2026/12/01/algodao-2026-27-brasil-pode-exportar-35-milhoes-de-toneladas-mas-demanda-textil-limita-alta-da-pluma/"
+  },
+  {
    "c": "Economia",
    "d": "2026-11-30",
    "f": "IstoÉ Dinheiro",
    "r": "Mercado também elevou o IPCA de 2027 para 5,19% e o dólar de fim de 2026 para R$ 5,60; PIB de 2026 segue em 1,70%.",
    "t": "Boletim Focus sobe inflação de 2026 para 5,17% e mantém Selic em 13,75%",
    "u": "https://istoedinheiro.com.br/boletim-focus-30-11-2026-inflacao-selic-pib-dolar"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-11-30",
-   "f": "IstoÉ Dinheiro",
-   "r": "Às 9h10 o dólar à vista subia 0,65%, a R$ 5,551; BC faz leilão de linha com recompra de até US$ 2 bilhões.",
-   "t": "Dólar sobe para R$ 5,55 de manhã, com Banco Central ofertando até US$ 2 bi",
-   "u": "https://istoedinheiro.com.br/dolar-hoje-30-11-2026-cotacao-ptax-trabuco"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-11-30",
-   "f": "Canal Rural / Estadão Conteúdo",
-   "r": "Moeda abriu a R$ 5,5573 (+0,76%) depois de recuar 7,07% na semana passada com a escolha de Trabuco para a Fazenda.",
-   "t": "Dólar abre em alta após maior queda semanal desde 2008",
-   "u": "https://www.canalrural.com.br/economia/dolar-a-vista-abre-em-alta-apos-maior-recuo-semanal-desde-2008/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-11-30",
-   "f": "Investing.com",
-   "r": "Mercado acompanha a equipe de Trabuco, contas públicas, Caged, PIB do 3º trimestre na quarta e payroll americano na sexta.",
-   "t": "Último pregão de novembro abre com foco na transição da Fazenda e semana de PIB",
-   "u": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-trabuco-contas-publicas-e-semana-de-pib-e-payroll-2140053"
   },
   {
    "c": "Algodão",
@@ -47,38 +79,6 @@
    "r": "Algodão industrial em São Paulo subiu 1,43% na semana, a R$ 4,27/lp; exportações de novembro somam 266,8 mil toneladas.",
    "t": "Pluma brasileira acompanha alta de NY e negócios melhoram em novembro",
    "u": "https://safras.com.br/mercado-brasileiro-de-algodao-acompanha-alta-em-nova-york-e-registra-melhora-nos-negocios-em-novembro/"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-11-27",
-   "f": "BPMoney",
-   "r": "Moeda americana recuou 3,97% no dia e acumulou queda de cerca de 7% na semana, após confirmação de Trabuco no ministério.",
-   "t": "Dólar cai quase 4% e fecha a R$ 5,5156 com Trabuco na Fazenda",
-   "u": "https://bpmoney.com.br/mercado/cambio/dolar-cai-55156-efeito-trabuco-fazenda-queda-semana/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-11-27",
-   "f": "NX1",
-   "r": "Primeira exportação da unidade de Santa Filomena (PI) somou 117 toneladas, com destino ao porto de Iskenderun.",
-   "t": "SLC faz primeiro embarque de pluma da Fazenda Parnaguá para a Turquia",
-   "u": "https://nx1.com.br/2026/11/27/slc-agricola-estreia-exportacao-de-algodao-da-fazenda-parnagua-com-117-toneladas-para-a-turquia/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-11-27",
-   "f": "Times Brasil",
-   "r": "Índice chegou a 183,6 mil pontos pela manhã, mas encerrou a sexta em 176.573 pontos, queda de 0,13%.",
-   "t": "Ibovespa devolve ganhos e fecha em leve baixa, mas sobe 6,13% na semana",
-   "u": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-cai-013-apos-disparar-no-inicio-do-pregao-com-trabuco-indice-fecha-semana-com-alta-de-613/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-11-26",
-   "f": "Aquidauana Notícias / Cepea",
-   "r": "Indicador Cepea/Esalq chegou a R$ 4,2797/lp em 25/11, alta de 3,62% no mês; à vista, R$ 4,2675/lp.",
-   "t": "Pluma segue firme no Brasil, apoiada no dólar e nas exportações",
-   "u": "https://aquidauananoticias.com.br/?p=27845"
   }
  ]
 }
