@@ -285,7 +285,7 @@
       "v": 24129.5
     }
   ],
-  "nota": "Dólar: fechamento comercial de hoje; euro mostra a PTAX de hoje; NY mostra o preço da manhã (fechamento de hoje ainda não divulgado). ESALQ de 30/11 e 01/12 não localizados.",
+  "nota": "Dólar: fechamento comercial de hoje; euro mostra a PTAX de hoje; NY mostra o preço da manhã (fechamento de hoje ainda não confirmado). ESALQ de 30/11, 01/12 e 03/12 ainda não localizados.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -396,5 +396,5 @@
       "v": 5.576
     }
   ],
-  "verificado": "03/12 18:20"
+  "verificado": "03/12 18:38"
 }
