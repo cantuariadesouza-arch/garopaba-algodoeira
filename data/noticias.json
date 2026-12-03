@@ -1,84 +1,84 @@
 {
- "itens": [
-  {
-   "c": "Algodão",
-   "d": "2026-12-03",
-   "f": "BBM",
-   "r": "Embarques do ano estimados em 3,453 milhões de t; produção revista para 4,287 milhões de t e julho-dezembro para 1,639 milhão de t.",
-   "t": "Anea eleva previsão de exportação de algodão do Brasil em 2026",
-   "u": "https://www.bbmbolsa.com.br/anea-eleva-estimativa-de-exportacao-de-algodao-no-ultimo-levantamento-de-2026/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-03",
-   "f": "Wisevoter",
-   "r": "Março/27 fechou a 88,50 ¢/lb na quarta (-4 pontos), após tocar 89,80, maior nível desde setembro; alta de 925 pontos em seis pregões.",
-   "t": "Algodão em NY recua levemente após seis altas seguidas",
-   "u": "https://wisevoter.com/world/2026/12/03/cotton-futures-snap-six-session-rally"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-03",
-   "f": "IstoÉ Dinheiro",
-   "r": "Às 9h09 o dólar comercial subia 0,51%, a R$ 5,616 na venda; na quarta fechou a R$ 5,5872.",
-   "t": "Dólar sobe para R$ 5,61 com exterior e transição na Fazenda",
-   "u": "https://istoedinheiro.com.br/dolar-hoje-03-12-2026-alta-transicao-fazenda"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-03",
-   "f": "TradeMap",
-   "r": "Dólar PTAX avançou 0,27% nesta quinta; euro PTAX encerrou a R$ 6,0696, praticamente sem variação.",
-   "t": "PTAX do dólar sobe a R$ 5,6065; euro fica estável",
-   "u": "https://trademap.com.br/noticias/news-8673955"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-02",
-   "f": "Agrolink / Imea",
-   "r": "Frete rodoviário até Santos ficou em R$ 0,28 por t-km de janeiro a novembro; diesel acumula alta de 12,72% em 2026.",
-   "t": "Frete da pluma em Mato Grosso sobe 17,42% no ano",
-   "u": "https://www.agrolink.com.br/noticias/frete-da-pluma-de-algodao-sobe-17-42--em-mato-grosso_521813.html"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-02",
-   "f": "InfoMoney",
-   "r": "Primeira queda desde 2021, puxada por serviços e investimento; agro cresceu 0,6% e indústria 1,0%. Selic segue em 13,75%.",
-   "t": "PIB cai 0,4% no 3º trimestre e acende alerta de recessão",
-   "u": "https://www.infomoney.com.br/economia/pib-terceiro-trimestre-2026-ibge-021226/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-01",
-   "f": "NX1 / Itaú BBA",
-   "r": "Itaú BBA vê produção de 4,4 milhões de t, mas demanda têxtil fraca limita alta da pluma; área em MT cresce 3,8%.",
-   "t": "Brasil pode exportar 3,5 milhões de t de algodão em 2026/27",
-   "u": "https://nx1.com.br/2026/12/01/algodao-2026-27-brasil-pode-exportar-35-milhoes-de-toneladas-mas-demanda-textil-limita-alta-da-pluma/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-11-30",
-   "f": "IstoÉ Dinheiro",
-   "r": "Mercado também elevou o IPCA de 2027 para 5,19% e o dólar de fim de 2026 para R$ 5,60; PIB de 2026 segue em 1,70%.",
-   "t": "Boletim Focus sobe inflação de 2026 para 5,17% e mantém Selic em 13,75%",
-   "u": "https://istoedinheiro.com.br/boletim-focus-30-11-2026-inflacao-selic-pib-dolar"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-11-27",
-   "f": "Pro Farmer",
-   "r": "Contrato março subiu 127 pontos, a 84,24 ¢/lb, maior fechamento desde 22/10, com ganho de 495 pontos na semana.",
-   "t": "Algodão em NY tem maior fechamento desde outubro em pregão curto",
-   "u": "https://www.profarmer.com/news/after-bell/after-bell-soybeans-and-cotton-set-november-highs-holiday-shortened-session"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-11-27",
-   "f": "SAFRAS & Mercado",
-   "r": "Algodão industrial em São Paulo subiu 1,43% na semana, a R$ 4,27/lp; exportações de novembro somam 266,8 mil toneladas.",
-   "t": "Pluma brasileira acompanha alta de NY e negócios melhoram em novembro",
-   "u": "https://safras.com.br/mercado-brasileiro-de-algodao-acompanha-alta-em-nova-york-e-registra-melhora-nos-negocios-em-novembro/"
-  }
- ]
+  "itens": [
+    {
+      "c": "Algodão",
+      "d": "2026-12-03",
+      "f": "BBM",
+      "r": "Embarques do ano estimados em 3,453 milhões de t; produção revista para 4,287 milhões de t e julho-dezembro para 1,639 milhão de t.",
+      "t": "Anea eleva previsão de exportação de algodão do Brasil em 2026",
+      "u": "https://www.bbmbolsa.com.br/anea-eleva-estimativa-de-exportacao-de-algodao-no-ultimo-levantamento-de-2026/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-03",
+      "f": "Boca Notícias",
+      "r": "Contrato março/27 era negociado a 88,15 ¢/lb, queda de 0,4%, em dia misto para as commodities agrícolas na ICE.",
+      "t": "Algodão recua em Nova York na manhã de quinta",
+      "u": "https://boca.com.br/economia/mercados-agricolas-oscilacoes-bolsa-nova-york"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-03",
+      "f": "BP Money",
+      "r": "Resultado abaixo do esperado somou-se à transição na Fazenda e ao pacote fiscal; dólar passou de R$ 5,60.",
+      "t": "Produção industrial cai 0,2% em outubro e pressiona Ibovespa",
+      "u": "https://bpmoney.com.br/mercado/dolar-passa-de-5-60-ibovespa-cai-industria-pacote-fiscal/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-03",
+      "f": "Brasil em Folhas",
+      "r": "Às 11h23 o dólar à vista subia 0,21%, a R$ 5,600; Banco Central fez leilão de swap às 11h30.",
+      "t": "Dólar opera acima de R$ 5,60 com transição na Fazenda",
+      "u": "https://brasilemfolhas.com.br/2026/12/dolar-sobe-e-opera-acima-de-r-5-60-nesta-quinta/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-03",
+      "f": "TradeMap",
+      "r": "Dólar PTAX avançou 0,27% nesta quinta; euro PTAX encerrou a R$ 6,0696, praticamente sem variação.",
+      "t": "PTAX do dólar sobe a R$ 5,6065; euro fica estável",
+      "u": "https://trademap.com.br/noticias/news-8673955"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-03",
+      "f": "Wisevoter",
+      "r": "Março/27 fechou a 88,50 ¢/lb na quarta (-4 pontos), após tocar 89,80, maior nível desde setembro; alta de 925 pontos em seis pregões.",
+      "t": "Algodão em NY recua levemente após seis altas seguidas",
+      "u": "https://wisevoter.com/world/2026/12/03/cotton-futures-snap-six-session-rally"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-02",
+      "f": "Agrolink / Imea",
+      "r": "Frete rodoviário até Santos ficou em R$ 0,28 por t-km de janeiro a novembro; diesel acumula alta de 12,72% em 2026.",
+      "t": "Frete da pluma em Mato Grosso sobe 17,42% no ano",
+      "u": "https://www.agrolink.com.br/noticias/frete-da-pluma-de-algodao-sobe-17-42--em-mato-grosso_521813.html"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-02",
+      "f": "InfoMoney",
+      "r": "Primeira queda desde 2021, puxada por serviços e investimento; agro cresceu 0,6% e indústria 1,0%. Selic segue em 13,75%.",
+      "t": "PIB cai 0,4% no 3º trimestre e acende alerta de recessão",
+      "u": "https://www.infomoney.com.br/economia/pib-terceiro-trimestre-2026-ibge-021226/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-01",
+      "f": "NX1 / Itaú BBA",
+      "r": "Itaú BBA vê produção de 4,4 milhões de t, mas demanda têxtil fraca limita alta da pluma; área em MT cresce 3,8%.",
+      "t": "Brasil pode exportar 3,5 milhões de t de algodão em 2026/27",
+      "u": "https://nx1.com.br/2026/12/01/algodao-2026-27-brasil-pode-exportar-35-milhoes-de-toneladas-mas-demanda-textil-limita-alta-da-pluma/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-11-30",
+      "f": "IstoÉ Dinheiro",
+      "r": "Mercado também elevou o IPCA de 2027 para 5,19% e o dólar de fim de 2026 para R$ 5,60; PIB de 2026 segue em 1,70%.",
+      "t": "Boletim Focus sobe inflação de 2026 para 5,17% e mantém Selic em 13,75%",
+      "u": "https://istoedinheiro.com.br/boletim-focus-30-11-2026-inflacao-selic-pib-dolar"
+    }
+  ]
 }
