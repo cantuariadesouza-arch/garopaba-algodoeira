@@ -1,5 +1,5 @@
 {
-  "atualizado": "03/12/2026 19:40",
+  "atualizado": "04/12/2026 10:11",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -166,6 +166,10 @@
     {
       "d": "2026-12-03",
       "v": 6.0696
+    },
+    {
+      "d": "2026-12-04",
+      "v": 6.1192
     }
   ],
   "eurCom": [
@@ -188,10 +192,10 @@
   ],
   "fonte": {
     "esalq": "CEPEA/ESALQ 8 dias",
-    "eur": "PTAX BCB",
+    "eur": "Comercial (intradia)",
     "eurCom": "Comercial (fechamento)",
     "ice": "ICE NY Mar/27",
-    "usd": "PTAX BCB",
+    "usd": "Comercial (intradia)",
     "usdCom": "Comercial (fechamento)",
     "usdFut": "Futuro B3 WDO Jan/27"
   },
@@ -337,7 +341,7 @@
       "v": 24773.02
     }
   ],
-  "nota": "ESALQ de 30/11, 01/12 e 03/12 ainda não divulgado. NY de 03/12 é preço intradia. Dólar, euro e NY de hoje (04/12) ainda sem cotação confirmada (mercado recém-aberto).",
+  "nota": "ESALQ de 30/11, 01/12 e 03/12 ainda não divulgado. NY de 03/12 é preço intradia; pregão de hoje em NY ainda sem cotação confirmada. Dólar e euro de hoje são cotações do início da manhã.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -434,6 +438,10 @@
     {
       "d": "2026-12-03",
       "v": 5.6065
+    },
+    {
+      "d": "2026-12-04",
+      "v": 5.6907
     }
   ],
   "usdCom": [
@@ -492,5 +500,5 @@
       "v": 5.6075
     }
   ],
-  "verificado": "04/12 09:39"
+  "verificado": "04/12 10:11"
 }

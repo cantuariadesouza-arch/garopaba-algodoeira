@@ -2,6 +2,22 @@
   "itens": [
     {
       "c": "Câmbio",
+      "d": "2026-12-04",
+      "f": "Remessa Online",
+      "r": "Dólar comercial abriu a R$ 5,6606 e euro a R$ 6,1192; mercado aguarda pacote de corte de gastos anunciado nesta sexta.",
+      "t": "Dólar abre sexta perto de R$ 5,66 com PIB fraco e corte de gastos no radar",
+      "u": "https://www.remessaonline.com.br/blog/dolar-sobe-pib-pacote-fiscal/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-04",
+      "f": "SpaceMoney",
+      "r": "Governo prepara pacote de R$ 70 bi a R$ 80 bi por ano via PEC e projeto de lei; payroll dos EUA mexe com juros do Fed.",
+      "t": "Payroll americano e ajuste fiscal orientam o câmbio nesta sexta",
+      "u": "https://www.spacemoney.com.br/economia/dolar-hoje/dolar-payroll-pacote-fiscal/"
+    },
+    {
+      "c": "Câmbio",
       "d": "2026-12-03",
       "f": "Investing.com / Reuters",
       "r": "Alta firme após notícia de recuo nas discussões sobre gastos com saúde e educação; transição na Fazenda segue no radar.",
@@ -49,36 +65,20 @@
       "u": "https://www.agrolink.com.br/noticias/frete-da-pluma-de-algodao-sobe-17-42--em-mato-grosso_521813.html"
     },
     {
+      "c": "Algodão",
+      "d": "2026-12-02",
+      "f": "Boca Notícias / Cepea",
+      "r": "Média mensal do indicador Cepea foi R$ 4,1969/lp, puxada por NY e dólar; preço interno ficou 5,8% abaixo da paridade de exportação.",
+      "t": "Pluma acumula alta de 2,14% em novembro no mercado interno",
+      "u": "https://boca.com.br/agronegocio/cotacao-algodao-pluma-alta-novembro"
+    },
+    {
       "c": "Economia",
       "d": "2026-12-02",
       "f": "InfoMoney",
       "r": "Primeira queda desde 2021, puxada por serviços e investimento; agro cresceu 0,6%. Selic segue em 13,75%.",
       "t": "PIB cai 0,4% no 3º trimestre e acende alerta de recessão",
       "u": "https://www.infomoney.com.br/economia/pib-terceiro-trimestre-2026-ibge-021226/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-01",
-      "f": "Wisevoter",
-      "r": "Contrato março/27 fechou a 84,88 ¢/lb na segunda, apoiado por demanda de exportação dos EUA.",
-      "t": "Algodão em NY atinge maior nível em cinco sessões",
-      "u": "https://wisevoter.com/world/2026/12/01/cotton-futures-five-session-high-export-demand"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-01",
-      "f": "InfoMoney",
-      "r": "Primeiras falas de Trabuco desagradaram o mercado; índice fechou a 174.631 pontos e dólar voltou a subir.",
-      "t": "Ibovespa perde 2,08% no primeiro pregão de dezembro",
-      "u": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-01",
-      "f": "NX1 / Itaú BBA",
-      "r": "Itaú BBA vê produção de 4,4 milhões de t, mas demanda têxtil fraca limita alta da pluma.",
-      "t": "Brasil pode exportar 3,5 milhões de t de algodão em 2026/27",
-      "u": "https://nx1.com.br/2026/12/01/algodao-2026-27-brasil-pode-exportar-35-milhoes-de-toneladas-mas-demanda-textil-limita-alta-da-pluma/"
     }
   ]
 }
