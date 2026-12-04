@@ -337,7 +337,7 @@
       "v": 24773.02
     }
   ],
-  "nota": "ESALQ de 30/11, 01/12 e 03/12 ainda não divulgado. NY de 03/12 é preço intradia (fechamento não confirmado); sem fechamento de NY em 01/12. Euro comercial e dólar futuro de 01/12 a 03/12 não confirmados.",
+  "nota": "ESALQ de 30/11, 01/12 e 03/12 ainda não divulgado. NY de 03/12 é preço intradia. Dólar, euro e NY de hoje (04/12) ainda sem cotação confirmada.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -492,5 +492,5 @@
       "v": 5.6075
     }
   ],
-  "verificado": "04/12 06:53"
+  "verificado": "04/12 09:09"
 }
