@@ -1,6 +1,14 @@
 {
   "itens": [
     {
+      "c": "Economia",
+      "d": "2026-12-04",
+      "f": "Bom Dia Mercado",
+      "r": "Anúncio do corte de gastos foi adiado para segunda; dólar à vista rondava R$ 5,68 às 15h e Ibovespa subia 0,31%.",
+      "t": "Pacote fiscal fica para segunda e dólar opera estável à tarde",
+      "u": "https://www.bomdiamercado.com.br/mercado-financeiro/giro-dos-mercados/giro-das-15h-bolsas-caem-em-ny-com-payroll-negativo-e-incerteza-sobre-receitas-da-openai/"
+    },
+    {
       "c": "Câmbio",
       "d": "2026-12-04",
       "f": "Piranot / Banco Central",
@@ -63,14 +71,6 @@
       "r": "Março/27 fechou a 88,50 ¢/lb na quarta, após tocar 89,80, maior nível desde setembro.",
       "t": "Algodão em NY recua levemente após seis altas seguidas",
       "u": "https://wisevoter.com/world/2026/12/03/cotton-futures-snap-six-session-rally"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-02",
-      "f": "Agrolink / Imea",
-      "r": "Frete rodoviário até Santos ficou em R$ 0,28 por t-km de janeiro a novembro; diesel acumula alta em 2026.",
-      "t": "Frete da pluma em Mato Grosso sobe 17,42% no ano",
-      "u": "https://www.agrolink.com.br/noticias/frete-da-pluma-de-algodao-sobe-17-42--em-mato-grosso_521813.html"
     },
     {
       "c": "Algodão",
