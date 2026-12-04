@@ -3,6 +3,14 @@
     {
       "c": "Câmbio",
       "d": "2026-12-04",
+      "f": "BP Money",
+      "r": "Economia americana fechou 6 mil vagas em novembro, contra 90 mil esperadas; dólar recuou a R$ 5,685 às 10h33.",
+      "t": "Dólar vira para queda após relatório de emprego fraco nos EUA",
+      "u": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-recua-payroll-fraco-eua-04-12-2026/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-04",
       "f": "Remessa Online",
       "r": "Dólar comercial abriu a R$ 5,6606 e euro a R$ 6,1192; mercado aguarda pacote de corte de gastos anunciado nesta sexta.",
       "t": "Dólar abre sexta perto de R$ 5,66 com PIB fraco e corte de gastos no radar",
@@ -71,14 +79,6 @@
       "r": "Média mensal do indicador Cepea foi R$ 4,1969/lp, puxada por NY e dólar; preço interno ficou 5,8% abaixo da paridade de exportação.",
       "t": "Pluma acumula alta de 2,14% em novembro no mercado interno",
       "u": "https://boca.com.br/agronegocio/cotacao-algodao-pluma-alta-novembro"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-02",
-      "f": "InfoMoney",
-      "r": "Primeira queda desde 2021, puxada por serviços e investimento; agro cresceu 0,6%. Selic segue em 13,75%.",
-      "t": "PIB cai 0,4% no 3º trimestre e acende alerta de recessão",
-      "u": "https://www.infomoney.com.br/economia/pib-terceiro-trimestre-2026-ibge-021226/"
     }
   ]
 }
