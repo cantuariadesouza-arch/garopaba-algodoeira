@@ -1,6 +1,22 @@
 {
   "itens": [
     {
+      "c": "Câmbio",
+      "d": "2026-12-04",
+      "f": "Antena 1 / Reuters",
+      "r": "Moeda americana subiu 0,51% no dia e acumulou cerca de 3,5% na semana, com mercado à espera do ajuste fiscal.",
+      "t": "Dólar à vista encerra sexta em alta a R$ 5,7081",
+      "u": "https://www.antena1.com.br/noticias/dolar-a-vista-fecha-em-alta-de-051-a-r57081-na-venda"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-04",
+      "f": "Wisevoter",
+      "r": "Projeção de consumo doméstico americano caiu 100 mil fardos, para 1,4 milhão; novo relatório global sai em 10 de dezembro.",
+      "t": "USDA reduz previsão de consumo de algodão nos EUA",
+      "u": "https://wisevoter.com/world/2026/12/04/usda-cuts-domestic-cotton-consumption-forecast"
+    },
+    {
       "c": "Economia",
       "d": "2026-12-04",
       "f": "Bom Dia Mercado",
@@ -33,28 +49,12 @@
       "u": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-recua-payroll-fraco-eua-04-12-2026/"
     },
     {
-      "c": "Câmbio",
-      "d": "2026-12-04",
-      "f": "Remessa Online",
-      "r": "Dólar comercial abriu a R$ 5,6606 e euro a R$ 6,1192; mercado aguarda pacote de corte de gastos anunciado nesta sexta.",
-      "t": "Dólar abre sexta perto de R$ 5,66 com PIB fraco e corte de gastos no radar",
-      "u": "https://www.remessaonline.com.br/blog/dolar-sobe-pib-pacote-fiscal/"
-    },
-    {
       "c": "Economia",
       "d": "2026-12-04",
       "f": "SpaceMoney",
       "r": "Governo prepara pacote de R$ 70 bi a R$ 80 bi por ano via PEC e projeto de lei; payroll dos EUA mexe com juros do Fed.",
       "t": "Payroll americano e ajuste fiscal orientam o câmbio nesta sexta",
       "u": "https://www.spacemoney.com.br/economia/dolar-hoje/dolar-payroll-pacote-fiscal/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-03",
-      "f": "Investing.com / Reuters",
-      "r": "Alta firme após notícia de recuo nas discussões sobre gastos com saúde e educação; transição na Fazenda segue no radar.",
-      "t": "Dólar à vista sobe 1,64% e fecha a R$ 5,679",
-      "u": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-164-a-r56790-na-venda-2144791"
     },
     {
       "c": "Algodão",
