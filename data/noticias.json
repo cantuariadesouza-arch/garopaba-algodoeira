@@ -3,10 +3,34 @@
     {
       "c": "Câmbio",
       "d": "2026-12-04",
-      "f": "Antena 1 / Reuters",
-      "r": "Moeda americana subiu 0,51% no dia e acumulou cerca de 3,5% na semana, com mercado à espera do ajuste fiscal.",
-      "t": "Dólar à vista encerra sexta em alta a R$ 5,7081",
-      "u": "https://www.antena1.com.br/noticias/dolar-a-vista-fecha-em-alta-de-051-a-r57081-na-venda"
+      "f": "InfoMoney",
+      "r": "Moeda americana fechou em alta na sexta, pressionada pelo adiamento do pacote fiscal, apesar do emprego fraco nos EUA.",
+      "t": "Dólar passa de R$ 5,70 e sobe 3,5% na semana mesmo com payroll fraco",
+      "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-04",
+      "f": "Bora Investir (B3)",
+      "r": "Índice fechou aos 170.284 pontos à espera do pacote fiscal; em Nova York, Nasdaq caiu 2,37% e S&P 500, 1,48%.",
+      "t": "Ibovespa recua 0,25% e perde 3,56% na semana",
+      "u": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-e-fecha-semana-com-356-a-espera-do-pacote-fiscal-dolar-vai-a-r-570/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-04",
+      "f": "Investing.com / Reuters",
+      "r": "Dados fracos de emprego e aumento dos estoques americanos pesaram sobre as cotações do petróleo.",
+      "t": "Petróleo cai com corte de vagas e estoques maiores nos EUA",
+      "u": "https://br.investing.com/news/economy-news/petroleo-cai-apos-queda-no-numero-de-empregos-e-aumento-nos-estoques-nos-eua-2145891"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-04",
+      "f": "Piranot / Banco Central",
+      "r": "Taxa oficial do Banco Central subiu 1,55% sobre quinta; euro PTAX foi a R$ 6,1728.",
+      "t": "PTAX do dólar fecha a R$ 5,6934 nesta sexta",
+      "u": "https://www.piranot.com.br/2026/12/04/noticias/economia/dolar-ptax-fecha-em-r-56934-nesta-sexta-feira-04-12-2026-veja-a/"
     },
     {
       "c": "Algodão",
@@ -17,36 +41,12 @@
       "u": "https://wisevoter.com/world/2026/12/04/usda-cuts-domestic-cotton-consumption-forecast"
     },
     {
-      "c": "Economia",
-      "d": "2026-12-04",
-      "f": "Bom Dia Mercado",
-      "r": "Anúncio do corte de gastos foi adiado para segunda; dólar à vista rondava R$ 5,68 às 15h e Ibovespa subia 0,31%.",
-      "t": "Pacote fiscal fica para segunda e dólar opera estável à tarde",
-      "u": "https://www.bomdiamercado.com.br/mercado-financeiro/giro-dos-mercados/giro-das-15h-bolsas-caem-em-ny-com-payroll-negativo-e-incerteza-sobre-receitas-da-openai/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-04",
-      "f": "Piranot / Banco Central",
-      "r": "Taxa oficial do Banco Central subiu 1,55% sobre quinta, refletindo pressão fiscal e o dia volátil após o payroll americano.",
-      "t": "PTAX do dólar fecha a R$ 5,6934 nesta sexta",
-      "u": "https://www.piranot.com.br/2026/12/04/noticias/economia/dolar-ptax-fecha-em-r-56934-nesta-sexta-feira-04-12-2026-veja-a/"
-    },
-    {
       "c": "Algodão",
       "d": "2026-12-04",
       "f": "Safras & Mercado",
       "r": "Indústria compra pouco; em São Paulo a pluma chegou a R$ 145,50/@ e em Rondonópolis a R$ 137,77/@, com alta semanal.",
       "t": "Mercado físico de algodão tem ritmo desigual entre regiões",
       "u": "https://safras.com.br/mercado-fisico-de-algodao-apresenta-ritmos-distintos-de-negociacao-entre-regioes-do-brasil"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-04",
-      "f": "BP Money",
-      "r": "Economia americana fechou 6 mil vagas em novembro, contra 90 mil esperadas; dólar recuou a R$ 5,685 às 10h33.",
-      "t": "Dólar vira para queda após relatório de emprego fraco nos EUA",
-      "u": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-recua-payroll-fraco-eua-04-12-2026/"
     },
     {
       "c": "Economia",
