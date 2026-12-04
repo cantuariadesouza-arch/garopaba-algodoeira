@@ -365,6 +365,8 @@ Garopaba Algodoeira<small id="upd">Carregando dados…</small><button type="butt
 <div class="f"><label for="x-t">Taxa (% ao mês)</label><input id="x-t" inputmode="decimal" value="1,70"></div>
 <div class="f"><label for="x-fl">Float (dias)</label><input id="x-fl" inputmode="numeric" value="1"></div>
 <div class="f w"><label for="x-op">Data da operação</label><input id="x-op" type="date"></div>
+<div class="f"><label for="x-tt">TAC</label><select id="x-tt"><option value="r">Valor fixo (R$)</option><option value="p">Porcentagem (%)</option></select></div>
+<div class="f"><label for="x-tac" id="x-tacl">Valor da TAC (R$)</label><input id="x-tac" inputmode="decimal" value="0"></div>
 </div>
 <h3 style="font-size:18px;margin:20px 0 0">Notas e parcelas</h3>
 <div id="x-list"></div>
@@ -631,16 +633,17 @@ function xlist(){$('#x-list').innerHTML=X.length?X.map((r,i)=>`<div class="prow"
 <button type="button" class="x" data-del="${i}" aria-label="Remover parcela ${i+1}">Remover</button></div>`).join(''):'<p class="mut">Nenhuma parcela. Toque em “Adicionar parcela”.</p>'}
 let XS='';
 function calcX(){
- const t=num($('#x-t').value)/100,fl=num($('#x-fl').value)||0,op=$('#x-op').value,nm=$('#x-n').value||'FIDC';
+ const t=num($('#x-t').value)/100,fl=num($('#x-fl').value)||0,op=$('#x-op').value,nm=$('#x-n').value||'FIDC',tp=$('#x-tt').value==='p',ta=num($('#x-tac').value)||0;
+ $('#x-tacl').textContent=tp?'TAC (% sobre o valor das NFs)':'Valor da TAC (R$)';
  let tv=0,tj=0,tvp=0;
  const R=X.map(r=>{const v=num(r.valor),pz=op&&r.venc?Math.round((D(r.venc)-D(op))/864e5):NaN,dt=pz+fl,j=v*t/30*dt;
   if(isFinite(j)&&isFinite(v)){tv+=v;tj+=j;tvp+=v*pz}return{...r,v,pz,dt,j,l:v-j,tf:pz>0?j/v/pz*30:NaN}});
- const liq=tv-tj,tef=tvp?tj/tvp*30:NaN,pm=tv?tvp/tv:NaN;
+ const tac=tv?(tp?tv*ta/100:ta):0,liq0=tv-tj,liq=liq0-tac,tef=tvp?tj/tvp*30:NaN,tefc=tvp?(tj+tac)/tvp*30:NaN,pm=tv?tvp/tv:NaN,tacL=tp?'TAC ('+nf(ta)+'%)':'TAC';
  $('#x-res').textContent=tv?brl(liq):'—';
- $('#x-jr').textContent=tv?'Juros de '+brl(tj)+' sobre '+brl(tv)+' em NFs':'Preencha vencimento e valor das parcelas';
- rows($('#x-tab'),[['FIDC',esc(nm)],['Valor total das NFs',brl(tv)],['Juros total',brl(tj),'neg'],['Líquido total',brl(liq),'pos'],['Taxa nominal (com float)',nf(t*100)+'% a.m.'],['Taxa final efetiva',isFinite(tef)?nf(tef*100)+'% a.m.':'—'],['Prazo médio ponderado',isFinite(pm)?nf(pm,0)+' dias':'—'],['Float',nf(fl,0)+' dia(s)']]);
+ $('#x-jr').textContent=tv?'Juros de '+brl(tj)+(tac?' e TAC de '+brl(tac):'')+' sobre '+brl(tv)+' em NFs':'Preencha vencimento e valor das parcelas';
+ rows($('#x-tab'),[['FIDC',esc(nm)],['Valor total das NFs',brl(tv)],['Juros total',brl(tj),'neg'],...(tac?[['Líquido antes da TAC',brl(liq0)],[tacL,brl(tac),'neg']]:[]),['Líquido total',brl(liq),'pos'],['Taxa nominal (com float)',nf(t*100)+'% a.m.'],['Taxa final efetiva',isFinite(tef)?nf(tef*100)+'% a.m.':'—'],...(tac?[['Custo efetivo com TAC',isFinite(tefc)?nf(tefc*100)+'% a.m.':'—']]:[]),['Prazo médio ponderado',isFinite(pm)?nf(pm,0)+' dias':'—'],['Float',nf(fl,0)+' dia(s)']]);
  $('#x-rows').innerHTML=R.length?'<div class="lbl" style="margin-bottom:4px">Por parcela</div>'+R.map((r,i)=>`<div class="xr"><div><b>${i+1}) ${r.venc?fd(r.venc):'sem vencimento'}</b><span>NF ${esc(r.nf||'-')} · ${isFinite(r.dt)?r.pz+' + '+fl+' = '+r.dt+' dias':'—'}</span></div><div><b>${brl(r.l)}</b><span>juros ${brl(r.j)} · ${isFinite(r.tf)?nf(r.tf*100)+'%':'—'}</span></div></div>`).join(''):'';
- XS=`Operação FIDC ${nm} — ${op?fd(op):''}\nTaxa ${nf(t*100)}% a.m. · float ${fl} dia(s)\n`+R.map((r,i)=>`${i+1}) NF ${r.nf||'-'} · venc. ${r.venc?fd(r.venc):'-'} · ${isFinite(r.dt)?r.dt:'-'} dias · valor ${brl(r.v)} · juros ${brl(r.j)} · líquido ${brl(r.l)}`).join('\n')+`\nTOTAL: NFs ${brl(tv)} · juros ${brl(tj)} · líquido ${brl(liq)} · taxa final ${isFinite(tef)?nf(tef*100):'-'}% a.m.`}
+ XS=`Operação FIDC ${nm} — ${op?fd(op):''}\nTaxa ${nf(t*100)}% a.m. · float ${fl} dia(s)\n`+R.map((r,i)=>`${i+1}) NF ${r.nf||'-'} · venc. ${r.venc?fd(r.venc):'-'} · ${isFinite(r.dt)?r.dt:'-'} dias · valor ${brl(r.v)} · juros ${brl(r.j)} · líquido ${brl(r.l)}`).join('\n')+(tac?`\n${tacL}: ${brl(tac)} (descontada do líquido)`:'')+`\nTOTAL: NFs ${brl(tv)} · juros ${brl(tj)}${tac?' · TAC '+brl(tac):''} · líquido ${brl(liq)} · taxa final ${isFinite(tef)?nf(tef*100):'-'}% a.m.`}
 $('#x-list').addEventListener('input',e=>{const el=e.target;if(el.dataset.i==null)return;X[+el.dataset.i][el.dataset.k]=el.value;xsave();calcX()});
 $('#x-list').addEventListener('click',e=>{const b=e.target.closest('[data-del]');if(!b)return;X.splice(+b.dataset.del,1);xsave();xlist();calcX()});
 $('#x-add').addEventListener('click',()=>{const l=X[X.length-1];X.push({nf:l?l.nf:'',venc:'',valor:''});xsave();xlist();calcX();const n=document.getElementById('xv'+(X.length-1));if(n)n.focus()});
@@ -844,7 +847,7 @@ function route(){let v=(location.hash||'#mercado').slice(1);let sub=null;if(v.st
  if(ok==='mercado')['#ch-esq','#ch-ice','#ch-usd','#ch-eur','#ch-ibov','#ch-nasdaq','#ch-sp500'].forEach(i=>{const s=$(i);if(s._d)draw(s)})}
 addEventListener('hashchange',route);route();calcAll();presets();
 $('#u-d').value=new Date(Date.now()-3*3600e3).toISOString().slice(0,10);
-if(!$('#x-op').value){$('#x-op').value=$('#u-d').value;calcX()}
+$('#x-op').value=hoje();calcX();
 
 /* ---- dados compartilhados ---- */
 function up(arr,d,v){arr=(arr||[]).filter(p=>p.d!==d);arr.push({d,v});arr.sort((a,b)=>a.d<b.d?-1:1);return arr.slice(-90)}
