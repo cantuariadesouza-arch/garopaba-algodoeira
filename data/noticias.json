@@ -3,6 +3,22 @@
   {
    "c": "Câmbio",
    "d": "2026-12-04",
+   "f": "Piranot / Banco Central",
+   "r": "Taxa oficial do Banco Central subiu 1,55% sobre quinta, refletindo pressão fiscal e o dia volátil após o payroll americano.",
+   "t": "PTAX do dólar fecha a R$ 5,6934 nesta sexta",
+   "u": "https://www.piranot.com.br/2026/12/04/noticias/economia/dolar-ptax-fecha-em-r-56934-nesta-sexta-feira-04-12-2026-veja-a/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-04",
+   "f": "Safras & Mercado",
+   "r": "Indústria compra pouco; em São Paulo a pluma chegou a R$ 145,50/@ e em Rondonópolis a R$ 137,77/@, com alta semanal.",
+   "t": "Mercado físico de algodão tem ritmo desigual entre regiões",
+   "u": "https://safras.com.br/mercado-fisico-de-algodao-apresenta-ritmos-distintos-de-negociacao-entre-regioes-do-brasil"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-04",
    "f": "BP Money",
    "r": "Economia americana fechou 6 mil vagas em novembro, contra 90 mil esperadas; dólar recuou a R$ 5,685 às 10h33.",
    "t": "Dólar vira para queda após relatório de emprego fraco nos EUA",
@@ -33,14 +49,6 @@
    "u": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-164-a-r56790-na-venda-2144791"
   },
   {
-   "c": "Economia",
-   "d": "2026-12-03",
-   "f": "InfoMoney",
-   "r": "Bolsa recuou pela terceira sessão seguida, fechando perto de 170,7 mil pontos, com incerteza fiscal e dado fraco da indústria.",
-   "t": "Ibovespa cai mais de 1% após produção industrial fraca",
-   "u": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-03122026/"
-  },
-  {
    "c": "Algodão",
    "d": "2026-12-03",
    "f": "BBM",
@@ -55,14 +63,6 @@
    "r": "Março/27 fechou a 88,50 ¢/lb na quarta, após tocar 89,80, maior nível desde setembro.",
    "t": "Algodão em NY recua levemente após seis altas seguidas",
    "u": "https://wisevoter.com/world/2026/12/03/cotton-futures-snap-six-session-rally"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-03",
-   "f": "TradeMap",
-   "r": "Taxa oficial do dólar avançou 0,27% nesta quinta; euro PTAX encerrou a R$ 6,0696.",
-   "t": "PTAX do dólar sobe a R$ 5,6065; euro fica estável",
-   "u": "https://trademap.com.br/noticias/news-8673955"
   },
   {
    "c": "Algodão",
