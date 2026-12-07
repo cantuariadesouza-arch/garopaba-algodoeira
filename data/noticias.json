@@ -1,84 +1,84 @@
 {
- "itens": [
-  {
-   "c": "Câmbio",
-   "d": "2026-12-07",
-   "f": "Jovem Pan / Reuters",
-   "r": "Moeda comercial abriu a segunda-feira cotada a R$ 5,6996, recuo de 0,07% ante o fechamento de sexta, de R$ 5,7034.",
-   "t": "Dólar abre a semana em leve queda, perto de R$ 5,70",
-   "u": "https://jovempan.com.br/economia/dolar-abre-07-12-2026"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-07",
-   "f": "InfoMoney",
-   "r": "Mercado elevou IPCA de 2027 para 5,32% e cortou PIB de 2027 para 0,71%; dólar projetado em R$ 5,60 no fim de 2026.",
-   "t": "Focus mantém Selic em 13,75% e eleva inflação esperada",
-   "u": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-macroeconomicas-07122026/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-06",
-   "f": "Notícias do Campo",
-   "r": "Contrato março/27 terminou sexta a 89,27 ¢/lb, alta de 0,67% no dia e de 5,97% na semana; dezembro subiu 7,44%.",
-   "t": "Algodão em NY fecha semana com forte alta",
-   "u": "https://noticiasdocampo.com.br/algodao-sobe-em-nova-york/"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-04",
-   "f": "InfoMoney",
-   "r": "Moeda americana fechou em alta na sexta, pressionada pelo adiamento do pacote fiscal, apesar do emprego fraco nos EUA.",
-   "t": "Dólar passa de R$ 5,70 e sobe 3,5% na semana mesmo com payroll fraco",
-   "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-04",
-   "f": "Safras & Mercado",
-   "r": "Copom e Fed decidem juros na quarta (9); USDA divulga oferta e demanda na quinta (10) e IPCA de novembro sai na sexta (11).",
-   "t": "Semana tem Copom, Fed e relatório do USDA",
-   "u": "https://safras.com.br/entre-7-e-11-de-dezembro-confira-os-destaques-da-agenda-agro"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-04",
-   "f": "Wisevoter",
-   "r": "Projeção de consumo doméstico americano caiu 100 mil fardos, para 1,4 milhão; novo relatório global sai em 10 de dezembro.",
-   "t": "USDA reduz previsão de consumo de algodão nos EUA",
-   "u": "https://wisevoter.com/world/2026/12/04/usda-cuts-domestic-cotton-consumption-forecast"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-04",
-   "f": "Safras & Mercado",
-   "r": "Indústria compra pouco; em São Paulo a pluma chegou a R$ 145,50/@ e em Rondonópolis a R$ 137,77/@, com alta semanal.",
-   "t": "Mercado físico de algodão tem ritmo desigual entre regiões",
-   "u": "https://safras.com.br/mercado-fisico-de-algodao-apresenta-ritmos-distintos-de-negociacao-entre-regioes-do-brasil"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-04",
-   "f": "Investing.com / Reuters",
-   "r": "Dados fracos de emprego e aumento dos estoques americanos pesaram sobre as cotações do petróleo.",
-   "t": "Petróleo cai com corte de vagas e estoques maiores nos EUA",
-   "u": "https://br.investing.com/news/economy-news/petroleo-cai-apos-queda-no-numero-de-empregos-e-aumento-nos-estoques-nos-eua-2145891"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-03",
-   "f": "BBM",
-   "r": "Embarques do ano estimados em 3,453 milhões de t; produção revista para 4,287 milhões de t.",
-   "t": "Anea eleva previsão de exportação de algodão do Brasil em 2026",
-   "u": "https://www.bbmbolsa.com.br/anea-eleva-estimativa-de-exportacao-de-algodao-no-ultimo-levantamento-de-2026/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-02",
-   "f": "Boca Notícias / Cepea",
-   "r": "Média mensal do indicador Cepea foi R$ 4,1969/lp, puxada por NY e dólar; preço interno ficou 5,8% abaixo da paridade de exportação.",
-   "t": "Pluma acumula alta de 2,14% em novembro no mercado interno",
-   "u": "https://boca.com.br/agronegocio/cotacao-algodao-pluma-alta-novembro"
-  }
- ]
+  "itens": [
+    {
+      "c": "Câmbio",
+      "d": "2026-12-07",
+      "f": "Brasil 247",
+      "r": "Moeda subia 0,09%, a R$ 5,7131, por volta das 9h10; mercado aguarda a PEC de ajuste fiscal após payroll fraco nos EUA.",
+      "t": "Dólar fica perto da estabilidade à espera do novo pacote fiscal",
+      "u": "https://www.brasil247.com/economia/dolar-opera-perto-da-estabilidade-a-espera-de-detalhes-do-novo-pacote-fiscal/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-07",
+      "f": "InfoMoney",
+      "r": "Mercado elevou IPCA de 2027 para 5,32% e cortou PIB de 2027 para 0,71%; dólar projetado em R$ 5,60 no fim de 2026.",
+      "t": "Focus mantém Selic em 13,75% e eleva inflação esperada",
+      "u": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-macroeconomicas-07122026/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-06",
+      "f": "Notícias do Campo",
+      "r": "Contrato março/27 terminou sexta a 89,27 ¢/lb, alta de 0,67% no dia e de 5,97% na semana; dezembro subiu 7,44%.",
+      "t": "Algodão em NY fecha semana com forte alta",
+      "u": "https://noticiasdocampo.com.br/algodao-sobe-em-nova-york/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-04",
+      "f": "InfoMoney",
+      "r": "Moeda americana fechou em alta na sexta, pressionada pelo adiamento do pacote fiscal, apesar do emprego fraco nos EUA.",
+      "t": "Dólar passa de R$ 5,70 e sobe 3,5% na semana mesmo com payroll fraco",
+      "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-04",
+      "f": "Safras & Mercado",
+      "r": "Copom e Fed decidem juros na quarta (9); USDA divulga oferta e demanda na quinta (10) e IPCA de novembro sai na sexta (11).",
+      "t": "Semana tem Copom, Fed e relatório do USDA",
+      "u": "https://safras.com.br/entre-7-e-11-de-dezembro-confira-os-destaques-da-agenda-agro"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-04",
+      "f": "Wisevoter",
+      "r": "Projeção de consumo doméstico americano caiu 100 mil fardos, para 1,4 milhão; novo relatório global sai em 10 de dezembro.",
+      "t": "USDA reduz previsão de consumo de algodão nos EUA",
+      "u": "https://wisevoter.com/world/2026/12/04/usda-cuts-domestic-cotton-consumption-forecast"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-04",
+      "f": "Safras & Mercado",
+      "r": "Indústria compra pouco; em São Paulo a pluma chegou a R$ 145,50/@ e em Rondonópolis a R$ 137,77/@, com alta semanal.",
+      "t": "Mercado físico de algodão tem ritmo desigual entre regiões",
+      "u": "https://safras.com.br/mercado-fisico-de-algodao-apresenta-ritmos-distintos-de-negociacao-entre-regioes-do-brasil"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-04",
+      "f": "Investing.com / Reuters",
+      "r": "Dados fracos de emprego e aumento dos estoques americanos pesaram sobre as cotações do petróleo.",
+      "t": "Petróleo cai com corte de vagas e estoques maiores nos EUA",
+      "u": "https://br.investing.com/news/economy-news/petroleo-cai-apos-queda-no-numero-de-empregos-e-aumento-nos-estoques-nos-eua-2145891"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-03",
+      "f": "BBM",
+      "r": "Embarques do ano estimados em 3,453 milhões de t; produção revista para 4,287 milhões de t.",
+      "t": "Anea eleva previsão de exportação de algodão do Brasil em 2026",
+      "u": "https://www.bbmbolsa.com.br/anea-eleva-estimativa-de-exportacao-de-algodao-no-ultimo-levantamento-de-2026/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-02",
+      "f": "Boca Notícias / Cepea",
+      "r": "Média mensal do indicador Cepea foi R$ 4,1969/lp, puxada por NY e dólar; preço interno ficou 5,8% abaixo da paridade de exportação.",
+      "t": "Pluma acumula alta de 2,14% em novembro no mercado interno",
+      "u": "https://boca.com.br/agronegocio/cotacao-algodao-pluma-alta-novembro"
+    }
+  ]
 }
