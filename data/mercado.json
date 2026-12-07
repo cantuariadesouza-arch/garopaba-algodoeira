@@ -1,5 +1,5 @@
 {
-  "atualizado": "07/12/2026 12:38",
+  "atualizado": "07/12/2026 16:43",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -178,6 +178,10 @@
     {
       "d": "2026-12-04",
       "v": 6.1728
+    },
+    {
+      "d": "2026-12-07",
+      "v": 6.1617
     }
   ],
   "eurCom": [
@@ -369,7 +373,7 @@
       "v": 24186.78
     }
   ],
-  "nota": "Euro ainda sem cotação comercial confirmada hoje (mostra a PTAX de 04/12); dólar e ICE NY mostram o último valor confirmado do dia.",
+  "nota": "Euro sem cotação comercial confirmada hoje: mostra a PTAX de 07/12; NY mostra o último valor confirmado do dia.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -477,7 +481,7 @@
     },
     {
       "d": "2026-12-07",
-      "v": 5.641
+      "v": 5.67
     }
   ],
   "usdCom": [
@@ -544,5 +548,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "07/12 16:09"
+  "verificado": "07/12 16:43"
 }
