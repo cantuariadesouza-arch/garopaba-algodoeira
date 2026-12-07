@@ -3,10 +3,26 @@
     {
       "c": "Câmbio",
       "d": "2026-12-07",
-      "f": "Brasil 247",
-      "r": "Moeda subia 0,09%, a R$ 5,7131, por volta das 9h10; mercado aguarda a PEC de ajuste fiscal após payroll fraco nos EUA.",
-      "t": "Dólar fica perto da estabilidade à espera do novo pacote fiscal",
-      "u": "https://www.brasil247.com/economia/dolar-opera-perto-da-estabilidade-a-espera-de-detalhes-do-novo-pacote-fiscal/"
+      "f": "Investing.com / Reuters",
+      "r": "Às 11h29 o dólar à vista caía 1,26%, a R$ 5,6363, com investidores à espera dos detalhes da proposta fiscal do governo.",
+      "t": "Dólar recua antes do anúncio do novo pacote fiscal",
+      "u": "https://br.investing.com/news/forex-news/dolar-oscila-perto-da-estabilidade-com-mercado-a-espera-de-nova-proposta-fiscal-2146849"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-07",
+      "f": "Investing.com / Reuters",
+      "r": "Importações indianas em 2026/27 devem subir 32%; produção cai 11,2%, menor desde 2005/06, abrindo espaço para exportadores como o Brasil.",
+      "t": "Seca derruba safra da Índia e país deve importar volume recorde de algodão",
+      "u": "https://br.investing.com/news/commodities-news/india-deve-ter-importacao-recorde-de-algodao-conforme-el-nino-reduz-drasticamente-a-producao-2146911"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-07",
+      "f": "PN7",
+      "r": "Foram 382 mil toneladas exportadas; preço médio subiu 11,9%, para US$ 1.781,9/t, e a receita cresceu 6,3%.",
+      "t": "Embarques de algodão do Brasil caem 5,1% em novembro, mas receita sobe",
+      "u": "https://pn7.com.br/exportacoes-brasileiras-algodao-novembro-2026"
     },
     {
       "c": "Economia",
@@ -63,22 +79,6 @@
       "r": "Dados fracos de emprego e aumento dos estoques americanos pesaram sobre as cotações do petróleo.",
       "t": "Petróleo cai com corte de vagas e estoques maiores nos EUA",
       "u": "https://br.investing.com/news/economy-news/petroleo-cai-apos-queda-no-numero-de-empregos-e-aumento-nos-estoques-nos-eua-2145891"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-03",
-      "f": "BBM",
-      "r": "Embarques do ano estimados em 3,453 milhões de t; produção revista para 4,287 milhões de t.",
-      "t": "Anea eleva previsão de exportação de algodão do Brasil em 2026",
-      "u": "https://www.bbmbolsa.com.br/anea-eleva-estimativa-de-exportacao-de-algodao-no-ultimo-levantamento-de-2026/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-02",
-      "f": "Boca Notícias / Cepea",
-      "r": "Média mensal do indicador Cepea foi R$ 4,1969/lp, puxada por NY e dólar; preço interno ficou 5,8% abaixo da paridade de exportação.",
-      "t": "Pluma acumula alta de 2,14% em novembro no mercado interno",
-      "u": "https://boca.com.br/agronegocio/cotacao-algodao-pluma-alta-novembro"
     }
   ]
 }
