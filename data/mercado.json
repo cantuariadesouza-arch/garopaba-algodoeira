@@ -369,7 +369,7 @@
       "v": 24186.78
     }
   ],
-  "nota": "Euro ainda sem cotação comercial confirmada hoje (mostra a PTAX de 04/12); ICE NY mostra o último valor confirmado.",
+  "nota": "Euro ainda sem cotação comercial confirmada hoje (mostra a PTAX de 04/12); dólar e ICE NY mostram o último valor confirmado do dia.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -544,5 +544,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "07/12 12:38"
+  "verificado": "07/12 13:09"
 }
