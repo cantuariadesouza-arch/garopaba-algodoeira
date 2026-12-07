@@ -1,6 +1,22 @@
 {
   "itens": [
     {
+      "c": "Economia",
+      "d": "2026-12-07",
+      "f": "Times Brasil",
+      "r": "Índice fechou a 168.866,78 pontos, quinto pregão de queda, com bancos pressionados pela maior tributação prevista no novo pacote.",
+      "t": "Ibovespa cai 0,83% com pacote fiscal que eleva impostos de bancos",
+      "u": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-cai-083-apos-pacote-fiscal-frustrar-mercado-com-mais-impostos-para-bancos-e-investidores/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-07",
+      "f": "NBC Palm Springs",
+      "r": "S&P 500 recuou 1,02%, a 7.222,54 pontos; Nasdaq caiu 1,49%, a 23.826,04, e Dow perdeu 0,67%.",
+      "t": "Bolsas de Nova York fecham em queda na segunda",
+      "u": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/07/wall-street-closes-lower-as-dow-sp-500-and-nasdaq-decline"
+    },
+    {
       "c": "Câmbio",
       "d": "2026-12-07",
       "f": "BPMoney",
@@ -59,26 +75,10 @@
     {
       "c": "Algodão",
       "d": "2026-12-04",
-      "f": "Wisevoter",
-      "r": "Projeção de consumo doméstico americano caiu 100 mil fardos, para 1,4 milhão; novo relatório global sai em 10 de dezembro.",
-      "t": "USDA reduz previsão de consumo de algodão nos EUA",
-      "u": "https://wisevoter.com/world/2026/12/04/usda-cuts-domestic-cotton-consumption-forecast"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-04",
       "f": "Safras & Mercado",
       "r": "Indústria compra pouco; em São Paulo a pluma chegou a R$ 145,50/@ e em Rondonópolis a R$ 137,77/@, com alta semanal.",
       "t": "Mercado físico de algodão tem ritmo desigual entre regiões",
       "u": "https://safras.com.br/mercado-fisico-de-algodao-apresenta-ritmos-distintos-de-negociacao-entre-regioes-do-brasil"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-04",
-      "f": "Investing.com / Reuters",
-      "r": "Dados fracos de emprego e aumento dos estoques americanos pesaram sobre as cotações do petróleo.",
-      "t": "Petróleo cai com corte de vagas e estoques maiores nos EUA",
-      "u": "https://br.investing.com/news/economy-news/petroleo-cai-apos-queda-no-numero-de-empregos-e-aumento-nos-estoques-nos-eua-2145891"
     }
   ]
 }
