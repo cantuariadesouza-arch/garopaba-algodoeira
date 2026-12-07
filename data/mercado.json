@@ -1,5 +1,5 @@
 {
-  "atualizado": "07/12/2026 18:09",
+  "atualizado": "07/12/2026 18:38",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -181,7 +181,7 @@
     },
     {
       "d": "2026-12-07",
-      "v": 6.1617
+      "v": 6.1805
     }
   ],
   "eurCom": [
@@ -208,7 +208,7 @@
   ],
   "fonte": {
     "esalq": "CEPEA/ESALQ 8 dias",
-    "eur": "PTAX BCB",
+    "eur": "Comercial (intradia)",
     "eurCom": "Comercial (fechamento)",
     "ice": "ICE NY Mar/27",
     "usd": "Comercial (intradia)",
@@ -373,7 +373,7 @@
       "v": 24186.78
     }
   ],
-  "nota": "Euro sem cotação comercial confirmada hoje: mostra a PTAX de 07/12; dólar comercial de fechamento; NY mostra o último valor confirmado do dia.",
+  "nota": "ESALQ de 07/12 ainda não divulgado.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -481,7 +481,7 @@
     },
     {
       "d": "2026-12-07",
-      "v": 5.6914
+      "v": 5.6869
     }
   ],
   "usdCom": [
@@ -548,5 +548,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "07/12 18:09"
+  "verificado": "07/12 18:38"
 }
