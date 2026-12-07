@@ -2,6 +2,30 @@
   "itens": [
     {
       "c": "Câmbio",
+      "d": "2026-12-07",
+      "f": "Jovem Pan / Reuters",
+      "r": "Moeda comercial abriu a segunda-feira cotada a R$ 5,6996, recuo de 0,07% ante o fechamento de sexta, de R$ 5,7034.",
+      "t": "Dólar abre a semana em leve queda, perto de R$ 5,70",
+      "u": "https://jovempan.com.br/economia/dolar-abre-07-12-2026"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-07",
+      "f": "InfoMoney",
+      "r": "Mercado elevou IPCA de 2027 para 5,32% e cortou PIB de 2027 para 0,71%; dólar projetado em R$ 5,60 no fim de 2026.",
+      "t": "Focus mantém Selic em 13,75% e eleva inflação esperada",
+      "u": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-macroeconomicas-07122026/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-06",
+      "f": "Notícias do Campo",
+      "r": "Contrato março/27 terminou sexta a 89,27 ¢/lb, alta de 0,67% no dia e de 5,97% na semana; dezembro subiu 7,44%.",
+      "t": "Algodão em NY fecha semana com forte alta",
+      "u": "https://noticiasdocampo.com.br/algodao-sobe-em-nova-york/"
+    },
+    {
+      "c": "Câmbio",
       "d": "2026-12-04",
       "f": "InfoMoney",
       "r": "Moeda americana fechou em alta na sexta, pressionada pelo adiamento do pacote fiscal, apesar do emprego fraco nos EUA.",
@@ -11,26 +35,10 @@
     {
       "c": "Economia",
       "d": "2026-12-04",
-      "f": "Bora Investir (B3)",
-      "r": "Índice fechou aos 170.284 pontos à espera do pacote fiscal; em Nova York, Nasdaq caiu 2,37% e S&P 500, 1,48%.",
-      "t": "Ibovespa recua 0,25% e perde 3,56% na semana",
-      "u": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-e-fecha-semana-com-356-a-espera-do-pacote-fiscal-dolar-vai-a-r-570/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-04",
-      "f": "Investing.com / Reuters",
-      "r": "Dados fracos de emprego e aumento dos estoques americanos pesaram sobre as cotações do petróleo.",
-      "t": "Petróleo cai com corte de vagas e estoques maiores nos EUA",
-      "u": "https://br.investing.com/news/economy-news/petroleo-cai-apos-queda-no-numero-de-empregos-e-aumento-nos-estoques-nos-eua-2145891"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-04",
-      "f": "Piranot / Banco Central",
-      "r": "Taxa oficial do Banco Central subiu 1,55% sobre quinta; euro PTAX foi a R$ 6,1728.",
-      "t": "PTAX do dólar fecha a R$ 5,6934 nesta sexta",
-      "u": "https://www.piranot.com.br/2026/12/04/noticias/economia/dolar-ptax-fecha-em-r-56934-nesta-sexta-feira-04-12-2026-veja-a/"
+      "f": "Safras & Mercado",
+      "r": "Copom e Fed decidem juros na quarta (9); USDA divulga oferta e demanda na quinta (10) e IPCA de novembro sai na sexta (11).",
+      "t": "Semana tem Copom, Fed e relatório do USDA",
+      "u": "https://safras.com.br/entre-7-e-11-de-dezembro-confira-os-destaques-da-agenda-agro"
     },
     {
       "c": "Algodão",
@@ -51,10 +59,10 @@
     {
       "c": "Economia",
       "d": "2026-12-04",
-      "f": "SpaceMoney",
-      "r": "Governo prepara pacote de R$ 70 bi a R$ 80 bi por ano via PEC e projeto de lei; payroll dos EUA mexe com juros do Fed.",
-      "t": "Payroll americano e ajuste fiscal orientam o câmbio nesta sexta",
-      "u": "https://www.spacemoney.com.br/economia/dolar-hoje/dolar-payroll-pacote-fiscal/"
+      "f": "Investing.com / Reuters",
+      "r": "Dados fracos de emprego e aumento dos estoques americanos pesaram sobre as cotações do petróleo.",
+      "t": "Petróleo cai com corte de vagas e estoques maiores nos EUA",
+      "u": "https://br.investing.com/news/economy-news/petroleo-cai-apos-queda-no-numero-de-empregos-e-aumento-nos-estoques-nos-eua-2145891"
     },
     {
       "c": "Algodão",
@@ -63,14 +71,6 @@
       "r": "Embarques do ano estimados em 3,453 milhões de t; produção revista para 4,287 milhões de t.",
       "t": "Anea eleva previsão de exportação de algodão do Brasil em 2026",
       "u": "https://www.bbmbolsa.com.br/anea-eleva-estimativa-de-exportacao-de-algodao-no-ultimo-levantamento-de-2026/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-03",
-      "f": "Wisevoter",
-      "r": "Março/27 fechou a 88,50 ¢/lb na quarta, após tocar 89,80, maior nível desde setembro.",
-      "t": "Algodão em NY recua levemente após seis altas seguidas",
-      "u": "https://wisevoter.com/world/2026/12/03/cotton-futures-snap-six-session-rally"
     },
     {
       "c": "Algodão",
