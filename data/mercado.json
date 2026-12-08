@@ -381,7 +381,7 @@
       "v": 23826.04
     }
   ],
-  "nota": "ESALQ de 07/12 ainda não divulgado; nova tentativa amanhã às 7h. Euro comercial e dólar futuro de 07/12 sem fechamento confirmado.",
+  "nota": "ESALQ de 07/12 ainda não divulgado.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -564,5 +564,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "07/12 19:40"
+  "verificado": "08/12 06:53"
 }
