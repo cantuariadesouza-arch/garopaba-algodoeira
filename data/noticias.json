@@ -1,20 +1,36 @@
 {
   "itens": [
     {
+      "c": "Câmbio",
+      "d": "2026-12-08",
+      "f": "Jovem Pan",
+      "r": "Moeda americana começou o pregão de 8/12 a R$ 5,7013, alta de 0,25% sobre o fechamento de R$ 5,6869, segundo a Reuters.",
+      "t": "Dólar abre terça em alta, perto de R$ 5,70",
+      "u": "https://jovempan.com.br/economia/dolar-abre-08-12-2026/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-07",
+      "f": "Forbes Agro / Reuters",
+      "r": "Contrato março subiu mais de 1% na segunda, maior nível desde 2 de setembro, com expectativa de demanda indiana e volta dos fundos.",
+      "t": "Algodão em NY passa de 90 centavos e atinge máxima em três meses",
+      "u": "https://forbes.com.br/forbes-agro/2026/12/algodao-atinge-maxima-em-3-meses-em-ny-por-melhores-perspectivas-de-exportacao/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-07",
+      "f": "brapi / Valor",
+      "r": "Pesquisa com 115 instituições prevê Selic mantida em 13,75% na quarta (9); 34 delas não esperam corte algum em 2027.",
+      "t": "Copom decide Selic na quarta com aposta unânime de manutenção em 13,75%",
+      "u": "https://brapi.dev/news/com-selic-em-13-75-copom-decide-juros-na-quarta-ipca-sai-acb51070"
+    },
+    {
       "c": "Economia",
       "d": "2026-12-07",
       "f": "Times Brasil",
       "r": "Índice fechou a 168.866,78 pontos, quinto pregão de queda, com bancos pressionados pela maior tributação prevista no novo pacote.",
       "t": "Ibovespa cai 0,83% com pacote fiscal que eleva impostos de bancos",
       "u": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-cai-083-apos-pacote-fiscal-frustrar-mercado-com-mais-impostos-para-bancos-e-investidores/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-07",
-      "f": "NBC Palm Springs",
-      "r": "S&P 500 recuou 1,02%, a 7.222,54 pontos; Nasdaq caiu 1,49%, a 23.826,04, e Dow perdeu 0,67%.",
-      "t": "Bolsas de Nova York fecham em queda na segunda",
-      "u": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/07/wall-street-closes-lower-as-dow-sp-500-and-nasdaq-decline"
     },
     {
       "c": "Câmbio",
@@ -55,22 +71,6 @@
       "r": "Contrato março/27 terminou sexta a 89,27 ¢/lb, alta de 0,67% no dia e de 5,97% na semana; dezembro subiu 7,44%.",
       "t": "Algodão em NY fecha semana com forte alta",
       "u": "https://noticiasdocampo.com.br/algodao-sobe-em-nova-york/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-04",
-      "f": "InfoMoney",
-      "r": "Moeda americana fechou em alta na sexta, pressionada pelo adiamento do pacote fiscal, apesar do emprego fraco nos EUA.",
-      "t": "Dólar passa de R$ 5,70 e sobe 3,5% na semana mesmo com payroll fraco",
-      "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-04",
-      "f": "Safras & Mercado",
-      "r": "Copom e Fed decidem juros na quarta (9); USDA divulga oferta e demanda na quinta (10) e IPCA de novembro sai na sexta (11).",
-      "t": "Semana tem Copom, Fed e relatório do USDA",
-      "u": "https://safras.com.br/entre-7-e-11-de-dezembro-confira-os-destaques-da-agenda-agro"
     },
     {
       "c": "Algodão",
