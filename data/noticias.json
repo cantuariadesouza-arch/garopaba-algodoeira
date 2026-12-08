@@ -19,6 +19,14 @@
     {
       "c": "Algodão",
       "d": "2026-12-08",
+      "f": "Conexão Tocantins",
+      "r": "Fim do vazio sanitário em 10/12 abre plantio; cadastro da primeira safra vai até 15/01/2027 e da safrinha até 30/03.",
+      "t": "Tocantins libera plantio de algodão a partir de sexta-feira (11)",
+      "u": "https://conexaoto.com.br/2026/12/08/plantio-de-algodao-no-tocantins-esta-autorizado-a-partir-desta-semana"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-08",
       "f": "Mais Soja / Imea",
       "r": "Imea projeta 1,44 milhão de hectares; pluma em MT subiu 3,99% na semana, média de R$ 137,15/@.",
       "t": "Área de algodão em Mato Grosso deve crescer 4,84% na safra 26/27",
@@ -71,14 +79,6 @@
       "r": "Mercado elevou IPCA de 2027 para 5,32% e cortou PIB de 2027 para 0,71%; dólar projetado em R$ 5,60 no fim de 2026.",
       "t": "Focus mantém Selic em 13,75% e eleva inflação esperada",
       "u": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-macroeconomicas-07122026/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-04",
-      "f": "Safras & Mercado",
-      "r": "Referência em São Paulo subiu para R$ 145,50/@; Rondonópolis a R$ 137,77/@; plantio brasileiro em 0,8%.",
-      "t": "Mercado físico de algodão tem ritmos diferentes entre regiões",
-      "u": "https://safras.com.br/mercado-fisico-de-algodao-apresenta-ritmos-distintos-de-negociacao-entre-regioes-do-brasil"
     }
   ]
 }
