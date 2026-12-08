@@ -1,20 +1,20 @@
 {
   "itens": [
     {
+      "c": "Câmbio",
+      "d": "2026-12-08",
+      "f": "Agenda do Poder",
+      "r": "Moeda subia cerca de 1% por volta das 14h, a R$ 5,748, após máxima de R$ 5,798; Bolsa recuava.",
+      "t": "Dólar chega perto de R$ 5,80 com desconfiança sobre o ajuste fiscal",
+      "u": "https://agendadopoder.com.br/dolar-bate-r-580-e-bolsa-cai-com-desconfianca-sobre-ajuste-fiscal/"
+    },
+    {
       "c": "Algodão",
       "d": "2026-12-08",
       "f": "Boca",
       "r": "Contrato de referência caía 0,81%, para 88,72 ¢/lb, após ter superado 90 centavos na véspera.",
       "t": "Algodão devolve parte da alta e recua em Nova York nesta terça",
       "u": "https://boca.com.br/agronegocio/mercados-agricolas-cafe-e-cacau-em-queda-acucar-em-alta"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-08",
-      "f": "CNN Brasil",
-      "r": "Moeda americana era vendida a R$ 5,7765 por volta das 12h30, com máxima de R$ 5,7995; Ibovespa recuava.",
-      "t": "Dólar dispara mais de 1% com reação ao pacote fiscal",
-      "u": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-8-dezembro-2026"
     },
     {
       "c": "Algodão",
@@ -49,14 +49,6 @@
       "u": "https://brapi.dev/news/com-selic-em-13-75-copom-decide-juros-na-quarta-ipca-sai-acb51070"
     },
     {
-      "c": "Economia",
-      "d": "2026-12-07",
-      "f": "Times Brasil",
-      "r": "Índice fechou a 168.866,78 pontos, quinto pregão de queda, com bancos pressionados pela maior tributação prevista no novo pacote.",
-      "t": "Ibovespa cai 0,83% com pacote fiscal que eleva impostos de bancos",
-      "u": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-cai-083-apos-pacote-fiscal-frustrar-mercado-com-mais-impostos-para-bancos-e-investidores/"
-    },
-    {
       "c": "Algodão",
       "d": "2026-12-07",
       "f": "Investing.com / Reuters",
@@ -79,6 +71,14 @@
       "r": "Mercado elevou IPCA de 2027 para 5,32% e cortou PIB de 2027 para 0,71%; dólar projetado em R$ 5,60 no fim de 2026.",
       "t": "Focus mantém Selic em 13,75% e eleva inflação esperada",
       "u": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-macroeconomicas-07122026/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-04",
+      "f": "Safras & Mercado",
+      "r": "Referência em São Paulo subiu para R$ 145,50/@; Rondonópolis a R$ 137,77/@; plantio brasileiro em 0,8%.",
+      "t": "Mercado físico de algodão tem ritmos diferentes entre regiões",
+      "u": "https://safras.com.br/mercado-fisico-de-algodao-apresenta-ritmos-distintos-de-negociacao-entre-regioes-do-brasil"
     }
   ]
 }
