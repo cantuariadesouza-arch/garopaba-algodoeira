@@ -3,10 +3,34 @@
     {
       "c": "Câmbio",
       "d": "2026-12-08",
-      "f": "BPMoney",
-      "r": "Moeda chegou a passar de R$ 5,80 durante o dia e terminou a R$ 5,724 na venda, alta de 0,53%.",
-      "t": "Dólar fecha em alta a R$ 5,72 com desconfiança sobre o pacote fiscal",
-      "u": "https://bpmoney.com.br/mercado/cambio/dolar-fecha-alta-572-pacote-fiscal-08122026"
+      "f": "InfoMoney",
+      "r": "Moeda americana chegou perto de R$ 5,80 durante a sessão, mas reduziu a alta no fim do dia, véspera do Copom.",
+      "t": "Dólar recua das máximas, mas fecha em alta a R$ 5,72 com críticas ao pacote fiscal",
+      "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-08",
+      "f": "Suno",
+      "r": "Índice recuou 0,68%, aos 167.726,17 pontos, pressionado pelo pacote fiscal; dólar comercial subiu 0,57%, a R$ 5,724.",
+      "t": "Ibovespa cai pela sexta sessão seguida; Banco do Brasil sobe 7%",
+      "u": "https://www.suno.com.br/noticias/ibovespa-hoje-banco-do-brasil-bbas3/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-08",
+      "f": "Investing.com",
+      "r": "Bolsa e câmbio digerem o novo pacote fiscal do governo antes das decisões de juros no Brasil e nos EUA nesta quarta.",
+      "t": "Mercado reage ao pacote fiscal e a dados do varejo na véspera do Copom",
+      "u": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-reacao-ao-pacote-fiscal-varejo-e-vespera-do-copom-2147935"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-08",
+      "f": "Jovem Pan",
+      "r": "Moeda europeia oscilou entre R$ 6,1652 e R$ 6,2954 na sessão; fechamento anterior foi R$ 6,1822.",
+      "t": "Euro comercial sobe 0,31% e fecha a R$ 6,2016",
+      "u": "https://jovempan.com.br/economia/euro-fecha-08-12-2026/"
     },
     {
       "c": "Algodão",
@@ -42,22 +66,6 @@
     },
     {
       "c": "Algodão",
-      "d": "2026-12-08",
-      "f": "Wisevoter",
-      "r": "Março/27 fechou a segunda a 89,44 ¢/lb após oscilar até 90,52, primeira vez acima de 90 desde setembro.",
-      "t": "Contrato março do algodão supera 90 centavos em Nova York",
-      "u": "https://wisevoter.com/world/2026/12/08/cotton-futures-cross-90-cents-pound"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-07",
-      "f": "brapi / Valor",
-      "r": "Pesquisa com 115 instituições prevê Selic mantida em 13,75% na quarta (9); 34 delas não esperam corte algum em 2027.",
-      "t": "Copom decide Selic na quarta com aposta unânime de manutenção em 13,75%",
-      "u": "https://brapi.dev/news/com-selic-em-13-75-copom-decide-juros-na-quarta-ipca-sai-acb51070"
-    },
-    {
-      "c": "Algodão",
       "d": "2026-12-07",
       "f": "Investing.com / Reuters",
       "r": "Importações indianas em 2026/27 devem subir 32%; produção cai 11,2%, menor desde 2005/06, abrindo espaço para exportadores como o Brasil.",
@@ -71,14 +79,6 @@
       "r": "Foram 382 mil toneladas exportadas; preço médio subiu 11,9%, para US$ 1.781,9/t, e a receita cresceu 6,3%.",
       "t": "Embarques de algodão do Brasil caem 5,1% em novembro, mas receita sobe",
       "u": "https://pn7.com.br/exportacoes-brasileiras-algodao-novembro-2026"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-07",
-      "f": "InfoMoney",
-      "r": "Mercado elevou IPCA de 2027 para 5,32% e cortou PIB de 2027 para 0,71%; dólar projetado em R$ 5,60 no fim de 2026.",
-      "t": "Focus mantém Selic em 13,75% e eleva inflação esperada",
-      "u": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-macroeconomicas-07122026/"
     }
   ]
 }
