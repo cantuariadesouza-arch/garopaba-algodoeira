@@ -1,84 +1,84 @@
 {
-  "itens": [
-    {
-      "c": "Algodão",
-      "d": "2026-12-09",
-      "f": "Safras & Mercado",
-      "r": "Março/27 fechou a 91,18 ¢/lb, alta de 1,64 centavo (1,8%); mercado aguarda o WASDE desta quinta-feira.",
-      "t": "Algodão dispara em NY com dólar fraco antes do relatório do USDA",
-      "u": "https://safras.com.br/algodao-fecha-em-forte-alta-em-ny-com-dolar-fraco-e-expectativa-pelo-usda"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-09",
-      "f": "InfoMoney",
-      "r": "Moeda caiu 0,66%; Fed elevou juros em 0,25 ponto para 4%–4,25% e sinalizou mais altas em 2027.",
-      "t": "Dólar fecha em R$ 5,686 após Fed subir juros, à espera do Copom",
-      "u": "https://infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-09",
-      "f": "Piranot",
-      "r": "Taxa oficial do Banco Central, referência para contratos de câmbio de exportação, foi divulgada em dia de Superquarta.",
-      "t": "PTAX do dólar fica em R$ 5,6853 nesta quarta-feira",
-      "u": "https://www.piranot.com.br/2026/12/09/noticias/economia/dolar-ptax-fecha-em-r-56853-nesta-quarta-feira-09-12-2026-veja-a/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-09",
-      "f": "TV Sim Brasil",
-      "r": "Expectativa é de Copom estável e Fed subindo 0,25 ponto para 4%–4,25%, com PCE americano em 3,8% em 12 meses.",
-      "t": "Superquarta: mercado aposta em Selic mantida em 13,75% e alta de juros nos EUA",
-      "u": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/09/copom-deve-manter-selic-13-75-alta-juros-eua"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-09",
-      "f": "Folha Agrícola / Cepea",
-      "r": "Cepea aponta alta acompanhando o mercado externo; exportações do ano já somam 3,04 milhões de toneladas, recorde da série Secex.",
-      "t": "Vendedores firmes levam pluma ao maior preço nominal em mais de três anos",
-      "u": "https://folhaagricola.com.br/2026/12/09/algodao-com-vendedor-firme-precos-sobem-neste-comeco-de-mes/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-08",
-      "f": "CNN Brasil",
-      "r": "Maior área no Brasil e recuperação nos EUA podem gerar excedente global; março/27 fechou a 89,54 ¢/lb em NY (+0,11%).",
-      "t": "StoneX vê risco de preços do algodão mais fracos em 2027",
-      "u": "https://www.cnnbrasil.com.br/agro/precos-do-algodao-podem-perder-forca-em-2027-com-aumento-da-oferta-global/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-08",
-      "f": "Investing.com",
-      "r": "Bolsa e câmbio digerem o novo pacote fiscal do governo antes das decisões de juros no Brasil e nos EUA nesta quarta.",
-      "t": "Mercado reage ao pacote fiscal e a dados do varejo na véspera do Copom",
-      "u": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-reacao-ao-pacote-fiscal-varejo-e-vespera-do-copom-2147935"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-08",
-      "f": "Conexão Tocantins",
-      "r": "Fim do vazio sanitário em 10/12 abre plantio; cadastro da primeira safra vai até 15/01/2027 e da safrinha até 30/03.",
-      "t": "Tocantins libera plantio de algodão a partir de sexta-feira (11)",
-      "u": "https://conexaoto.com.br/2026/12/08/plantio-de-algodao-no-tocantins-esta-autorizado-a-partir-desta-semana"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-08",
-      "f": "Mais Soja / Imea",
-      "r": "Imea projeta 1,44 milhão de hectares; pluma em MT subiu 3,99% na semana, média de R$ 137,15/@.",
-      "t": "Área de algodão em Mato Grosso deve crescer 4,84% na safra 26/27",
-      "u": "https://maissoja.com.br/imea-area-de-algodao-em-mt-deve-crescer-484-na-safra-26-27-e-atingir-144-milhao-de-hectares"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-07",
-      "f": "Safras & Mercado / Anea",
-      "r": "Brasil embarcou 382 mil toneladas em novembro, com receita de US$ 680,7 milhões; preço médio subiu 11,9%, a US$ 1,80/kg FOB.",
-      "t": "Exportação de algodão tem o segundo maior volume para novembro",
-      "u": "https://safras.com.br/brasil-registra-segundo-maior-volume-de-exportacoes-de-algodao-para-novembro-e-receita-cresce-63/"
-    }
-  ]
+ "itens": [
+  {
+   "c": "Algodão",
+   "d": "2026-12-09",
+   "f": "Safras & Mercado",
+   "r": "Março/27 fechou a 91,18 ¢/lb, alta de 1,64 centavo (1,8%); mercado aguarda o WASDE desta quinta-feira.",
+   "t": "Algodão dispara em NY com dólar fraco antes do relatório do USDA",
+   "u": "https://safras.com.br/algodao-fecha-em-forte-alta-em-ny-com-dolar-fraco-e-expectativa-pelo-usda"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-09",
+   "f": "InfoMoney",
+   "r": "Moeda caiu 0,66%; Fed elevou juros em 0,25 ponto para 4%–4,25% e sinalizou mais altas em 2027.",
+   "t": "Dólar fecha em R$ 5,686 após Fed subir juros, à espera do Copom",
+   "u": "https://infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-09",
+   "f": "Piranot",
+   "r": "Taxa oficial do Banco Central, referência para contratos de câmbio de exportação, foi divulgada em dia de Superquarta.",
+   "t": "PTAX do dólar fica em R$ 5,6853 nesta quarta-feira",
+   "u": "https://www.piranot.com.br/2026/12/09/noticias/economia/dolar-ptax-fecha-em-r-56853-nesta-quarta-feira-09-12-2026-veja-a/"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-09",
+   "f": "TV Sim Brasil",
+   "r": "Expectativa é de Copom estável e Fed subindo 0,25 ponto para 4%–4,25%, com PCE americano em 3,8% em 12 meses.",
+   "t": "Superquarta: mercado aposta em Selic mantida em 13,75% e alta de juros nos EUA",
+   "u": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/09/copom-deve-manter-selic-13-75-alta-juros-eua"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-09",
+   "f": "Folha Agrícola / Cepea",
+   "r": "Cepea aponta alta acompanhando o mercado externo; exportações do ano já somam 3,04 milhões de toneladas, recorde da série Secex.",
+   "t": "Vendedores firmes levam pluma ao maior preço nominal em mais de três anos",
+   "u": "https://folhaagricola.com.br/2026/12/09/algodao-com-vendedor-firme-precos-sobem-neste-comeco-de-mes/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-08",
+   "f": "CNN Brasil",
+   "r": "Maior área no Brasil e recuperação nos EUA podem gerar excedente global; março/27 fechou a 89,54 ¢/lb em NY (+0,11%).",
+   "t": "StoneX vê risco de preços do algodão mais fracos em 2027",
+   "u": "https://www.cnnbrasil.com.br/agro/precos-do-algodao-podem-perder-forca-em-2027-com-aumento-da-oferta-global/"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-08",
+   "f": "Investing.com",
+   "r": "Bolsa e câmbio digerem o novo pacote fiscal do governo antes das decisões de juros no Brasil e nos EUA nesta quarta.",
+   "t": "Mercado reage ao pacote fiscal e a dados do varejo na véspera do Copom",
+   "u": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-reacao-ao-pacote-fiscal-varejo-e-vespera-do-copom-2147935"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-08",
+   "f": "Conexão Tocantins",
+   "r": "Fim do vazio sanitário em 10/12 abre plantio; cadastro da primeira safra vai até 15/01/2027 e da safrinha até 30/03.",
+   "t": "Tocantins libera plantio de algodão a partir de sexta-feira (11)",
+   "u": "https://conexaoto.com.br/2026/12/08/plantio-de-algodao-no-tocantins-esta-autorizado-a-partir-desta-semana"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-08",
+   "f": "Mais Soja / Imea",
+   "r": "Imea projeta 1,44 milhão de hectares; pluma em MT subiu 3,99% na semana, média de R$ 137,15/@.",
+   "t": "Área de algodão em Mato Grosso deve crescer 4,84% na safra 26/27",
+   "u": "https://maissoja.com.br/imea-area-de-algodao-em-mt-deve-crescer-484-na-safra-26-27-e-atingir-144-milhao-de-hectares"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-07",
+   "f": "Safras & Mercado / Anea",
+   "r": "Brasil embarcou 382 mil toneladas em novembro, com receita de US$ 680,7 milhões; preço médio subiu 11,9%, a US$ 1,80/kg FOB.",
+   "t": "Exportação de algodão tem o segundo maior volume para novembro",
+   "u": "https://safras.com.br/brasil-registra-segundo-maior-volume-de-exportacoes-de-algodao-para-novembro-e-receita-cresce-63/"
+  }
+ ]
 }
