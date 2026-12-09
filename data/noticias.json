@@ -3,10 +3,10 @@
   {
    "c": "Câmbio",
    "d": "2026-12-09",
-   "f": "Jovem Pan",
-   "r": "Moeda americana começou o dia cotada a R$ 5,7055, recuo de 0,06%, em dia de decisão do Copom e do Fed.",
-   "t": "Dólar abre quarta-feira em leve queda, perto de R$ 5,71",
-   "u": "https://jovempan.com.br/economia/dolar-abre-09-12-2026/"
+   "f": "BP Money",
+   "r": "Às 10h16 a moeda americana era vendida a R$ 5,691, queda de 0,58%, antes das decisões de juros no Brasil e nos EUA.",
+   "t": "Dólar cai abaixo de R$ 5,70 à espera de Fed e Copom",
+   "u": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-cai-abaixo-570-antes-fed-copom-09-12-2026/"
   },
   {
    "c": "Algodão",
@@ -15,6 +15,14 @@
    "r": "Cepea aponta alta acompanhando o mercado externo; exportações do ano já somam 3,04 milhões de toneladas, recorde da série Secex.",
    "t": "Vendedores firmes levam pluma ao maior preço nominal em mais de três anos",
    "u": "https://folhaagricola.com.br/2026/12/09/algodao-com-vendedor-firme-precos-sobem-neste-comeco-de-mes/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-08",
+   "f": "CNN Brasil",
+   "r": "Maior área no Brasil e recuperação nos EUA podem gerar excedente global; março/27 fechou a 89,54 ¢/lb em NY (+0,11%).",
+   "t": "StoneX vê risco de preços do algodão mais fracos em 2027",
+   "u": "https://www.cnnbrasil.com.br/agro/precos-do-algodao-podem-perder-forca-em-2027-com-aumento-da-oferta-global/"
   },
   {
    "c": "Câmbio",
@@ -63,14 +71,6 @@
    "r": "Custo médio chegou a R$ 0,28 por tonelada-quilômetro entre janeiro e novembro, com diesel 12,72% mais caro.",
    "t": "Frete do algodão de Mato Grosso a Santos sobe 17,42% no ano",
    "u": "https://www.nortaomt.com.br/125391-2/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-07",
-   "f": "SBT News",
-   "r": "Após cinco cortes seguidos, a expectativa é de pausa; IPCA de outubro subiu 0,14% e PIB do 3º trimestre caiu 0,4%.",
-   "t": "Mercado prevê Selic mantida em 13,75% no Copom desta quarta",
-   "u": "https://sbtnews.sbt.com.br/noticia/economia/semana-comeca-com-previsao-de-selic-mantida-em-13-75"
   },
   {
    "c": "Algodão",
