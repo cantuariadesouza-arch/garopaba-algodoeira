@@ -1,5 +1,5 @@
 {
-  "atualizado": "09/12/2026 09:38",
+  "atualizado": "09/12/2026 10:36",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -348,7 +348,11 @@
     },
     {
       "d": "2026-12-08",
-      "v": 88.72
+      "v": 89.54
+    },
+    {
+      "d": "2026-12-09",
+      "v": 90.05
     }
   ],
   "nasdaq": [
@@ -413,7 +417,7 @@
       "v": 24026.11
     }
   ],
-  "nota": "Algodão em NY de hoje e ESALQ de 08/12 ainda sem valor confirmado.",
+  "nota": "ESALQ de 08/12 ainda não divulgado nas fontes consultadas.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -656,5 +660,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "09/12 10:09"
+  "verificado": "09/12 10:36"
 }
