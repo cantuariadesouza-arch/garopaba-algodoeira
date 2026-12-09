@@ -1,84 +1,84 @@
 {
- "itens": [
-  {
-   "c": "Câmbio",
-   "d": "2026-12-09",
-   "f": "Jovem Pan",
-   "r": "Moeda americana começou o dia cotada a R$ 5,7055, recuo de 0,06%, em dia de decisão do Copom e do Fed.",
-   "t": "Dólar abre quarta-feira em leve queda, perto de R$ 5,71",
-   "u": "https://jovempan.com.br/economia/dolar-abre-09-12-2026/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-09",
-   "f": "Folha Agrícola / Cepea",
-   "r": "Cepea aponta alta acompanhando o mercado externo; exportações do ano já somam 3,04 milhões de toneladas, recorde da série Secex.",
-   "t": "Vendedores firmes levam pluma ao maior preço nominal em mais de três anos",
-   "u": "https://folhaagricola.com.br/2026/12/09/algodao-com-vendedor-firme-precos-sobem-neste-comeco-de-mes/"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-08",
-   "f": "InfoMoney",
-   "r": "Moeda americana chegou perto de R$ 5,80 durante a sessão, mas reduziu a alta no fim do dia, véspera do Copom.",
-   "t": "Dólar recua das máximas, mas fecha em alta a R$ 5,72 com críticas ao pacote fiscal",
-   "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-08",
-   "f": "Investing.com",
-   "r": "Bolsa e câmbio digerem o novo pacote fiscal do governo antes das decisões de juros no Brasil e nos EUA nesta quarta.",
-   "t": "Mercado reage ao pacote fiscal e a dados do varejo na véspera do Copom",
-   "u": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-reacao-ao-pacote-fiscal-varejo-e-vespera-do-copom-2147935"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-08",
-   "f": "Boca",
-   "r": "Contrato de referência caía 0,81%, para 88,72 ¢/lb, após ter superado 90 centavos na véspera.",
-   "t": "Algodão devolve parte da alta e recua em Nova York nesta terça",
-   "u": "https://boca.com.br/agronegocio/mercados-agricolas-cafe-e-cacau-em-queda-acucar-em-alta"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-08",
-   "f": "Conexão Tocantins",
-   "r": "Fim do vazio sanitário em 10/12 abre plantio; cadastro da primeira safra vai até 15/01/2027 e da safrinha até 30/03.",
-   "t": "Tocantins libera plantio de algodão a partir de sexta-feira (11)",
-   "u": "https://conexaoto.com.br/2026/12/08/plantio-de-algodao-no-tocantins-esta-autorizado-a-partir-desta-semana"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-08",
-   "f": "Mais Soja / Imea",
-   "r": "Imea projeta 1,44 milhão de hectares; pluma em MT subiu 3,99% na semana, média de R$ 137,15/@.",
-   "t": "Área de algodão em Mato Grosso deve crescer 4,84% na safra 26/27",
-   "u": "https://maissoja.com.br/imea-area-de-algodao-em-mt-deve-crescer-484-na-safra-26-27-e-atingir-144-milhao-de-hectares"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-08",
-   "f": "Nortão MT",
-   "r": "Custo médio chegou a R$ 0,28 por tonelada-quilômetro entre janeiro e novembro, com diesel 12,72% mais caro.",
-   "t": "Frete do algodão de Mato Grosso a Santos sobe 17,42% no ano",
-   "u": "https://www.nortaomt.com.br/125391-2/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-07",
-   "f": "SBT News",
-   "r": "Após cinco cortes seguidos, a expectativa é de pausa; IPCA de outubro subiu 0,14% e PIB do 3º trimestre caiu 0,4%.",
-   "t": "Mercado prevê Selic mantida em 13,75% no Copom desta quarta",
-   "u": "https://sbtnews.sbt.com.br/noticia/economia/semana-comeca-com-previsao-de-selic-mantida-em-13-75"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-07",
-   "f": "Investing.com / Reuters",
-   "r": "Importações indianas em 2026/27 devem subir 32%; produção cai 11,2%, menor desde 2005/06, abrindo espaço para exportadores como o Brasil.",
-   "t": "Seca derruba safra da Índia e país deve importar volume recorde de algodão",
-   "u": "https://br.investing.com/news/commodities-news/india-deve-ter-importacao-recorde-de-algodao-conforme-el-nino-reduz-drasticamente-a-producao-2146911"
-  }
- ]
+  "itens": [
+    {
+      "c": "Câmbio",
+      "d": "2026-12-09",
+      "f": "Jovem Pan",
+      "r": "Moeda americana começou o dia cotada a R$ 5,7055, recuo de 0,06%, em dia de decisão do Copom e do Fed.",
+      "t": "Dólar abre quarta-feira em leve queda, perto de R$ 5,71",
+      "u": "https://jovempan.com.br/economia/dolar-abre-09-12-2026/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-09",
+      "f": "Folha Agrícola / Cepea",
+      "r": "Cepea aponta alta acompanhando o mercado externo; exportações do ano já somam 3,04 milhões de toneladas, recorde da série Secex.",
+      "t": "Vendedores firmes levam pluma ao maior preço nominal em mais de três anos",
+      "u": "https://folhaagricola.com.br/2026/12/09/algodao-com-vendedor-firme-precos-sobem-neste-comeco-de-mes/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-08",
+      "f": "InfoMoney",
+      "r": "Moeda americana chegou perto de R$ 5,80 durante a sessão, mas reduziu a alta no fim do dia, véspera do Copom.",
+      "t": "Dólar recua das máximas, mas fecha em alta a R$ 5,72 com críticas ao pacote fiscal",
+      "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-08",
+      "f": "Investing.com",
+      "r": "Bolsa e câmbio digerem o novo pacote fiscal do governo antes das decisões de juros no Brasil e nos EUA nesta quarta.",
+      "t": "Mercado reage ao pacote fiscal e a dados do varejo na véspera do Copom",
+      "u": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-reacao-ao-pacote-fiscal-varejo-e-vespera-do-copom-2147935"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-08",
+      "f": "Boca",
+      "r": "Contrato de referência caía 0,81%, para 88,72 ¢/lb, após ter superado 90 centavos na véspera.",
+      "t": "Algodão devolve parte da alta e recua em Nova York nesta terça",
+      "u": "https://boca.com.br/agronegocio/mercados-agricolas-cafe-e-cacau-em-queda-acucar-em-alta"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-08",
+      "f": "Conexão Tocantins",
+      "r": "Fim do vazio sanitário em 10/12 abre plantio; cadastro da primeira safra vai até 15/01/2027 e da safrinha até 30/03.",
+      "t": "Tocantins libera plantio de algodão a partir de sexta-feira (11)",
+      "u": "https://conexaoto.com.br/2026/12/08/plantio-de-algodao-no-tocantins-esta-autorizado-a-partir-desta-semana"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-08",
+      "f": "Mais Soja / Imea",
+      "r": "Imea projeta 1,44 milhão de hectares; pluma em MT subiu 3,99% na semana, média de R$ 137,15/@.",
+      "t": "Área de algodão em Mato Grosso deve crescer 4,84% na safra 26/27",
+      "u": "https://maissoja.com.br/imea-area-de-algodao-em-mt-deve-crescer-484-na-safra-26-27-e-atingir-144-milhao-de-hectares"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-08",
+      "f": "Nortão MT",
+      "r": "Custo médio chegou a R$ 0,28 por tonelada-quilômetro entre janeiro e novembro, com diesel 12,72% mais caro.",
+      "t": "Frete do algodão de Mato Grosso a Santos sobe 17,42% no ano",
+      "u": "https://www.nortaomt.com.br/125391-2/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-07",
+      "f": "SBT News",
+      "r": "Após cinco cortes seguidos, a expectativa é de pausa; IPCA de outubro subiu 0,14% e PIB do 3º trimestre caiu 0,4%.",
+      "t": "Mercado prevê Selic mantida em 13,75% no Copom desta quarta",
+      "u": "https://sbtnews.sbt.com.br/noticia/economia/semana-comeca-com-previsao-de-selic-mantida-em-13-75"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-07",
+      "f": "Investing.com / Reuters",
+      "r": "Importações indianas em 2026/27 devem subir 32%; produção cai 11,2%, menor desde 2005/06, abrindo espaço para exportadores como o Brasil.",
+      "t": "Seca derruba safra da Índia e país deve importar volume recorde de algodão",
+      "u": "https://br.investing.com/news/commodities-news/india-deve-ter-importacao-recorde-de-algodao-conforme-el-nino-reduz-drasticamente-a-producao-2146911"
+    }
+  ]
 }
