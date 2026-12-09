@@ -417,7 +417,7 @@
       "v": 24026.11
     }
   ],
-  "nota": "ESALQ de 08/12 ainda não divulgado nas fontes consultadas; euro mostra a cotação de abertura.",
+  "nota": "ESALQ de 08/12 ainda não confirmado nas fontes; dólar, euro e NY mostram valores intradia da manhã.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -660,5 +660,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "09/12 11:48"
+  "verificado": "09/12 12:14"
 }
