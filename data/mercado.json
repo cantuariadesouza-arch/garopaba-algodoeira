@@ -421,7 +421,7 @@
       "v": 24026.11
     }
   ],
-  "nota": "Dólar das 12h33 e euro intradia de hoje; NY mostra valor intradia anterior (recuo de hoje ainda sem cotação confirmada); ESALQ de 09/12 sai após o fechamento.",
+  "nota": "Dólar das 12h33 e euro intradia de hoje; NY mostra valor intradia (recuo de hoje ainda sem fechamento confirmado); ESALQ de 09/12 sai após o fechamento.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -664,5 +664,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "09/12 15:43"
+  "verificado": "09/12 16:18"
 }
