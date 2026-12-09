@@ -421,7 +421,7 @@
    "v": 24026.11
   }
  ],
- "nota": "Dólar e euro mostram valores intradia de hoje; NY ainda sem fechamento oficial confirmado; ESALQ de 09/12 ainda não divulgado.",
+ "nota": "Dólar fechou hoje a R$ 5,68; euro mostra valor intradia; NY ainda sem fechamento oficial de hoje confirmado; ESALQ de 09/12 ainda não divulgado.",
  "selic": 13.75,
  "selicData": "2026-11-04",
  "sp500": [
@@ -664,5 +664,5 @@
    "v": 5.7285
   }
  ],
- "verificado": "09/12 17:18"
+ "verificado": "09/12 17:43"
 }
