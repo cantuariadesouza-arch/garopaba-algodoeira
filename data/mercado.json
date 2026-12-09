@@ -409,7 +409,7 @@
       "v": 24026.11
     }
   ],
-  "nota": "ESALQ de 08/12 ainda não divulgado; nova tentativa amanhã às 7h. Sem ajuste do dólar futuro de 08/12; NY de 08/12 ainda intradia (settlement não confirmado).",
+  "nota": "ESALQ de 08/12 ainda não divulgado.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -648,5 +648,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "08/12 19:16"
+  "verificado": "09/12 06:58"
 }
