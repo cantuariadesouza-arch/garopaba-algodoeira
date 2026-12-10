@@ -441,7 +441,7 @@
       "v": 24063.38
     }
   ],
-  "nota": "Dólar e euro mostram o fechamento de hoje; algodão em NY mostra valor intradia (fechamento oficial ainda não publicado); ESALQ de 09/12 ainda não divulgado.",
+  "nota": "Algodão em NY mostra valor intradia (fechamento oficial ainda não publicado); ESALQ de 09/12 ainda não divulgado.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -696,5 +696,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "10/12 17:19"
+  "verificado": "10/12 17:43"
 }
