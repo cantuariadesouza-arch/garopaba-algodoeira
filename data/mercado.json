@@ -441,7 +441,7 @@
       "v": 24063.38
     }
   ],
-  "nota": "ESALQ de 09/12 ainda não divulgado; dólar e euro com cotação de abertura; algodão em NY com valor intradia de hoje.",
+  "nota": "ESALQ de 09/12 ainda não divulgado; dólar e euro com cotação da manhã; algodão em NY com valor intradia de hoje.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -696,5 +696,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "10/12 12:13"
+  "verificado": "10/12 12:43"
 }
