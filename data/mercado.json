@@ -433,7 +433,7 @@
       "v": 24063.38
     }
   ],
-  "nota": "ESALQ de 09/12 ainda não divulgado; nova tentativa amanhã às 7h. Dólar futuro B3 sem fechamento confirmado desde 04/12.",
+  "nota": "ESALQ de 09/12 ainda não divulgado.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -684,5 +684,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "09/12 19:20"
+  "verificado": "10/12 06:54"
 }
