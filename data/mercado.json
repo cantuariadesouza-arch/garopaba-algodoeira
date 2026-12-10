@@ -1,5 +1,5 @@
 {
-  "atualizado": "10/12/2026 14:19",
+  "atualizado": "10/12/2026 14:47",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -441,7 +441,7 @@
       "v": 24063.38
     }
   ],
-  "nota": "ESALQ de 09/12 ainda não divulgado; dólar (12h09) e algodão em NY são valores intradia; euro com cotação de abertura.",
+  "nota": "ESALQ de 09/12 ainda não divulgado; dólar (14h33) e algodão em NY são valores intradia; euro com cotação de abertura.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -617,7 +617,7 @@
     },
     {
       "d": "2026-12-10",
-      "v": 5.7478
+      "v": 5.744
     }
   ],
   "usdCom": [
@@ -696,5 +696,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "10/12 14:19"
+  "verificado": "10/12 14:47"
 }
