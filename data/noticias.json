@@ -3,6 +3,14 @@
     {
       "c": "Câmbio",
       "d": "2026-12-10",
+      "f": "TMC",
+      "r": "Moeda americana fechou em alta firme após alta de juros nos EUA e tramitação do pacote fiscal no Congresso.",
+      "t": "Dólar encerra a quinta em forte alta, perto de R$ 5,78",
+      "u": "https://tmc.com.br/economia/dolar-hoje-cotacao-10-12-2026/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-10",
       "f": "Band",
       "r": "Perto das 12h37 a moeda subia 1,26%, a R$ 5,7498, após a Câmara aprovar o pacote; Ibovespa caía a 165,5 mil pontos.",
       "t": "Dólar passa de R$ 5,74 e Ibovespa recua 1,5% com pacote fiscal",
@@ -41,22 +49,6 @@
       "u": "https://stocknow.ai/en/breaking-news/mc5evqqfgvjsnj8hz5hne93p/us-wasde-cotton-end-stocks-3m-vs-exp-3-4m-prev-3-7m"
     },
     {
-      "c": "Câmbio",
-      "d": "2026-12-10",
-      "f": "Investing.com / Reuters",
-      "r": "Às 12h09 a moeda subia 1,12%, a R$ 5,7478, após aval da Câmara ao pacote fiscal e juros maiores nos EUA.",
-      "t": "Dólar acelera alta e passa de R$ 5,74 com pressão externa",
-      "u": "https://br.investing.com/news/forex-news/dolar-sobe-ante-real-apos-aprovacao-de-projeto-fiscal-na-camara-2150698"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-09",
-      "f": "Portal do Agronegócio",
-      "r": "Por meio do Cotton Brazil, Abrapa reuniu adidos agrícolas de 11 mercados, como China, Índia e Vietnã, para ampliar vendas da pluma brasileira.",
-      "t": "Abrapa busca novos negócios para o algodão brasileiro em 11 mercados",
-      "u": "https://portaldoagronegocio.com.br/agricultura/algodao/noticias/abrapa-articula-novas-oportunidades-de-exportacao-para-o-algodao-brasileiro-em-11-mercados"
-    },
-    {
       "c": "Algodão",
       "d": "2026-12-09",
       "f": "Terra / Reuters",
@@ -79,6 +71,14 @@
       "r": "Março/27 fechou a 91,18 ¢/lb, alta de 1,64 centavo (1,8%); mercado aguarda o WASDE desta quinta-feira.",
       "t": "Algodão dispara em NY com dólar fraco antes do relatório do USDA",
       "u": "https://safras.com.br/algodao-fecha-em-forte-alta-em-ny-com-dolar-fraco-e-expectativa-pelo-usda"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-09",
+      "f": "Folha Agrícola / Cepea",
+      "r": "Cepea aponta preços internos no maior nível nominal em mais de três anos; exportações do ano somam 3,04 milhões de t, recorde.",
+      "t": "Vendedores firmes fazem preço do algodão subir no início de dezembro",
+      "u": "https://folhaagricola.com.br/2026/12/09/algodao-com-vendedor-firme-precos-sobem-neste-comeco-de-mes/"
     }
   ]
 }
