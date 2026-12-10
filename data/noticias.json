@@ -1,84 +1,84 @@
 {
-  "itens": [
-    {
-      "c": "Câmbio",
-      "d": "2026-12-10",
-      "f": "Jovem Pan",
-      "r": "Moeda americana subiu 0,61% na abertura, a R$ 5,7130, devolvendo parte da queda de quarta após as decisões de juros.",
-      "t": "Dólar abre quinta-feira em alta e volta a R$ 5,71",
-      "u": "https://jovempan.com.br/economia/dolar-abre-10-12-2026/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-10",
-      "f": "Exame",
-      "r": "Câmara aprovou texto-base do pacote fiscal por 361 a 122; mercado aguarda CPI dos EUA às 10h30 após Selic mantida em 13,75%.",
-      "t": "Bolsa repercute juros, inflação americana e pacote fiscal",
-      "u": "https://exame.com/invest/mercados/ibovespa-hoje-10-12-2026/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-09",
-      "f": "Terra / Reuters",
-      "r": "Exportadores esperam cerca de 3,5 milhões de toneladas, pouco acima de 2026, com receita perto de US$ 5,4 bilhões; El Niño preocupa.",
-      "t": "Anea projeta novo recorde de exportação de algodão em 2027",
-      "u": "https://www.terra.com.br/noticias/exportador-de-algodao-do-brasil-ve-recorde-em-2027-com-pequeno-avanco-e-cautela-com-el-nino,277550c757479fd0a48eeec4edd8cdd6p0z6hdyo.html"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-09",
-      "f": "Seu Dinheiro",
-      "r": "Banco Central manteve os juros básicos, como esperado; cortes ficam para 2027, em dia de alta de juros nos EUA.",
-      "t": "Copom deixa Selic em 13,75% na última reunião do ano",
-      "u": "https://seudinheiro.com/2026/economia/copom-mantem-taxa-selic-em-1375-na-ultima-reuniao-de-2026-mlim"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-09",
-      "f": "Safras & Mercado",
-      "r": "Março/27 fechou a 91,18 ¢/lb, alta de 1,64 centavo (1,8%); mercado aguarda o WASDE desta quinta-feira.",
-      "t": "Algodão dispara em NY com dólar fraco antes do relatório do USDA",
-      "u": "https://safras.com.br/algodao-fecha-em-forte-alta-em-ny-com-dolar-fraco-e-expectativa-pelo-usda"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-09",
-      "f": "InfoMoney",
-      "r": "Moeda caiu 0,66%; Fed elevou juros em 0,25 ponto para 4%–4,25% e sinalizou mais altas em 2027.",
-      "t": "Dólar fecha em R$ 5,686 após Fed subir juros, à espera do Copom",
-      "u": "https://infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-09",
-      "f": "Folha Agrícola / Cepea",
-      "r": "Cepea aponta alta acompanhando o mercado externo; exportações do ano já somam 3,04 milhões de toneladas, recorde da série Secex.",
-      "t": "Vendedores firmes levam pluma ao maior preço nominal em mais de três anos",
-      "u": "https://folhaagricola.com.br/2026/12/09/algodao-com-vendedor-firme-precos-sobem-neste-comeco-de-mes/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-08",
-      "f": "CNN Brasil",
-      "r": "Maior área no Brasil e recuperação nos EUA podem gerar excedente global; março/27 fechou a 89,54 ¢/lb em NY (+0,11%).",
-      "t": "StoneX vê risco de preços do algodão mais fracos em 2027",
-      "u": "https://www.cnnbrasil.com.br/agro/precos-do-algodao-podem-perder-forca-em-2027-com-aumento-da-oferta-global/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-08",
-      "f": "Mais Soja / Imea",
-      "r": "Imea projeta 1,44 milhão de hectares; pluma em MT subiu 3,99% na semana, média de R$ 137,15/@.",
-      "t": "Área de algodão em Mato Grosso deve crescer 4,84% na safra 26/27",
-      "u": "https://maissoja.com.br/imea-area-de-algodao-em-mt-deve-crescer-484-na-safra-26-27-e-atingir-144-milhao-de-hectares"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-08",
-      "f": "Conexão MT / Anea",
-      "r": "Novembro embarcou 382 mil t a US$ 1,80/kg (+11,9%); nos primeiros dias de dezembro, média diária caiu 34,5% ante 2025.",
-      "t": "Exportação de algodão rende US$ 680,7 milhões em novembro, mas desacelera",
-      "u": "https://conexaomt.com/agronegocio/exportacoes-de-algodao-rendem-us-6807-milhoes-em-novembro-mas-perdem-ritmo-em-dezembro/"
-    }
-  ]
+ "itens": [
+  {
+   "c": "Câmbio",
+   "d": "2026-12-10",
+   "f": "Jovem Pan",
+   "r": "Moeda americana subiu 0,61% na abertura, a R$ 5,7130, devolvendo parte da queda de quarta após as decisões de juros.",
+   "t": "Dólar abre quinta-feira em alta e volta a R$ 5,71",
+   "u": "https://jovempan.com.br/economia/dolar-abre-10-12-2026/"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-10",
+   "f": "Exame",
+   "r": "Câmara aprovou texto-base do pacote fiscal por 361 a 122; mercado aguarda CPI dos EUA às 10h30 após Selic mantida em 13,75%.",
+   "t": "Bolsa repercute juros, inflação americana e pacote fiscal",
+   "u": "https://exame.com/invest/mercados/ibovespa-hoje-10-12-2026/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-09",
+   "f": "Terra / Reuters",
+   "r": "Exportadores esperam cerca de 3,5 milhões de toneladas, pouco acima de 2026, com receita perto de US$ 5,4 bilhões; El Niño preocupa.",
+   "t": "Anea projeta novo recorde de exportação de algodão em 2027",
+   "u": "https://www.terra.com.br/noticias/exportador-de-algodao-do-brasil-ve-recorde-em-2027-com-pequeno-avanco-e-cautela-com-el-nino,277550c757479fd0a48eeec4edd8cdd6p0z6hdyo.html"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-09",
+   "f": "Seu Dinheiro",
+   "r": "Banco Central manteve os juros básicos, como esperado; cortes ficam para 2027, em dia de alta de juros nos EUA.",
+   "t": "Copom deixa Selic em 13,75% na última reunião do ano",
+   "u": "https://seudinheiro.com/2026/economia/copom-mantem-taxa-selic-em-1375-na-ultima-reuniao-de-2026-mlim"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-09",
+   "f": "Safras & Mercado",
+   "r": "Março/27 fechou a 91,18 ¢/lb, alta de 1,64 centavo (1,8%); mercado aguarda o WASDE desta quinta-feira.",
+   "t": "Algodão dispara em NY com dólar fraco antes do relatório do USDA",
+   "u": "https://safras.com.br/algodao-fecha-em-forte-alta-em-ny-com-dolar-fraco-e-expectativa-pelo-usda"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-09",
+   "f": "InfoMoney",
+   "r": "Moeda caiu 0,66%; Fed elevou juros em 0,25 ponto para 4%–4,25% e sinalizou mais altas em 2027.",
+   "t": "Dólar fecha em R$ 5,686 após Fed subir juros, à espera do Copom",
+   "u": "https://infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-09",
+   "f": "Folha Agrícola / Cepea",
+   "r": "Cepea aponta alta acompanhando o mercado externo; exportações do ano já somam 3,04 milhões de toneladas, recorde da série Secex.",
+   "t": "Vendedores firmes levam pluma ao maior preço nominal em mais de três anos",
+   "u": "https://folhaagricola.com.br/2026/12/09/algodao-com-vendedor-firme-precos-sobem-neste-comeco-de-mes/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-08",
+   "f": "CNN Brasil",
+   "r": "Maior área no Brasil e recuperação nos EUA podem gerar excedente global; março/27 fechou a 89,54 ¢/lb em NY (+0,11%).",
+   "t": "StoneX vê risco de preços do algodão mais fracos em 2027",
+   "u": "https://www.cnnbrasil.com.br/agro/precos-do-algodao-podem-perder-forca-em-2027-com-aumento-da-oferta-global/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-08",
+   "f": "Mais Soja / Imea",
+   "r": "Imea projeta 1,44 milhão de hectares; pluma em MT subiu 3,99% na semana, média de R$ 137,15/@.",
+   "t": "Área de algodão em Mato Grosso deve crescer 4,84% na safra 26/27",
+   "u": "https://maissoja.com.br/imea-area-de-algodao-em-mt-deve-crescer-484-na-safra-26-27-e-atingir-144-milhao-de-hectares"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-08",
+   "f": "Conexão MT / Anea",
+   "r": "Novembro embarcou 382 mil t a US$ 1,80/kg (+11,9%); nos primeiros dias de dezembro, média diária caiu 34,5% ante 2025.",
+   "t": "Exportação de algodão rende US$ 680,7 milhões em novembro, mas desacelera",
+   "u": "https://conexaomt.com/agronegocio/exportacoes-de-algodao-rendem-us-6807-milhoes-em-novembro-mas-perdem-ritmo-em-dezembro/"
+  }
+ ]
 }
