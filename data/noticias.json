@@ -1,6 +1,22 @@
 {
   "itens": [
     {
+      "c": "Algodão",
+      "d": "2026-12-10",
+      "f": "Investing.com / Reuters",
+      "r": "Consultoria prevê cerca de 2,10 milhões de hectares e exportações de 3,45 milhões de t; preço em NY acima de 90 centavos.",
+      "t": "Safras & Mercado amplia estimativa de área de algodão para 2026/27",
+      "u": "https://br.investing.com/news/commodities-news/safras--mercado-eleva-previsao-de-area-com-algodao-no-brasil-e-cita-alta-no-preco-2150866"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-10",
+      "f": "Notícias do Campo / Imea",
+      "r": "Estado exportou 561,85 mil t entre agosto e novembro; Brasil embarcou 382,04 mil t em novembro, com Santos dominando.",
+      "t": "Mato Grosso embarca 8,75% mais pluma no início da safra 2026/27",
+      "u": "https://noticiasdocampo.com.br/exportacoes-de-algodao-crescem-875-na-safra-2026-27/"
+    },
+    {
       "c": "Câmbio",
       "d": "2026-12-10",
       "f": "Jovem Pan",
@@ -63,22 +79,6 @@
       "r": "Cepea aponta alta acompanhando o mercado externo; exportações do ano já somam 3,04 milhões de toneladas, recorde da série Secex.",
       "t": "Vendedores firmes levam pluma ao maior preço nominal em mais de três anos",
       "u": "https://folhaagricola.com.br/2026/12/09/algodao-com-vendedor-firme-precos-sobem-neste-comeco-de-mes/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-08",
-      "f": "CNN Brasil",
-      "r": "Maior área no Brasil e recuperação nos EUA podem gerar excedente global; março/27 fechou a 89,54 ¢/lb em NY (+0,11%).",
-      "t": "StoneX vê risco de preços do algodão mais fracos em 2027",
-      "u": "https://www.cnnbrasil.com.br/agro/precos-do-algodao-podem-perder-forca-em-2027-com-aumento-da-oferta-global/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-08",
-      "f": "Mais Soja / Imea",
-      "r": "Imea projeta 1,44 milhão de hectares; pluma em MT subiu 3,99% na semana, média de R$ 137,15/@.",
-      "t": "Área de algodão em Mato Grosso deve crescer 4,84% na safra 26/27",
-      "u": "https://maissoja.com.br/imea-area-de-algodao-em-mt-deve-crescer-484-na-safra-26-27-e-atingir-144-milhao-de-hectares"
     }
   ]
 }
