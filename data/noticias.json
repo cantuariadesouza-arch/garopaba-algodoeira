@@ -1,6 +1,14 @@
 {
   "itens": [
     {
+      "c": "Câmbio",
+      "d": "2026-12-10",
+      "f": "Band",
+      "r": "Perto das 12h37 a moeda subia 1,26%, a R$ 5,7498, após a Câmara aprovar o pacote; Ibovespa caía a 165,5 mil pontos.",
+      "t": "Dólar passa de R$ 5,74 e Ibovespa recua 1,5% com pacote fiscal",
+      "u": "https://www.band.com.br/economia/dolar-sobe-a-r-574-e-bolsa-cai-15-apos-aprovacao-de-pacote-fiscal"
+    },
+    {
       "c": "Algodão",
       "d": "2026-12-10",
       "f": "Investing.com / Reuters",
@@ -71,14 +79,6 @@
       "r": "Março/27 fechou a 91,18 ¢/lb, alta de 1,64 centavo (1,8%); mercado aguarda o WASDE desta quinta-feira.",
       "t": "Algodão dispara em NY com dólar fraco antes do relatório do USDA",
       "u": "https://safras.com.br/algodao-fecha-em-forte-alta-em-ny-com-dolar-fraco-e-expectativa-pelo-usda"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-09",
-      "f": "Folha Agrícola / Cepea",
-      "r": "Cepea aponta alta acompanhando o mercado externo; exportações do ano já somam 3,04 milhões de toneladas, recorde da série Secex.",
-      "t": "Vendedores firmes levam pluma ao maior preço nominal em mais de três anos",
-      "u": "https://folhaagricola.com.br/2026/12/09/algodao-com-vendedor-firme-precos-sobem-neste-comeco-de-mes/"
     }
   ]
 }
