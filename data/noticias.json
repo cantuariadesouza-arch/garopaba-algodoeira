@@ -3,18 +3,18 @@
     {
       "c": "Câmbio",
       "d": "2026-12-10",
-      "f": "TMC",
-      "r": "Moeda americana fechou em alta firme após alta de juros nos EUA e tramitação do pacote fiscal no Congresso.",
-      "t": "Dólar encerra a quinta em forte alta, perto de R$ 5,78",
-      "u": "https://tmc.com.br/economia/dolar-hoje-cotacao-10-12-2026/"
+      "f": "BPMoney",
+      "r": "Moeda à vista terminou a R$ 5,7816 após alta de juros nos EUA e dúvidas sobre o pacote fiscal; comercial fechou a R$ 5,782.",
+      "t": "Dólar sobe 1,71% e fecha perto de R$ 5,78",
+      "u": "https://bpmoney.com.br/mercado/cambio/dolar-sobe-171-r-578-pacote-fiscal-copom-fed/"
     },
     {
-      "c": "Câmbio",
+      "c": "Economia",
       "d": "2026-12-10",
-      "f": "Band",
-      "r": "Perto das 12h37 a moeda subia 1,26%, a R$ 5,7498, após a Câmara aprovar o pacote; Ibovespa caía a 165,5 mil pontos.",
-      "t": "Dólar passa de R$ 5,74 e Ibovespa recua 1,5% com pacote fiscal",
-      "u": "https://www.band.com.br/economia/dolar-sobe-a-r-574-e-bolsa-cai-15-apos-aprovacao-de-pacote-fiscal"
+      "f": "O Antagonista",
+      "r": "Ibovespa caiu 1,71%, aos 165.236 pontos, com investidores apreensivos com o pacote fiscal; dólar avançou 1,69%.",
+      "t": "Bolsa recua e dólar dispara com receio fiscal",
+      "u": "https://oantagonista.com.br/economia/dolar-dispara-169-e-bolsa-recua-com-apreensao-sobre-pacote-fiscal/"
     },
     {
       "c": "Algodão",
@@ -31,14 +31,6 @@
       "r": "Estado exportou 561,85 mil t entre agosto e novembro; Brasil embarcou 382,04 mil t em novembro, com Santos dominando.",
       "t": "Mato Grosso embarca 8,75% mais pluma no início da safra 2026/27",
       "u": "https://noticiasdocampo.com.br/exportacoes-de-algodao-crescem-875-na-safra-2026-27/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-10",
-      "f": "Exame",
-      "r": "Câmara aprovou texto-base do pacote fiscal por 361 a 122; mercado aguarda CPI dos EUA às 10h30 após Selic mantida em 13,75%.",
-      "t": "Bolsa repercute juros, inflação americana e pacote fiscal",
-      "u": "https://exame.com/invest/mercados/ibovespa-hoje-10-12-2026/"
     },
     {
       "c": "Algodão",
