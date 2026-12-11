@@ -469,7 +469,7 @@
       "v": 23334.34
     }
   ],
-  "nota": "Pregão em andamento: dólar com cotação das 12h40, euro com a PTAX de hoje e algodão em NY com valor da manhã (sem cotação mais recente confirmada); ESALQ de hoje sai à tarde.",
+  "nota": "Pregão em andamento: dólar com cotação das 12h40, euro com a PTAX de hoje e algodão em NY com valor da manhã (sem cotação mais recente confirmada); ESALQ de hoje sai no fim da tarde.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -736,5 +736,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "11/12 15:44"
+  "verificado": "11/12 16:17"
 }
