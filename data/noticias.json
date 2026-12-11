@@ -1,1 +1,84 @@
-{"itens": [{"c": "Câmbio", "d": "2026-12-11", "f": "Jovem Pan / Reuters", "r": "Moeda americana abriu em baixa de 0,57%, a R$ 5,7466, devolvendo parte da forte alta de quinta-feira.", "t": "Dólar abre sexta-feira em queda, perto de R$ 5,75", "u": "https://jovempan.com.br/economia/dolar-abre-11-12-2026/"}, {"c": "Câmbio", "d": "2026-12-11", "f": "Infobae / Dow Jones", "r": "Moeda europeia começou o dia com ganho de 1,18% sobre o fechamento anterior e acumula alta de 1,46% na semana.", "t": "Euro abre sexta-feira em alta frente ao real, a R$ 6,25", "u": "https://www.infobae.com/noticias/2026/12/11/precio-del-euro-hoy-en-brasil-cotizacion-de-apertura-del-11-de-diciembre/"}, {"c": "Algodão", "d": "2026-12-11", "f": "BRA 1 / Agrolink", "r": "Embarques a China caíram 39,6% entre julho e novembro; Bangladesh lidera e o país deve fechar 2026 com 3,45 milhões de t.", "t": "Brasil caminha para recorde de exportação de algodão mesmo com China comprando menos", "u": "https://www.bra1.com.br/agronegocio/id-743030/exportacoes_de_algodao_do_brasil_batem_recorde_mesmo_com_queda_nas_compras_da_china"}, {"c": "Algodão", "d": "2026-12-11", "f": "BRA 1 / Agrolink", "r": "Área deve crescer 2,9%, para 430 mil ha, com produção de 965 mil t; plantio estava em cerca de 15%.", "t": "Bahia amplia área de algodão em 2026/27, mas teme El Niño e margens", "u": "https://www.bra1.com.br/agronegocio/id-743028/algodao_amplia_area_plantada_na_bahia__mas_enfrenta_riscos_climaticos_e_economicos"}, {"c": "Economia", "d": "2026-12-11", "f": "Euronews / AP", "r": "Inflação americana de 3,7% reforça novas altas do Fed; Europa abre em queda e o Brent recua para menos de US$ 86.", "t": "Bolsas globais caem com inflação dos EUA e venda de ações de tecnologia", "u": "https://pt.euronews.com/2026/12/11/bolsas-mundiais-caem-com-nova-onda-de-vendas-em-tecnologicas-e-custos-da-ia"}, {"c": "Algodão", "d": "2026-12-10", "f": "Pro Farmer", "r": "Contrato março/27 ganhou 11 pontos e tocou a máxima em três meses e meio, depois do corte na safra americana.", "t": "Algodão março sobe em NY e fecha a 91,29 centavos após o WASDE", "u": "https://www.profarmer.com/news/after-bell/after-bell-corn-futures-under-pressure-after-usda-raises-ending-stocks"}, {"c": "Câmbio", "d": "2026-12-10", "f": "Agrolink", "r": "Moeda americana subiu com juros mais altos nos EUA, inflação americana persistente e receio com o pacote fiscal no Congresso.", "t": "Dólar salta 1,71% e fecha a R$ 5,7816", "u": "https://www.agrolink.com.br/noticias/dolar-fecha-em-alta-de-1-71-_522195.html"}, {"c": "Algodão", "d": "2026-12-10", "f": "American Ag Network", "r": "WASDE de dezembro reduziu produção dos EUA para 12,65 milhões de fardos, elevou exportações e cortou safra da Índia.", "t": "USDA corta safra americana e estoques finais de algodão para 3 milhões de fardos", "u": "https://www.americanagnetwork.com/2026/12/10/december-wasde-corn-stocks-climb-as-exports-trimmed-cotton-tightens"}, {"c": "Algodão", "d": "2026-12-10", "f": "Investing.com / Reuters", "r": "Consultoria prevê cerca de 2,10 milhões de hectares e exportações de 3,45 milhões de t; preço em NY acima de 90 centavos.", "t": "Safras & Mercado amplia estimativa de área de algodão para 2026/27", "u": "https://br.investing.com/news/commodities-news/safras--mercado-eleva-previsao-de-area-com-algodao-no-brasil-e-cita-alta-no-preco-2150866"}, {"c": "Algodão", "d": "2026-12-10", "f": "Notícias do Campo / Imea", "r": "Estado exportou 561,85 mil t entre agosto e novembro; Brasil embarcou 382,04 mil t em novembro, com Santos dominando.", "t": "Mato Grosso embarca 8,75% mais pluma no início da safra 2026/27", "u": "https://noticiasdocampo.com.br/exportacoes-de-algodao-crescem-875-na-safra-2026-27/"}]}
+{
+  "itens": [
+    {
+      "c": "Câmbio",
+      "d": "2026-12-11",
+      "f": "Jovem Pan / Reuters",
+      "r": "Moeda americana abriu em baixa de 0,57%, a R$ 5,7466, devolvendo parte da forte alta de quinta-feira.",
+      "t": "Dólar abre sexta-feira em queda, perto de R$ 5,75",
+      "u": "https://jovempan.com.br/economia/dolar-abre-11-12-2026/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-11",
+      "f": "Infobae / Dow Jones",
+      "r": "Moeda europeia começou o dia com ganho de 1,18% sobre o fechamento anterior e acumula alta de 1,46% na semana.",
+      "t": "Euro abre sexta-feira em alta frente ao real, a R$ 6,25",
+      "u": "https://www.infobae.com/noticias/2026/12/11/precio-del-euro-hoy-en-brasil-cotizacion-de-apertura-del-11-de-diciembre/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-11",
+      "f": "BRA 1 / Agrolink",
+      "r": "Embarques a China caíram 39,6% entre julho e novembro; Bangladesh lidera e o país deve fechar 2026 com 3,45 milhões de t.",
+      "t": "Brasil caminha para recorde de exportação de algodão mesmo com China comprando menos",
+      "u": "https://www.bra1.com.br/agronegocio/id-743030/exportacoes_de_algodao_do_brasil_batem_recorde_mesmo_com_queda_nas_compras_da_china"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-11",
+      "f": "BRA 1 / Agrolink",
+      "r": "Área deve crescer 2,9%, para 430 mil ha, com produção de 965 mil t; plantio estava em cerca de 15%.",
+      "t": "Bahia amplia área de algodão em 2026/27, mas teme El Niño e margens",
+      "u": "https://www.bra1.com.br/agronegocio/id-743028/algodao_amplia_area_plantada_na_bahia__mas_enfrenta_riscos_climaticos_e_economicos"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-11",
+      "f": "Euronews / AP",
+      "r": "Inflação americana de 3,7% reforça novas altas do Fed; Europa abre em queda e o Brent recua para menos de US$ 86.",
+      "t": "Bolsas globais caem com inflação dos EUA e venda de ações de tecnologia",
+      "u": "https://pt.euronews.com/2026/12/11/bolsas-mundiais-caem-com-nova-onda-de-vendas-em-tecnologicas-e-custos-da-ia"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-10",
+      "f": "Pro Farmer",
+      "r": "Contrato março/27 ganhou 11 pontos e tocou a máxima em três meses e meio, depois do corte na safra americana.",
+      "t": "Algodão março sobe em NY e fecha a 91,29 centavos após o WASDE",
+      "u": "https://www.profarmer.com/news/after-bell/after-bell-corn-futures-under-pressure-after-usda-raises-ending-stocks"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-10",
+      "f": "Agrolink",
+      "r": "Moeda americana subiu com juros mais altos nos EUA, inflação americana persistente e receio com o pacote fiscal no Congresso.",
+      "t": "Dólar salta 1,71% e fecha a R$ 5,7816",
+      "u": "https://www.agrolink.com.br/noticias/dolar-fecha-em-alta-de-1-71-_522195.html"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-10",
+      "f": "American Ag Network",
+      "r": "WASDE de dezembro reduziu produção dos EUA para 12,65 milhões de fardos, elevou exportações e cortou safra da Índia.",
+      "t": "USDA corta safra americana e estoques finais de algodão para 3 milhões de fardos",
+      "u": "https://www.americanagnetwork.com/2026/12/10/december-wasde-corn-stocks-climb-as-exports-trimmed-cotton-tightens"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-10",
+      "f": "Investing.com / Reuters",
+      "r": "Consultoria prevê cerca de 2,10 milhões de hectares e exportações de 3,45 milhões de t; preço em NY acima de 90 centavos.",
+      "t": "Safras & Mercado amplia estimativa de área de algodão para 2026/27",
+      "u": "https://br.investing.com/news/commodities-news/safras--mercado-eleva-previsao-de-area-com-algodao-no-brasil-e-cita-alta-no-preco-2150866"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-10",
+      "f": "Notícias do Campo / Imea",
+      "r": "Estado exportou 561,85 mil t entre agosto e novembro; Brasil embarcou 382,04 mil t em novembro, com Santos dominando.",
+      "t": "Mato Grosso embarca 8,75% mais pluma no início da safra 2026/27",
+      "u": "https://noticiasdocampo.com.br/exportacoes-de-algodao-crescem-875-na-safra-2026-27/"
+    }
+  ]
+}
