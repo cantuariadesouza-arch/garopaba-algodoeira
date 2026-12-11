@@ -1,84 +1,84 @@
 {
- "itens": [
-  {
-   "c": "Economia",
-   "d": "2026-12-11",
-   "f": "CNN Brasil",
-   "r": "Brent fica abaixo de US$ 85 após votação nos EUA sobre a guerra com o Irã; dólar recua 0,8%, a R$ 5,73, às 12h40.",
-   "t": "Petróleo despenca cerca de 6% e dólar cai junto do exterior",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-11-dezembro-2026/"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-11",
-   "f": "Piranot",
-   "r": "Banco Central divulgou a PTAX desta sexta-feira em R$ 5,7407, taxa oficial de referência para contratos e operações de câmbio.",
-   "t": "Taxa oficial PTAX do dólar fica em R$ 5,7407 nesta sexta",
-   "u": "https://www.piranot.com.br/2026/12/11/noticias/economia/dolar-ptax-fecha-em-r-57407-nesta-sexta-feira-11-12-2026-veja-a/"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-11",
-   "f": "Infobae / Dow Jones",
-   "r": "Moeda europeia começou o dia com ganho de 1,18% sobre o fechamento anterior e acumula alta de 1,46% na semana.",
-   "t": "Euro abre sexta-feira em alta frente ao real, a R$ 6,25",
-   "u": "https://www.infobae.com/noticias/2026/12/11/precio-del-euro-hoy-en-brasil-cotizacion-de-apertura-del-11-de-diciembre/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-11",
-   "f": "BRA 1 / Agrolink",
-   "r": "Embarques a China caíram 39,6% entre julho e novembro; Bangladesh lidera e o país deve fechar 2026 com 3,45 milhões de t.",
-   "t": "Brasil caminha para recorde de exportação de algodão mesmo com China comprando menos",
-   "u": "https://www.bra1.com.br/agronegocio/id-743030/exportacoes_de_algodao_do_brasil_batem_recorde_mesmo_com_queda_nas_compras_da_china"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-11",
-   "f": "BRA 1 / Agrolink",
-   "r": "Área deve crescer 2,9%, para 430 mil ha, com produção de 965 mil t; plantio estava em cerca de 15%.",
-   "t": "Bahia amplia área de algodão em 2026/27, mas teme El Niño e margens",
-   "u": "https://www.bra1.com.br/agronegocio/id-743028/algodao_amplia_area_plantada_na_bahia__mas_enfrenta_riscos_climaticos_e_economicos"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-11",
-   "f": "Euronews / AP",
-   "r": "Inflação americana de 3,7% reforça novas altas do Fed; Europa abre em queda e o Brent recua para menos de US$ 86.",
-   "t": "Bolsas globais caem com inflação dos EUA e venda de ações de tecnologia",
-   "u": "https://pt.euronews.com/2026/12/11/bolsas-mundiais-caem-com-nova-onda-de-vendas-em-tecnologicas-e-custos-da-ia"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-10",
-   "f": "Pro Farmer",
-   "r": "Contrato março/27 ganhou 11 pontos e tocou a máxima em três meses e meio, depois do corte na safra americana.",
-   "t": "Algodão março sobe em NY e fecha a 91,29 centavos após o WASDE",
-   "u": "https://www.profarmer.com/news/after-bell/after-bell-corn-futures-under-pressure-after-usda-raises-ending-stocks"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-10",
-   "f": "Agrolink",
-   "r": "Moeda americana subiu com juros mais altos nos EUA, inflação americana persistente e receio com o pacote fiscal no Congresso.",
-   "t": "Dólar salta 1,71% e fecha a R$ 5,7816",
-   "u": "https://www.agrolink.com.br/noticias/dolar-fecha-em-alta-de-1-71-_522195.html"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-10",
-   "f": "American Ag Network",
-   "r": "WASDE de dezembro reduziu produção dos EUA para 12,65 milhões de fardos, elevou exportações e cortou safra da Índia.",
-   "t": "USDA corta safra americana e estoques finais de algodão para 3 milhões de fardos",
-   "u": "https://www.americanagnetwork.com/2026/12/10/december-wasde-corn-stocks-climb-as-exports-trimmed-cotton-tightens"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-10",
-   "f": "Investing.com / Reuters",
-   "r": "Consultoria prevê cerca de 2,10 milhões de hectares e exportações de 3,45 milhões de t; preço em NY acima de 90 centavos.",
-   "t": "Safras & Mercado amplia estimativa de área de algodão para 2026/27",
-   "u": "https://br.investing.com/news/commodities-news/safras--mercado-eleva-previsao-de-area-com-algodao-no-brasil-e-cita-alta-no-preco-2150866"
-  }
- ]
+  "itens": [
+    {
+      "c": "Economia",
+      "d": "2026-12-11",
+      "f": "CNN Brasil",
+      "r": "Brent fica abaixo de US$ 85 após votação nos EUA sobre a guerra com o Irã; dólar recua 0,8%, a R$ 5,73, às 12h40.",
+      "t": "Petróleo despenca cerca de 6% e dólar cai junto do exterior",
+      "u": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-11-dezembro-2026/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-11",
+      "f": "Piranot",
+      "r": "Banco Central divulgou a PTAX desta sexta-feira em R$ 5,7407, taxa oficial de referência para contratos e operações de câmbio.",
+      "t": "Taxa oficial PTAX do dólar fica em R$ 5,7407 nesta sexta",
+      "u": "https://www.piranot.com.br/2026/12/11/noticias/economia/dolar-ptax-fecha-em-r-57407-nesta-sexta-feira-11-12-2026-veja-a/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-11",
+      "f": "Infobae / Dow Jones",
+      "r": "Moeda europeia começou o dia com ganho de 1,18% sobre o fechamento anterior e acumula alta de 1,46% na semana.",
+      "t": "Euro abre sexta-feira em alta frente ao real, a R$ 6,25",
+      "u": "https://www.infobae.com/noticias/2026/12/11/precio-del-euro-hoy-en-brasil-cotizacion-de-apertura-del-11-de-diciembre/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-11",
+      "f": "BRA 1 / Agrolink",
+      "r": "Embarques a China caíram 39,6% entre julho e novembro; Bangladesh lidera e o país deve fechar 2026 com 3,45 milhões de t.",
+      "t": "Brasil caminha para recorde de exportação de algodão mesmo com China comprando menos",
+      "u": "https://www.bra1.com.br/agronegocio/id-743030/exportacoes_de_algodao_do_brasil_batem_recorde_mesmo_com_queda_nas_compras_da_china"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-11",
+      "f": "BRA 1 / Agrolink",
+      "r": "Área deve crescer 2,9%, para 430 mil ha, com produção de 965 mil t; plantio estava em cerca de 15%.",
+      "t": "Bahia amplia área de algodão em 2026/27, mas teme El Niño e margens",
+      "u": "https://www.bra1.com.br/agronegocio/id-743028/algodao_amplia_area_plantada_na_bahia__mas_enfrenta_riscos_climaticos_e_economicos"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-11",
+      "f": "Euronews / AP",
+      "r": "Inflação americana de 3,7% reforça novas altas do Fed; Europa abre em queda e o Brent recua para menos de US$ 86.",
+      "t": "Bolsas globais caem com inflação dos EUA e venda de ações de tecnologia",
+      "u": "https://pt.euronews.com/2026/12/11/bolsas-mundiais-caem-com-nova-onda-de-vendas-em-tecnologicas-e-custos-da-ia"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-10",
+      "f": "Pro Farmer",
+      "r": "Contrato março/27 ganhou 11 pontos e tocou a máxima em três meses e meio, depois do corte na safra americana.",
+      "t": "Algodão março sobe em NY e fecha a 91,29 centavos após o WASDE",
+      "u": "https://www.profarmer.com/news/after-bell/after-bell-corn-futures-under-pressure-after-usda-raises-ending-stocks"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-10",
+      "f": "Agrolink",
+      "r": "Moeda americana subiu com juros mais altos nos EUA, inflação americana persistente e receio com o pacote fiscal no Congresso.",
+      "t": "Dólar salta 1,71% e fecha a R$ 5,7816",
+      "u": "https://www.agrolink.com.br/noticias/dolar-fecha-em-alta-de-1-71-_522195.html"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-10",
+      "f": "American Ag Network",
+      "r": "WASDE de dezembro reduziu produção dos EUA para 12,65 milhões de fardos, elevou exportações e cortou safra da Índia.",
+      "t": "USDA corta safra americana e estoques finais de algodão para 3 milhões de fardos",
+      "u": "https://www.americanagnetwork.com/2026/12/10/december-wasde-corn-stocks-climb-as-exports-trimmed-cotton-tightens"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-10",
+      "f": "Investing.com / Reuters",
+      "r": "Consultoria prevê cerca de 2,10 milhões de hectares e exportações de 3,45 milhões de t; preço em NY acima de 90 centavos.",
+      "t": "Safras & Mercado amplia estimativa de área de algodão para 2026/27",
+      "u": "https://br.investing.com/news/commodities-news/safras--mercado-eleva-previsao-de-area-com-algodao-no-brasil-e-cita-alta-no-preco-2150866"
+    }
+  ]
 }
