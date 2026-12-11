@@ -1,6 +1,22 @@
 {
   "itens": [
     {
+      "c": "Algodão",
+      "d": "2026-12-11",
+      "f": "Pro Farmer",
+      "r": "Contrato atingiu a máxima em três meses e meio, perto da máxima do dia, e acumulou alta de 312 pontos na semana.",
+      "t": "Algodão março avança 110 pontos em NY e fecha a 92,39 centavos",
+      "u": "https://www.profarmer.com/news/after-bell/after-bell-falling-crude-oil-prices-weigh-grain-complex"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-11",
+      "f": "Diário de São Paulo",
+      "r": "Inflação em 12 meses chega a 4,82%; PEC 26/2026 passou em primeiro turno por 356 a 116, e o dólar recuou.",
+      "t": "IPCA sobe 0,36% em novembro e Câmara aprova texto-base da PEC fiscal",
+      "u": "https://spdiario.com.br/noticias/economia/dolar-cai-para-r-575-e-ibovespa-sobe-com-inflacao-e-cenario-fiscal-no-radar.html"
+    },
+    {
       "c": "Economia",
       "d": "2026-12-11",
       "f": "CNN Brasil",
@@ -20,9 +36,9 @@
       "c": "Câmbio",
       "d": "2026-12-11",
       "f": "Infobae / Dow Jones",
-      "r": "Moeda europeia começou o dia com ganho de 1,18% sobre o fechamento anterior e acumula alta de 1,46% na semana.",
-      "t": "Euro abre sexta-feira em alta frente ao real, a R$ 6,25",
-      "u": "https://www.infobae.com/noticias/2026/12/11/precio-del-euro-hoy-en-brasil-cotizacion-de-apertura-del-11-de-diciembre/"
+      "r": "Moeda europeia subiu 0,23% sobre a sessão anterior e acumula ganho de 0,5% na semana frente ao real.",
+      "t": "Euro encerra sexta-feira em leve alta, a R$ 6,19",
+      "u": "https://infobae.com/noticias/2026/12/11/euro-hoy-en-brasil-cotizacion-de-cierre-del-11-de-diciembre"
     },
     {
       "c": "Algodão",
@@ -39,22 +55,6 @@
       "r": "Área deve crescer 2,9%, para 430 mil ha, com produção de 965 mil t; plantio estava em cerca de 15%.",
       "t": "Bahia amplia área de algodão em 2026/27, mas teme El Niño e margens",
       "u": "https://www.bra1.com.br/agronegocio/id-743028/algodao_amplia_area_plantada_na_bahia__mas_enfrenta_riscos_climaticos_e_economicos"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-11",
-      "f": "Euronews / AP",
-      "r": "Inflação americana de 3,7% reforça novas altas do Fed; Europa abre em queda e o Brent recua para menos de US$ 86.",
-      "t": "Bolsas globais caem com inflação dos EUA e venda de ações de tecnologia",
-      "u": "https://pt.euronews.com/2026/12/11/bolsas-mundiais-caem-com-nova-onda-de-vendas-em-tecnologicas-e-custos-da-ia"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-10",
-      "f": "Pro Farmer",
-      "r": "Contrato março/27 ganhou 11 pontos e tocou a máxima em três meses e meio, depois do corte na safra americana.",
-      "t": "Algodão março sobe em NY e fecha a 91,29 centavos após o WASDE",
-      "u": "https://www.profarmer.com/news/after-bell/after-bell-corn-futures-under-pressure-after-usda-raises-ending-stocks"
     },
     {
       "c": "Câmbio",
