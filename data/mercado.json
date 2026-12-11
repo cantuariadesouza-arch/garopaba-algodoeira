@@ -469,7 +469,7 @@
       "v": 23334.34
     }
   ],
-  "nota": "Dólar com o fechamento de hoje (R$ 5,75); euro com a PTAX de hoje (fechamento ainda não divulgado); algodão em NY com o fechamento de hoje.",
+  "nota": "Dólar com o fechamento de hoje (R$ 5,75); euro com a PTAX de hoje; algodão em NY com o fechamento de hoje; ESALQ de 11/12 ainda não divulgado.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -736,5 +736,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "11/12 18:17"
+  "verificado": "11/12 18:41"
 }
