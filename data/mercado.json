@@ -1,5 +1,5 @@
 {
-  "atualizado": "11/12/2026 15:44",
+  "atualizado": "11/12/2026 16:43",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -396,7 +396,7 @@
     },
     {
       "d": "2026-12-11",
-      "v": 88.9
+      "v": 89.85
     }
   ],
   "nasdaq": [
@@ -469,7 +469,7 @@
       "v": 23334.34
     }
   ],
-  "nota": "Pregão em andamento: dólar com cotação das 12h40, euro com a PTAX de hoje e algodão em NY com valor da manhã (sem cotação mais recente confirmada); ESALQ de hoje sai no fim da tarde.",
+  "nota": "Pregão em andamento: dólar com cotação das 14h28, euro com a PTAX de hoje e algodão em NY com valor intradia; ESALQ de hoje sai no fim da tarde.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -653,7 +653,7 @@
     },
     {
       "d": "2026-12-11",
-      "v": 5.7341
+      "v": 5.736
     }
   ],
   "usdCom": [
@@ -736,5 +736,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "11/12 16:17"
+  "verificado": "11/12 16:43"
 }
