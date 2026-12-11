@@ -9,6 +9,22 @@
       "u": "https://www.profarmer.com/news/after-bell/after-bell-falling-crude-oil-prices-weigh-grain-complex"
     },
     {
+      "c": "Câmbio",
+      "d": "2026-12-11",
+      "f": "Canal Rural",
+      "r": "Moeda americana devolveu parte da alta da véspera; dólar futuro de janeiro caiu 0,61% e Ibovespa perdeu 0,24%.",
+      "t": "Dólar recua 0,54% e fecha a R$ 5,7506; euro termina a R$ 6,20",
+      "u": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-queda-de-024-e-dolar-comercial-recua-054/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-11",
+      "f": "Bora Investir (B3)",
+      "r": "Bolsa acompanhou o exterior e a queda de cerca de 6% do petróleo, que pesou sobre Petrobras; Brent terminou a US$ 84,77.",
+      "t": "Ibovespa fecha a 165.174 pontos e acumula queda de 3% na semana",
+      "u": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575/"
+    },
+    {
       "c": "Economia",
       "d": "2026-12-11",
       "f": "Diário de São Paulo",
@@ -17,34 +33,10 @@
       "u": "https://spdiario.com.br/noticias/economia/dolar-cai-para-r-575-e-ibovespa-sobe-com-inflacao-e-cenario-fiscal-no-radar.html"
     },
     {
-      "c": "Economia",
-      "d": "2026-12-11",
-      "f": "CNN Brasil",
-      "r": "Brent fica abaixo de US$ 85 após votação nos EUA sobre a guerra com o Irã; dólar recua 0,8%, a R$ 5,73, às 12h40.",
-      "t": "Petróleo despenca cerca de 6% e dólar cai junto do exterior",
-      "u": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-11-dezembro-2026/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-11",
-      "f": "Piranot",
-      "r": "Banco Central divulgou a PTAX desta sexta-feira em R$ 5,7407, taxa oficial de referência para contratos e operações de câmbio.",
-      "t": "Taxa oficial PTAX do dólar fica em R$ 5,7407 nesta sexta",
-      "u": "https://www.piranot.com.br/2026/12/11/noticias/economia/dolar-ptax-fecha-em-r-57407-nesta-sexta-feira-11-12-2026-veja-a/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-11",
-      "f": "Infobae / Dow Jones",
-      "r": "Moeda europeia subiu 0,23% sobre a sessão anterior e acumula ganho de 0,5% na semana frente ao real.",
-      "t": "Euro encerra sexta-feira em leve alta, a R$ 6,19",
-      "u": "https://infobae.com/noticias/2026/12/11/euro-hoy-en-brasil-cotizacion-de-cierre-del-11-de-diciembre"
-    },
-    {
       "c": "Algodão",
       "d": "2026-12-11",
       "f": "BRA 1 / Agrolink",
-      "r": "Embarques a China caíram 39,6% entre julho e novembro; Bangladesh lidera e o país deve fechar 2026 com 3,45 milhões de t.",
+      "r": "Embarques à China caíram 39,6% entre julho e novembro; Bangladesh lidera e o país deve fechar 2026 com 3,45 milhões de t.",
       "t": "Brasil caminha para recorde de exportação de algodão mesmo com China comprando menos",
       "u": "https://www.bra1.com.br/agronegocio/id-743030/exportacoes_de_algodao_do_brasil_batem_recorde_mesmo_com_queda_nas_compras_da_china"
     },
@@ -57,12 +49,20 @@
       "u": "https://www.bra1.com.br/agronegocio/id-743028/algodao_amplia_area_plantada_na_bahia__mas_enfrenta_riscos_climaticos_e_economicos"
     },
     {
+      "c": "Economia",
+      "d": "2026-12-11",
+      "f": "CNN Brasil",
+      "r": "Brent fica abaixo de US$ 85 após votação nos EUA sobre a guerra com o Irã; dólar recuou ao longo do dia.",
+      "t": "Petróleo despenca cerca de 6% e dólar cai junto do exterior",
+      "u": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-11-dezembro-2026/"
+    },
+    {
       "c": "Câmbio",
       "d": "2026-12-10",
-      "f": "Agrolink",
-      "r": "Moeda americana subiu com juros mais altos nos EUA, inflação americana persistente e receio com o pacote fiscal no Congresso.",
-      "t": "Dólar salta 1,71% e fecha a R$ 5,7816",
-      "u": "https://www.agrolink.com.br/noticias/dolar-fecha-em-alta-de-1-71-_522195.html"
+      "f": "InfoMoney",
+      "r": "Moeda americana fechou a R$ 5,7816 pressionada pelo cenário externo e pela desidratação do pacote fiscal no Congresso.",
+      "t": "Dólar sobe 1,7% e encosta em R$ 5,80 com exterior e pacote fiscal",
+      "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10122026/"
     },
     {
       "c": "Algodão",
