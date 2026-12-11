@@ -1,5 +1,5 @@
 {
-  "atualizado": "11/12/2026 06:53",
+  "atualizado": "11/12/2026 09:19",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -255,7 +255,7 @@
     "eur": "PTAX BCB",
     "eurCom": "Comercial (fechamento)",
     "ice": "ICE NY Mar/27",
-    "usd": "PTAX BCB",
+    "usd": "Comercial (intradia)",
     "usdCom": "Comercial (fechamento)",
     "usdFut": "Futuro B3 WDO Jan/27"
   },
@@ -388,7 +388,7 @@
     },
     {
       "d": "2026-12-10",
-      "v": 91.69
+      "v": 91.29
     }
   ],
   "nasdaq": [
@@ -461,7 +461,7 @@
       "v": 23334.34
     }
   ],
-  "nota": "",
+  "nota": "Euro e algodão em NY ainda sem cotação confirmada de hoje; mostram o último valor disponível.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -642,6 +642,10 @@
     {
       "d": "2026-12-10",
       "v": 5.7344
+    },
+    {
+      "d": "2026-12-11",
+      "v": 5.747
     }
   ],
   "usdCom": [
@@ -724,5 +728,5 @@
       "v": 5.7285
     }
   ],
-  "verificado": "11/12 06:53"
+  "verificado": "11/12 09:19"
 }
