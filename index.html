@@ -476,6 +476,9 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const LPA=33.069,LPK=2.2046;
 const nf=(v,d=2)=>v==null||!isFinite(v)?'—':v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
 const brl=(v,d=2)=>'R$ '+nf(v,d);
+const moeda=s=>{const v=num(s);return isFinite(v)?brl(v):(s||'')};
+document.addEventListener('focusout',e=>{const el=e.target;if(el.dataset?.k!=='valor'||(el.dataset.xi==null&&el.dataset.i==null))return;const f=moeda(el.value);if(f!==el.value){el.value=f;el.dispatchEvent(new Event('input',{bubbles:true}))}});
+document.addEventListener('focusin',e=>{const el=e.target;if(el.dataset?.k==='valor'&&(el.dataset.xi!=null||el.dataset.i!=null)&&/^R\$/.test(el.value))setTimeout(()=>{try{el.select()}catch(_){}},0)});
 const num=s=>{s=String(s??'').trim().replace(/\s|R\$|%/g,'');if(!s)return NaN;if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');else if(/^-?\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');return parseFloat(s)};
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fd=s=>{const p=String(s).split('-');return p.length===3?p[2]+'/'+p[1]+'/'+p[0]:s};
@@ -594,7 +597,7 @@ function vlist(){$('#v-body').innerHTML=V.map((r,i)=>`<tr data-r="${i}">
 <td class="c" data-o="d">—</td>
 <td><input data-xi="${i}" data-k="taxa" inputmode="decimal" value="${esc(r.taxa)}" aria-label="Taxa ${i+1}" style="width:80px"></td>
 <td class="c" data-o="pr">—</td>
-<td><input data-xi="${i}" data-k="valor" inputmode="decimal" value="${esc(r.valor)}" aria-label="Valor da nota ${i+1}" style="width:130px"></td>
+<td><input data-xi="${i}" data-k="valor" inputmode="decimal" value="${esc(moeda(r.valor))}" placeholder="R$ 0,00" aria-label="Valor da nota ${i+1}" style="width:150px"></td>
 <td class="c" data-o="j">—</td><td class="c" data-o="f"><b>—</b></td>
 <td><button type="button" class="vx" data-vdel="${i}" aria-label="Remover nota ${i+1}">✕</button></td></tr>`).join('')}
 function calcV(){const tp=$('#v-tp').value==='f'?'f':'c',FL=tp==='f'?'Valor a pagar':'Valor a receber',emp=$('#v-e').value.trim();
@@ -629,7 +632,7 @@ const D=s=>s?new Date(s+'T12:00:00'):null;
 function xlist(){$('#x-list').innerHTML=X.length?X.map((r,i)=>`<div class="prow">
 <div class="f"><label for="xn${i}">NF nº</label><input id="xn${i}" data-i="${i}" data-k="nf" inputmode="numeric" value="${esc(r.nf)}"></div>
 <div class="f"><label for="xv${i}">Vencimento</label><input id="xv${i}" data-i="${i}" data-k="venc" type="date" value="${esc(r.venc)}"></div>
-<div class="f"><label for="xa${i}">Valor (R$)</label><input id="xa${i}" data-i="${i}" data-k="valor" inputmode="decimal" value="${esc(r.valor)}"></div>
+<div class="f"><label for="xa${i}">Valor (R$)</label><input id="xa${i}" data-i="${i}" data-k="valor" inputmode="decimal" value="${esc(moeda(r.valor))}" placeholder="R$ 0,00"></div>
 <button type="button" class="x" data-del="${i}" aria-label="Remover parcela ${i+1}">Remover</button></div>`).join(''):'<p class="mut">Nenhuma parcela. Toque em “Adicionar parcela”.</p>'}
 let XS='';
 function calcX(){
