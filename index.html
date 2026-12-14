@@ -384,8 +384,6 @@ Garopaba Algodoeira<small id="upd">Carregando dados…</small><button type="butt
 <div class="card"><p class="mut" style="margin-top:0">Juros simples por nota: juros pro rata = taxa ao mês ÷ 30 × dias; valor do juros = valor da nota × juros pro rata. Dias = vencimento − pagamento (pagamento antes do vencimento desconta; depois do vencimento acrescenta).</p><div class="form">
 <div class="f w"><label>Adiantamento de</label><div class="seg" id="v-ts" style="margin:0"><button type="button" data-v="c" class="on">Cliente</button><button type="button" data-v="f">Fornecedor</button></div><input type="hidden" id="v-tp" value="c"></div>
 <div class="f w"><label for="v-e">Nome da empresa</label><input id="v-e" placeholder="Cliente ou fornecedor"></div>
-<div class="f"><label for="v-t">Taxa padrão (% ao mês)</label><input id="v-t" inputmode="decimal" value="1,50"></div>
-<div class="f"><label for="v-pg">Data pgto. padrão</label><input id="v-pg" type="date"></div>
 </div>
 <h3 style="font-size:18px;margin:20px 0 0">Notas</h3>
 <div class="vwrap"><table id="v-grid"><thead><tr><th>Nota</th><th>Data venc.</th><th>Data pgto.</th><th>Dias</th><th>Taxa % a.m.</th><th>Juros pro rata</th><th>Valor nota (R$)</th><th>Vlr juros</th><th id="v-hf">Valor a receber</th><th></th></tr></thead><tbody id="v-body"></tbody><tfoot><tr id="v-tot"></tr></tfoot></table></div>
@@ -587,8 +585,7 @@ const VK='garopaba-adiant';let V;try{V=JSON.parse(localStorage.getItem(VK)||'nul
 if(!Array.isArray(V))V=[];
 const vsave=()=>{try{localStorage.setItem(VK,JSON.stringify(V))}catch(e){}};
 const vToday=()=>new Date(Date.now()-3*3600e3).toISOString().slice(0,10);
-if(!$('#v-pg').value)$('#v-pg').value=vToday();
-const vNew=l=>({nf:'',venc:'',pg:(l&&l.pg)||$('#v-pg').value||vToday(),taxa:(l&&l.taxa)||$('#v-t').value||'',valor:''});
+const vNew=l=>({nf:'',venc:'',pg:(l&&l.pg)||vToday(),taxa:(l&&l.taxa)||'1,50',valor:''});
 if(!V.length)V.push(vNew());
 function vlist(){$('#v-body').innerHTML=V.map((r,i)=>`<tr data-r="${i}">
 <td><input data-xi="${i}" data-k="nf" inputmode="numeric" value="${esc(r.nf)}" aria-label="Nota ${i+1}" style="width:90px"></td>
@@ -620,7 +617,7 @@ $('#v-add').addEventListener('click',()=>{V.push(vNew(V[V.length-1]));vsave();vl
 $('#v-dup').addEventListener('click',()=>{const l=V[V.length-1];V.push(l?{...l}:vNew());vsave();vlist();calcV()});
 $('#v-clr').addEventListener('click',()=>{if(!confirm('Apagar todas as notas desta calculadora?'))return;V=[vNew()];vsave();vlist();calcV()});
 $('#v-ts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#v-tp').value=b.dataset.v;calcV();save()});
-['#v-e','#v-t','#v-pg'].forEach(i=>$(i).addEventListener('input',()=>{calcV();save()}));
+['#v-e'].forEach(i=>$(i).addEventListener('input',()=>{calcV();save()}));
 vlist();
 /* ---- FIDC ---- */
 const XK='pluma-fidc',EX=[{nf:'2614',venc:'2027-02-01',valor:'95.846,37'},{nf:'2614',venc:'2027-02-10',valor:'95.847,00'},{nf:'2614',venc:'2027-02-22',valor:'95.847,00'}];
