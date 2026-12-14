@@ -390,7 +390,8 @@ Garopaba Algodoeira<small id="upd">Carregando dados…</small><button type="butt
 <div class="mini" style="margin-top:12px"><button type="button" class="pri" id="v-add">+ Adicionar nota</button><button type="button" id="v-dup">Repetir última</button><button type="button" id="v-clr">Limpar tudo</button></div>
 <p class="note" id="v-ex"></p>
 </div>
-<div class="card res"><div class="lbl" id="v-lb">Total a receber</div><div class="big num pos" id="v-res">—</div><div id="v-sub" class="lbl"></div><table id="v-tab"></table></div>
+<div class="card res"><div class="lbl" id="v-lb">Total a receber</div><div class="big num pos" id="v-res">—</div><div id="v-sub" class="lbl"></div><table id="v-tab"></table>
+<div class="mini" style="margin-top:14px"><button type="button" class="pri" id="v-copy">Copiar resumo</button><span class="lbl" id="v-cmsg" style="align-self:center"></span></div></div>
 </div>
 <div class="calc" data-calc="folha" hidden>
 <div class="card"><div class="form">
@@ -600,6 +601,7 @@ function vlist(){$('#v-body').innerHTML=V.map((r,i)=>`<tr data-r="${i}">
 <td><input data-xi="${i}" data-k="valor" inputmode="decimal" value="${esc(moeda(r.valor))}" placeholder="R$ 0,00" aria-label="Valor da nota ${i+1}" style="width:150px"></td>
 <td class="c" data-o="j">—</td><td class="c" data-o="f"><b>—</b></td>
 <td><button type="button" class="vx" data-vdel="${i}" aria-label="Remover nota ${i+1}">✕</button></td></tr>`).join('')}
+let VS='';
 function calcV(){const tp=$('#v-tp').value==='f'?'f':'c',FL=tp==='f'?'Valor a pagar':'Valor a receber',emp=$('#v-e').value.trim();
  $$('#v-ts button').forEach(b=>b.classList.toggle('on',b.dataset.v===tp));$('#v-hf').textContent=FL;
  let tv=0,tj=0,tf=0,sd=0,st=0,n=0;const R=[];
@@ -613,12 +615,15 @@ function calcV(){const tp=$('#v-tp').value==='f'?'f':'c',FL=tp==='f'?'Valor a pa
  $('#v-tot').innerHTML=`<td>Total (${n})</td><td></td><td></td><td class="c">${isFinite(dm)?nf(dm,0)+' méd.':'—'}</td><td class="c">${isFinite(tm)?nf(tm*100)+'% méd.':'—'}</td><td class="c">${isFinite(pe)?nf(pe*100,4)+'%':'—'}</td><td class="c">${brl(tv)}</td><td class="c">${(tj<=0?'− ':'+ ')+brl(Math.abs(tj))}</td><td class="c">${brl(tf)}</td><td></td>`;
  $('#v-lb').textContent='Total '+(tp==='f'?'a pagar':'a receber')+(emp?' · '+emp:'');$('#v-res').textContent=n?brl(tf):'—';
  $('#v-sub').textContent=n?`${tp==='f'?'Fornecedor':'Cliente'} · ${n} nota(s) · valor das notas ${brl(tv)} · juros ${(tj<=0?'− ':'+ ')+brl(Math.abs(tj))}`:'Preencha as datas e o valor das notas';
+ const sj=j=>(j<0?'− ':'+ ')+brl(Math.abs(j));
+ VS=`Adiantamento — ${tp==='f'?'Fornecedor':'Cliente'}${emp?' · '+emp:''}\n`+R.filter(r=>isFinite(r.v)).map((r,i)=>`${i+1}) NF ${r.nf||'-'} · venc. ${r.venc?fd(r.venc):'-'} · pgto. ${r.pg?fd(r.pg):'-'} · ${isFinite(r.d)?(r.d<0?r.d+' dias (atraso)':r.d+' dias'):'-'} · taxa ${isFinite(r.t)?nf(r.t*100)+'% a.m.':'-'} · valor ${brl(r.v)} · juros ${isFinite(r.j)?sj(r.j):'-'} · ${FL.toLowerCase()} ${brl(r.f)}`).join('\n')+`\nTOTAL (${n} nota${n>1?'s':''}): notas ${brl(tv)} · juros ${sj(tj)} · ${FL.toLowerCase()} ${brl(tf)}`;
  $('#v-tab').innerHTML=n?`<tr><td>Nota</td><td>Venc.</td><td>Pgto.</td><td>Dias</td><td>Taxa</td><td>Pro rata</td><td>Valor nota</td><td>Juros</td><td>${FL}</td></tr>`+R.filter(r=>isFinite(r.v)).map(r=>`<tr><td>${esc(r.nf||'-')}</td><td>${r.venc?fd(r.venc):'-'}</td><td>${r.pg?fd(r.pg):'-'}</td><td>${isFinite(r.d)?r.d:'-'}</td><td>${isFinite(r.t)?nf(r.t*100)+'%':'-'}</td><td>${isFinite(r.pr)?nf(r.pr*100,4)+'%':'-'}</td><td>${brl(r.v)}</td><td>${isFinite(r.j)?(r.j<0?'− ':'+ ')+brl(Math.abs(r.j)):'-'}</td><td>${brl(r.f)}</td></tr>`).join('')+`<tr><td>Total</td><td></td><td></td><td>${isFinite(dm)?nf(dm,0):'-'}</td><td>${isFinite(tm)?nf(tm*100)+'%':'-'}</td><td>${isFinite(pe)?nf(pe*100,4)+'%':'-'}</td><td>${brl(tv)}</td><td>${(tj<=0?'− ':'+ ')+brl(Math.abs(tj))}</td><td>${brl(tf)}</td></tr>`:''}
 $('#v-body').addEventListener('input',e=>{const el=e.target;if(el.dataset.xi==null)return;V[+el.dataset.xi][el.dataset.k]=el.value;vsave();calcV()});
 $('#v-body').addEventListener('click',e=>{const b=e.target.closest('[data-vdel]');if(!b)return;V.splice(+b.dataset.vdel,1);if(!V.length)V.push(vNew());vsave();vlist();calcV()});
 $('#v-add').addEventListener('click',()=>{V.push(vNew(V[V.length-1]));vsave();vlist();calcV();const r=$('#v-body').querySelector(`tr[data-r="${V.length-1}"] input`);if(r)r.focus()});
 $('#v-dup').addEventListener('click',()=>{const l=V[V.length-1];V.push(l?{...l}:vNew());vsave();vlist();calcV()});
 $('#v-clr').addEventListener('click',()=>{if(!confirm('Apagar todas as notas desta calculadora?'))return;V=[vNew()];vsave();vlist();calcV()});
+$('#v-copy').addEventListener('click',async()=>{calcV();let ok=false;try{await navigator.clipboard.writeText(VS);ok=true}catch(e){try{const t=document.createElement('textarea');t.value=VS;document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(_){}}$('#v-cmsg').textContent=ok?'Copiado!':'Não foi possível copiar aqui';setTimeout(()=>$('#v-cmsg').textContent='',2500)});
 $('#v-ts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#v-tp').value=b.dataset.v;calcV();save()});
 ['#v-e'].forEach(i=>$(i).addEventListener('input',()=>{calcV();save()}));
 vlist();
