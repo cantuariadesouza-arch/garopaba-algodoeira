@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta name="appv" content="2026-12-14.1">
+<meta name="appv" content="2026-12-14.2">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Garopaba Algodoeira</title>
@@ -916,6 +916,8 @@ const exLoaded={};
 function exLoad(urls){return urls.reduce((p,u)=>p.then(()=>exLoaded[u]||(exLoaded[u]=new Promise((ok,err)=>{const s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=()=>{delete exLoaded[u];err(new Error('load'))};document.head.appendChild(s)}))),Promise.resolve())}
 const exVis=el=>!el.closest('[hidden]');
 function exCard(){const c=$$('[data-calc]').find(d=>!d.hidden);if(!c)return null;const card=[...c.querySelectorAll('.card.res')].find(exVis);return card?{c:c.dataset.calc,card}:null}
+const EMPRESAS=['Garopaba Algodoeira','Garopaba Armazéns','Alton','COTTONGAR','COOPAC'];
+const exEmp=()=>{const v=document.getElementById('ex-co')?.value;if(v)return v;try{const s=localStorage.getItem('ex_emp');if(EMPRESAS.includes(s))return s}catch(e){}return EMPRESAS[0]};
 function exData(){const k=exCard();if(!k)return null;const {c,card}=k,blocks=[];let head='',big='',sub='',cap='';
  let det='';try{det=resumo(c).t||''}catch(e){}
  for(const el of card.children){if(!exVis(el))continue;
@@ -927,14 +929,14 @@ function exData(){const k=exCard();if(!k)return null;const {c,card}=k,blocks=[];
    const sm=el.tagName==='DETAILS'?(el.querySelector('summary')?.textContent.trim()||''):'';blocks.push({cap:sm||cap,rows,big:!!sm});cap=''}}
  const quem=(window.GP?.perfil?.nome)||'';
  return{c,title:CT[c]||'Cálculo',det,head,big,sub,blocks,quem,data:new Date().toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'})}}
-function exText(d,fmt){const B=s=>fmt==='wa'?'*'+s+'*':s;const L=[B('Garopaba Algodoeira · '+d.title),d.det,'',B(d.head+': '+d.big)];if(d.sub)L.push(d.sub);
+function exText(d,fmt){const B=s=>fmt==='wa'?'*'+s+'*':s;const L=[B(exEmp()+' · '+d.title),d.det,'',B(d.head+': '+d.big)];if(d.sub)L.push(d.sub);
  d.blocks.filter(b=>!b.big).forEach(b=>{L.push('');if(b.cap)L.push(B(b.cap));b.rows.forEach(r=>L.push(r.filter(Boolean).join(r.length>2?' · ':': ')))});
  if(d.blocks.some(b=>b.big))L.push('','(tabela completa no PDF ou Excel)');
  L.push('','Calculado em '+d.data+(d.quem?' por '+d.quem:''));return L.join('\n').replace(/\n{3,}/g,'\n\n')}
-const exFile=d=>('garopaba-'+d.c+'-'+new Date().toISOString().slice(0,10)).replace(/[^a-z0-9-]/gi,'');
+const exFile=d=>(exEmp().normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,'-')+'-'+d.c+'-'+new Date().toISOString().slice(0,10)).replace(/[^a-z0-9-]/gi,'');
 const exPdfTxt=s=>String(s).replace(/−/g,'-').replace(/[–—]/g,'-').replace(/[^\x00-\xff…·•‰€]/g,'');
 async function exPdf(d,asBlob){await exLoad(EXL.pdf);const {jsPDF}=window.jspdf,doc=new jsPDF({unit:'pt',format:'a4'}),W=doc.internal.pageSize.getWidth(),T=exPdfTxt;let y=48;
- doc.setFillColor(12,36,29);doc.rect(0,0,W,70,'F');doc.setTextColor(255,255,255);doc.setFont('helvetica','bold');doc.setFontSize(16);doc.text('Garopaba Algodoeira',40,32);doc.setFont('helvetica','normal');doc.setFontSize(11);doc.text(T(d.title),40,52);doc.text(T(d.data),W-40,52,{align:'right'});
+ doc.setFillColor(12,36,29);doc.rect(0,0,W,70,'F');doc.setTextColor(255,255,255);doc.setFont('helvetica','bold');doc.setFontSize(16);doc.text(T(exEmp()),40,32);doc.setFont('helvetica','normal');doc.setFontSize(11);doc.text(T(d.title),40,52);doc.text(T(d.data),W-40,52,{align:'right'});
  y=96;doc.setTextColor(30,30,30);if(d.det){doc.setFontSize(10);const ls=doc.splitTextToSize(T(d.det),W-80);doc.text(ls,40,y);y+=ls.length*13+8}
  doc.setFontSize(10);doc.setTextColor(90,107,101);doc.text(T(d.head),40,y);y+=22;doc.setFontSize(22);doc.setTextColor(15,138,108);doc.setFont('helvetica','bold');doc.text(T(d.big),40,y);doc.setFont('helvetica','normal');y+=16;
  if(d.sub){doc.setFontSize(10);doc.setTextColor(90,107,101);const ls=doc.splitTextToSize(T(d.sub),W-80);doc.text(ls,40,y);y+=ls.length*13}y+=8;
@@ -944,7 +946,7 @@ async function exPdf(d,asBlob){await exLoad(EXL.pdf);const {jsPDF}=window.jspdf,
  doc.setFontSize(8);doc.setTextColor(140,140,140);doc.text(T('Calculado em '+d.data+(d.quem?' por '+d.quem:'')+' · valores informativos, confira antes de usar.'),40,doc.internal.pageSize.getHeight()-24);
  if(asBlob)return doc.output('blob');doc.save(exFile(d)+'.pdf')}
 const exNum=v=>{const m=String(v).trim().match(/^([−+-])?\s*R\$\s*(-?[\d.]+,\d+)$/);if(!m)return null;const n=num(m[2]);return isFinite(n)?(m[1]==='−'||m[1]==='-'?-n:n):null};
-async function exXlsx(d){await exLoad(EXL.xlsx);const X=window.XLSX,A=[['Garopaba Algodoeira · '+d.title],[d.det],['Calculado em',d.data+(d.quem?' por '+d.quem:'')],[],[d.head,d.big]];if(d.sub)A.push([d.sub]);
+async function exXlsx(d){await exLoad(EXL.xlsx);const X=window.XLSX,A=[[exEmp()+' · '+d.title],[d.det],['Calculado em',d.data+(d.quem?' por '+d.quem:'')],[],[d.head,d.big]];if(d.sub)A.push([d.sub]);
  d.blocks.forEach(b=>{A.push([]);if(b.cap)A.push([b.cap]);b.rows.forEach(r=>A.push(r))});
  const ws=X.utils.aoa_to_sheet(A.map(r=>r.map(v=>{const n=exNum(v);return n==null?v:n})));
  Object.keys(ws).forEach(k=>{if(k[0]!=='!'&&ws[k].t==='n')ws[k].z='"R$" #,##0.00;[Red]-"R$" #,##0.00'});
@@ -953,6 +955,7 @@ function exPhone(v){let n=String(v||'').replace(/\D/g,'');if(n.startsWith('00'))
 function exOpen(){const d=exData();if(!d){return}let dlg=$('#exdlg');
  if(!dlg){dlg=document.createElement('dialog');dlg.id='exdlg';dlg.innerHTML=`<form method="dialog" class="exb"><div class="exh"><h3>Exportar cálculo</h3><button value="x" class="exx" aria-label="Fechar">✕</button></div>
 <p class="mut" id="ex-t" style="margin:0 0 12px"></p>
+<label for="ex-co">Empresa que aparece no documento</label><select id="ex-co" style="margin-bottom:12px">${EMPRESAS.map(e=>`<option>${e}</option>`).join('')}</select>
 <div class="mini exg"><button type="button" class="pri" id="ex-pdf">Baixar PDF</button><button type="button" class="pri" id="ex-xls">Baixar Excel</button></div>
 <label for="ex-wa">WhatsApp (DDD + número)</label><div class="exr"><input id="ex-wa" inputmode="tel" autocomplete="tel" placeholder="(11) 91234-5678"><button type="button" id="ex-wab">Enviar</button></div>
 <label for="ex-em">E-mail</label><div class="exr"><input id="ex-em" type="email" inputmode="email" autocomplete="email" placeholder="nome@empresa.com.br"></div><div class="mini" style="margin-top:8px;gap:8px;flex-wrap:wrap"><button type="button" id="ex-emb">Outlook clássico</button><button type="button" id="ex-uol">Outlook 365</button></div><p class="mut" id="ex-tip" style="font-size:12px;margin:6px 0 0"></p><p class="mut" style="font-size:12px;margin:4px 0 0"><a href="#" id="ex-mailto">Usar o app de e-mail padrão</a></p>
@@ -968,7 +971,7 @@ function exOpen(){const d=exData();if(!d){return}let dlg=$('#exdlg');
   const wrap=x=>x.replace(/.{1,76}/g,'$&\r\n');
   const blob64=bl=>new Promise((ok,er)=>{const f=new FileReader();f.onload=()=>ok(String(f.result).split(',')[1]);f.onerror=er;f.readAsDataURL(bl)});
   const MOB=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-  $('#ex-emb').onclick=async()=>{const e=exEm();if(!e)return;const d=exData(),sub='Garopaba Algodoeira · '+d.title,body=exText(d,'em')+'\n\n(PDF do cálculo em anexo)';
+  $('#ex-emb').onclick=async()=>{const e=exEm();if(!e)return;const d=exData(),sub=exEmp()+' · '+d.title,body=exText(d,'em')+'\n\n(PDF do cálculo em anexo)';
    if(MOB){location.href='mailto:'+encodeURIComponent(e).replace('%40','@')+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(exText(d,'em'));msg('Abrindo o e-mail do celular…');return}
    msg('Preparando o e-mail com o PDF…');let pdf=null;try{pdf=await exPdf(d,true)}catch(_){}
    const B='----=_Garopaba_'+Date.now(),fn=exFile(d)+'.pdf';
@@ -976,14 +979,15 @@ function exOpen(){const d=exData();if(!d){return}let dlg=$('#exdlg');
    if(pdf)m+='--'+B+'\r\nContent-Type: application/pdf; name="'+fn+'"\r\nContent-Transfer-Encoding: base64\r\nContent-Disposition: attachment; filename="'+fn+'"\r\n\r\n'+wrap(await blob64(pdf));
    m+='--'+B+'--\r\n';const url=URL.createObjectURL(new Blob([m],{type:'message/rfc822'})),ae=document.createElement('a');ae.href=url;ae.download=exFile(d)+'.eml';document.body.appendChild(ae);ae.click();ae.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
    msg('E-mail '+(pdf?'com o PDF anexado ':'')+'enviado para o Outlook. Se não abrir sozinho, veja a dica abaixo.')};
-  $('#ex-uol').onclick=()=>{const e=exEm();if(!e)return;const d=exData(),sub='Garopaba Algodoeira · '+d.title;let body=exText(d,'em');if(body.length>1800)body=body.slice(0,1800)+'\n…(cálculo completo no PDF)';
+  $('#ex-uol').onclick=()=>{const e=exEm();if(!e)return;const d=exData(),sub=exEmp()+' · '+d.title;let body=exText(d,'em');if(body.length>1800)body=body.slice(0,1800)+'\n…(cálculo completo no PDF)';
    const q='to='+encodeURIComponent(e)+'&subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
    if(MOB||/Macintosh/.test(navigator.userAgent)){const t0=Date.now();location.href='ms-outlook://compose?'+q;
     setTimeout(()=>{if(document.visibilityState==='visible'&&Date.now()-t0<3000){window.open('https://outlook.office.com/mail/deeplink/compose?'+q,'_blank')}},1500);msg('Abrindo o app Outlook…');return}
    location.href='mailto:'+encodeURIComponent(e).replace('%40','@')+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
    msg('Abrindo o Outlook do computador com o e-mail pronto. Para mandar o PDF, baixe antes e anexe.')};
-  $('#ex-mailto').onclick=ev=>{ev.preventDefault();const e=exEm();if(!e)return;const d=exData();location.href='mailto:'+encodeURIComponent(e).replace('%40','@')+'?subject='+encodeURIComponent('Garopaba Algodoeira · '+d.title)+'&body='+encodeURIComponent(exText(d,'em'));msg('Abrindo o programa de e-mail…')}}
+  $('#ex-mailto').onclick=ev=>{ev.preventDefault();const e=exEm();if(!e)return;const d=exData();location.href='mailto:'+encodeURIComponent(e).replace('%40','@')+'?subject='+encodeURIComponent(exEmp()+' · '+d.title)+'&body='+encodeURIComponent(exText(d,'em'));msg('Abrindo o programa de e-mail…')}}
  try{$('#ex-wa').value=$('#ex-wa').value||localStorage.getItem('ex_wa')||'';$('#ex-em').value=$('#ex-em').value||localStorage.getItem('ex_em')||''}catch(e){}
+ {const co=$('#ex-co');let sv=null;try{sv=localStorage.getItem('ex_emp')}catch(e){}if(EMPRESAS.includes(sv))co.value=sv;co.onchange=()=>{try{localStorage.setItem('ex_emp',co.value)}catch(e){}}}
  $('#ex-t').textContent=d.title+' · '+d.head+': '+d.big;$('#ex-tip').innerHTML=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)?'No celular, <b>Outlook clássico</b> abre o app de e-mail do celular e <b>Outlook 365</b> abre o app Outlook do celular já com o e-mail pronto.':'<b>Outlook clássico</b>: abre um e-mail novo com o PDF anexado. <b>Outlook 365</b>: abre o app Outlook (novo) com o e-mail pronto, sem anexo. Para o clássico abrir sozinho: na 1ª vez, clique na setinha do download do Chrome (no canto de cima) › nos 3 pontinhos do arquivo › <b>Sempre abrir arquivos deste tipo</b>.';$('#ex-m').textContent='';if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
 $$('[data-calc] .card.res').forEach(card=>{let mn=[...card.children].reverse().find(el=>el.classList.contains('mini'));if(!mn){mn=document.createElement('div');mn.className='mini';mn.style.marginTop='14px';card.appendChild(mn)}
  const b=document.createElement('button');b.type='button';b.className='pri';b.textContent='Exportar';b.addEventListener('click',exOpen);mn.insertBefore(b,mn.firstChild)});
