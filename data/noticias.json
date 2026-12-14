@@ -1,6 +1,22 @@
 {
   "itens": [
     {
+      "c": "Economia",
+      "d": "2026-12-14",
+      "f": "SpaceMoney",
+      "r": "Bolsa recuava 0,90% à tarde, pressionada por Vale e queda do minério na China; Brent rondava US$ 85.",
+      "t": "Ibovespa cai quase 1% com Vale e minério fraco; dólar sobe a R$ 5,77",
+      "u": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-14-12-2026"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-14",
+      "f": "BPMoney",
+      "r": "Encontro Trump–Xi em Miami pode definir trégua comercial; governo revê impacto do pacote fiscal de 2027 para R$ 92 bilhões.",
+      "t": "Mercado acompanha cúpula do G20 e efeitos do pacote fiscal aprovado",
+      "u": "https://bpmoney.com.br/economia/dolar-sobe-ibovespa-cai-g20-pacote-fiscal/"
+    },
+    {
       "c": "Algodão",
       "d": "2026-12-14",
       "f": "ADM Investor Services",
@@ -47,22 +63,6 @@
       "r": "Contrato atingiu a máxima em três meses e meio, perto da máxima do dia, e acumulou alta de 312 pontos na semana.",
       "t": "Algodão março avança 110 pontos em NY e fecha a 92,39 centavos",
       "u": "https://www.profarmer.com/news/after-bell/after-bell-falling-crude-oil-prices-weigh-grain-complex"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-11",
-      "f": "Bora Investir (B3)",
-      "r": "Bolsa acompanhou o exterior e a queda de cerca de 6% do petróleo, que pesou sobre Petrobras; Brent terminou a US$ 84,77.",
-      "t": "Ibovespa fecha a 165.174 pontos e acumula queda de 3% na semana",
-      "u": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-11",
-      "f": "Diário de São Paulo",
-      "r": "Inflação em 12 meses chega a 4,82%; PEC 26/2026 passou em primeiro turno por 356 a 116, e o dólar recuou.",
-      "t": "IPCA sobe 0,36% em novembro e Câmara aprova texto-base da PEC fiscal",
-      "u": "https://spdiario.com.br/noticias/economia/dolar-cai-para-r-575-e-ibovespa-sobe-com-inflacao-e-cenario-fiscal-no-radar.html"
     },
     {
       "c": "Algodão",

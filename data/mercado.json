@@ -1,5 +1,5 @@
 {
-  "atualizado": "14/12/2026 13:38",
+  "atualizado": "14/12/2026 17:27",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -493,7 +493,7 @@
       "v": 23587.96
     }
   ],
-  "nota": "Dólar e euro mostram a PTAX de hoje e o algodão em NY um valor intradia; fechamentos ainda não divulgados.",
+  "nota": "Dólar, euro e algodão em NY mostram valores intradia de hoje; fechamentos ainda não divulgados.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -685,7 +685,7 @@
     },
     {
       "d": "2026-12-14",
-      "v": 5.7686
+      "v": 5.773
     }
   ],
   "usdCom": [
@@ -776,5 +776,5 @@
       "v": 5.764
     }
   ],
-  "verificado": "14/12 16:43"
+  "verificado": "14/12 17:27"
 }
