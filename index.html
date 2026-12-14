@@ -170,6 +170,7 @@ details{margin-top:18px}summary{cursor:pointer;font-weight:600;min-height:44px;d
    <button type="submit">Continuar</button><button type="button" class="link" id="gp-o">Sair</button>
    <div class="err" id="gp-m"></div></form>
   <div id="g-wait" hidden><h1>Aguardando liberação</h1><p id="gw-t">Seu cadastro foi recebido. Assim que o administrador liberar, o app abre aqui.</p><button type="button" id="gw-r">Verificar de novo</button><button type="button" class="link" id="gw-o">Sair</button></div>
+  <div id="g-off" hidden><h1>Sem conexão com o servidor</h1><p>O login não respondeu agora. Verifique a internet e tente de novo. Enquanto isso, dá para ver as cotações, as notícias e usar as calculadoras.</p><p class="err" id="go-m"></p><div class="mini" style="margin-top:12px"><button type="button" class="pri" id="go-r">Tentar de novo</button><button type="button" id="go-v">Ver cotações sem login</button></div></div>
   <div id="g-cfg" hidden><h1>Quase pronto</h1><p>O app ainda não foi ligado ao banco de dados (config.js sem os dados do Supabase).</p></div>
  </div>
 </div>
@@ -183,13 +184,15 @@ const C=window.GAROPABA_CONFIG||{},g=id=>document.getElementById(id);
 let ready,readyRes;ready=new Promise(r=>readyRes=r);
 window.GP={sb:null,user:null,perfil:null,ready,rl:new Set()};
 g('gc-d').innerHTML+=DEPTOS.map(d=>`<option>${d}</option>`).join('');g('gp-d').innerHTML+=DEPTOS.map(d=>`<option>${d}</option>`).join('');
-const show=id=>['g-load','g-login','g-cad','g-comp','g-wait','g-cfg'].forEach(x=>g(x).hidden=x!==id);
+const show=id=>['g-load','g-login','g-cad','g-comp','g-wait','g-cfg','g-off'].forEach(x=>g(x).hidden=x!==id);
 document.querySelectorAll('#gate [data-go]').forEach(b=>b.onclick=()=>show(b.dataset.go==='cad'?'g-cad':'g-login'));
 if(!C.SUPABASE_URL||!C.SUPABASE_KEY||!window.supabase){show('g-cfg');return}
 const sb=window.supabase.createClient(C.SUPABASE_URL,C.SUPABASE_KEY);GP.sb=sb;
 const msg=e=>{const m=(e&&e.message)||'';if(/Invalid login/i.test(m))return'E-mail ou senha incorretos.';if(/already registered/i.test(m))return'Este e-mail já tem cadastro. Use "Já tenho cadastro".';if(/Email not confirmed/i.test(m))return'Confirme seu e-mail pelo link que enviamos e depois entre.';if(/Password/i.test(m))return'A senha precisa ter pelo menos 6 caracteres.';return'Não deu certo: '+m};
-async function check(){const {data:{session}}=await sb.auth.getSession();if(!session){show('g-login');return}
- GP.user=session.user;const {data:p}=await sb.from('perfis').select('*').eq('id',session.user.id).maybeSingle();GP.perfil=p;
+const tmo=(pr,ms)=>Promise.race([pr,new Promise((_,rej)=>setTimeout(()=>rej(new Error('tempo esgotado')),ms))]);
+async function check(){try{await tmo(check0(),12000)}catch(e){console.warn('login',e);if(!GP.perfil||!g('gate').hidden){show('g-off');g('go-m').textContent=''}}}
+async function check0(){const {data:{session}}=await sb.auth.getSession();if(!session){show('g-login');return}
+ GP.user=session.user;const {data:p,error:pe}=await sb.from('perfis').select('*').eq('id',session.user.id).maybeSingle();if(pe&&!p)throw pe;GP.perfil=p;
  if(p&&p.depto_ok===false){g('gp-n').value=p.nome||'';g('gp-m').textContent='';show('g-comp');return}
  if(!p||p.status!=='ativo'){g('gw-t').textContent=p&&p.status==='bloqueado'?'Seu acesso está bloqueado. Fale com o administrador.':'Olá'+(p?', '+p.nome.split(' ')[0]:'')+'! Seu cadastro'+(p?' ('+p.departamento+')':'')+' foi recebido. Assim que o administrador liberar, o app abre aqui.';show('g-wait');return}
  g('gate').hidden=true;readyRes(true);document.dispatchEvent(new CustomEvent('gp-ready'))}
@@ -203,7 +206,7 @@ const INAPP_MSG='O Google não deixa entrar por este navegador interno (do Whats
 document.querySelectorAll('#gate [data-google]').forEach(b=>b.onclick=async()=>{const m=b.closest('form').querySelector('.err');if(INAPP){m.textContent=INAPP_MSG;return}m.textContent='Abrindo o Google…';const {error}=await sb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname,queryParams:{prompt:'select_account'}}});if(error)m.textContent=/not enabled|provider/i.test(error.message||'')?'O login com Google ainda não foi ativado.':msg(error)});
 g('g-comp').onsubmit=async e=>{e.preventDefault();const d=g('gp-d').value;if(!d){g('gp-m').textContent='Escolha o departamento.';return}g('gp-m').textContent='Salvando…';const {error}=await sb.rpc('completar_cadastro',{p_nome:g('gp-n').value.trim(),p_depto:d});if(error){g('gp-m').textContent=msg(error);return}check()};
 g('gp-o').onclick=async()=>{await sb.auth.signOut();location.reload()};
-g('gw-r').onclick=check;g('gw-o').onclick=async()=>{await sb.auth.signOut();location.reload()};
+g('gw-r').onclick=check;g('go-r').onclick=()=>{show('g-load');check()};g('go-v').onclick=()=>{GP.offline=true;g('gate').hidden=true;readyRes(true);try{GP.rl.forEach(f=>f())}catch(e){}};g('gw-o').onclick=async()=>{await sb.auth.signOut();location.reload()};
 sb.auth.onAuthStateChange((ev)=>{if(ev==='SIGNED_IN'&&/access_token|code=/.test(location.hash+location.search)){history.replaceState(null,'',location.pathname);check()}if(ev==='PASSWORD_RECOVERY'){const n=prompt('Digite a nova senha (mínimo 6 caracteres):');if(n)sb.auth.updateUser({password:n}).then(({error})=>alert(error?msg(error):'Senha alterada.'))}});
 {const q=new URLSearchParams((location.hash||'').replace(/^#/,'')+'&'+(location.search||'').replace(/^\?/,''));const ed=q.get('error_description')||q.get('error');
  if(ed){history.replaceState(null,'',location.pathname);const t='Não foi possível entrar com o Google: '+ed.replace(/\+/g,' ')+'. Tente de novo ou use e-mail e senha.';setTimeout(()=>{document.querySelectorAll('#gate .err').forEach(e=>e.textContent=t)},300)}}
@@ -214,7 +217,7 @@ const FEED={'mercado/atual':'data/mercado.json','noticias/atual':'data/noticias.
 const feedTs=d=>{const m=String(d?.atualizado||'').match(/(\d{2})\/(\d{2})\/(\d{4})(?:\s+(\d{2}):(\d{2}))?/);return m?Date.UTC(+m[3],m[2]-1,+m[1],m[4]?+m[4]:12,m[5]?+m[5]:0):0};
 async function feedGet(path){const f=FEED[path];if(!f)return null;try{const r=await fetch(f+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)return null;return await r.json()}catch(e){return null}}
 const docRef=path=>({
- onSnapshot(next,err){let alive=true;const load=async()=>{const [{data,error},fd]=await Promise.all([sb.from('docs').select('data').eq('path',path).maybeSingle(),feedGet(path)]);if(!alive)return;
+ onSnapshot(next,err){let alive=true;const load=async()=>{const [{data,error},fd]=await Promise.all([GP.offline?Promise.resolve({data:null,error:null}):Promise.race([sb.from('docs').select('data').eq('path',path).maybeSingle(),new Promise(r=>setTimeout(()=>r({data:null,error:{message:'tempo esgotado'}}),8000))]).catch(e=>({data:null,error:e})),feedGet(path)]);if(!alive)return;
   let v=data?.data||null;if(fd&&(!v||path!=='mercado/atual'||feedTs(fd)>=feedTs(v)))v=fd;
   if(!v&&error){err&&err(error);return}next({exists:!!v,data:()=>v,metadata:{fromCache:false}})};
   GP.rl.add(load);load();const ch=sb.channel('d-'+path+'-'+Math.random().toString(36).slice(2)).on('postgres_changes',{event:'*',schema:'public',table:'docs',filter:'path=eq.'+path},load).subscribe();const t=setInterval(load,120000);
