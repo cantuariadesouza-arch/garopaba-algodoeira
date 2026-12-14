@@ -1,5 +1,5 @@
 {
-  "atualizado": "14/12/2026 18:18",
+  "atualizado": "14/12/2026 19:30",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -264,14 +264,18 @@
     {
       "d": "2026-12-11",
       "v": 6.2006
+    },
+    {
+      "d": "2026-12-14",
+      "v": 6.2035
     }
   ],
   "fonte": {
     "esalq": "CEPEA/ESALQ 8 dias",
-    "eur": "Comercial (intradia)",
+    "eur": "PTAX BCB",
     "eurCom": "Comercial (fechamento)",
     "ice": "ICE NY Mar/27",
-    "usd": "Comercial (intradia)",
+    "usd": "PTAX BCB",
     "usdCom": "Comercial (fechamento)",
     "usdFut": "Futuro B3 WDO Jan/27"
   },
@@ -347,6 +351,10 @@
     {
       "d": "2026-12-11",
       "v": 165174.38
+    },
+    {
+      "d": "2026-12-14",
+      "v": 163550.43
     }
   ],
   "ice": [
@@ -491,9 +499,13 @@
     {
       "d": "2026-12-11",
       "v": 23587.96
+    },
+    {
+      "d": "2026-12-14",
+      "v": 23308.75
     }
   ],
-  "nota": "ESALQ de 14/12 e fechamento oficial do algodão em NY de hoje ainda não divulgados; euro de hoje é a PTAX do Banco Central.",
+  "nota": "ESALQ de 14/12 ainda não divulgado; nova tentativa amanhã às 7h.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -568,6 +580,10 @@
     {
       "d": "2026-12-11",
       "v": 7066.17
+    },
+    {
+      "d": "2026-12-14",
+      "v": 6984.58
     }
   ],
   "usd": [
@@ -685,7 +701,7 @@
     },
     {
       "d": "2026-12-14",
-      "v": 5.7739
+      "v": 5.7686
     }
   ],
   "usdCom": [
@@ -752,6 +768,10 @@
     {
       "d": "2026-12-11",
       "v": 5.7506
+    },
+    {
+      "d": "2026-12-14",
+      "v": 5.7739
     }
   ],
   "usdFut": [
@@ -774,7 +794,11 @@
     {
       "d": "2026-12-11",
       "v": 5.764
+    },
+    {
+      "d": "2026-12-14",
+      "v": 5.787
     }
   ],
-  "verificado": "14/12 18:43"
+  "verificado": "14/12 19:30"
 }

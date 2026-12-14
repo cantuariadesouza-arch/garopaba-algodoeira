@@ -11,18 +11,26 @@
     {
       "c": "Câmbio",
       "d": "2026-12-14",
-      "f": "BPMoney",
-      "r": "Moeda americana subiu na segunda-feira com preocupação com o pacote fiscal brasileiro e expectativa de aperto monetário nos Estados Unidos.",
-      "t": "Dólar fecha em alta de 0,41%, a R$ 5,7739, com dúvida fiscal e juros nos EUA",
-      "u": "https://bpmoney.com.br/mercado/cambio/dolar-fecha-alta-041-r-5-7739-focus-fed/"
+      "f": "Investing.com (Reuters)",
+      "r": "Moeda americana acumula alta de 5,18% no ano; contrato futuro de janeiro, o mais líquido, rondava R$ 5,79 no fim da tarde.",
+      "t": "Dólar à vista sobe 0,40% e fecha a R$ 5,7733, acompanhando o exterior",
+      "u": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-040-a-r57733-na-venda-2153550"
     },
     {
       "c": "Economia",
       "d": "2026-12-14",
-      "f": "SpaceMoney",
-      "r": "Bolsa recuava 0,90% à tarde, pressionada por Vale e queda do minério na China; Brent rondava US$ 85.",
-      "t": "Ibovespa cai quase 1% com Vale e minério fraco; dólar sobe a R$ 5,77",
-      "u": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-14-12-2026"
+      "f": "Jovem Pan",
+      "r": "Vale e bancos pressionaram a bolsa na segunda-feira; índice oscilou entre 163.294 e 165.145 pontos durante o pregão.",
+      "t": "Ibovespa cai 0,98% e fecha aos 163.550 pontos na terceira baixa seguida",
+      "u": "https://jovempan.com.br/economia/ibovespa-fecha-14-12-2026/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-14",
+      "f": "InfoMoney",
+      "r": "Mediana do IPCA de 2026 segue acima do teto da meta; Selic projetada para o fim de 2026 permanece em 13,75%.",
+      "t": "Focus eleva projeção de inflação de 2026 pela quarta semana seguida, a 5,20%",
+      "u": "https://infomoney.com.br/mercados/boletim-focus-projecoes-14122026"
     },
     {
       "c": "Economia",
@@ -33,28 +41,20 @@
       "u": "https://bpmoney.com.br/economia/dolar-sobe-ibovespa-cai-g20-pacote-fiscal/"
     },
     {
-      "c": "Economia",
-      "d": "2026-12-14",
-      "f": "AVNews (Ativo Virtual)",
-      "r": "Mediana do IPCA 2026 passou de 5,18% para 5,20%, acima do teto; Selic de 2026 segue em 13,75% e PIB de 2027 cai para 0,70%.",
-      "t": "Focus eleva projeção de inflação de 2026 para 5,20% pela quarta semana",
-      "u": "https://www.ativovirtual.com.br/avnews/artigos/focus-eleva-inflacao-de-2026-a-520-pela-4-semana"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-14",
-      "f": "Infobae",
-      "r": "Moeda europeia recua na abertura em relação ao fechamento anterior de R$ 6,21, segundo dados da Dow Jones.",
-      "t": "Euro abre a segunda-feira a R$ 6,18, em queda de 0,42%",
-      "u": "https://www.infobae.com/noticias/2026/12/14/euro-hoy-en-brasil-cotizacion-de-apertura-del-14-de-diciembre/"
-    },
-    {
       "c": "Algodão",
       "d": "2026-12-13",
       "f": "Folha Agrícola",
       "r": "Safra menor nos EUA, estoques globais em queda e compras chinesas sustentam a alta; exportação brasileira recorde e poliéster barato são contrapesos.",
       "t": "Algodão passa de 90 centavos em NY com oferta mundial mais apertada",
       "u": "https://folhaagricola.com.br/2026/12/13/algodao-muda-de-patamar-em-ny-com-oferta-mundial-mais-apertada-e-china-as-compras-alta-tera-folego-em-2027/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-11",
+      "f": "Investing.com (Reuters)",
+      "r": "Adido do USDA em Pequim prevê safra de 7,2 milhões de t e importações de 1,4 milhão de t; Brasil detém 47% desse mercado.",
+      "t": "China deve produzir 4% menos algodão em 2026/27 e importar 11% menos",
+      "u": "https://br.investing.com/news/commodities-news/producao-de-algodao-da-china-em-202627-deve-cair-4-e-importacoes-11-2152340"
     },
     {
       "c": "Algodão",
@@ -74,11 +74,11 @@
     },
     {
       "c": "Algodão",
-      "d": "2026-12-11",
-      "f": "BRA 1 / Agrolink",
-      "r": "Área deve crescer 2,9%, para 430 mil ha, com produção de 965 mil t; plantio estava em cerca de 15%.",
-      "t": "Bahia amplia área de algodão em 2026/27, mas teme El Niño e margens",
-      "u": "https://www.bra1.com.br/agronegocio/id-743028/algodao_amplia_area_plantada_na_bahia__mas_enfrenta_riscos_climaticos_e_economicos"
+      "d": "2026-12-10",
+      "f": "Investing.com (Reuters)",
+      "r": "Preços firmes em NY estimulam plantio de 2026/27; produção prevista recua 1,2%, a 4,08 milhões de t, e exportação sobe a 3,45 milhões.",
+      "t": "Safras & Mercado eleva área de algodão no Brasil para 2,10 milhões de hectares",
+      "u": "https://br.investing.com/news/commodities-news/safras--mercado-eleva-previsao-de-area-com-algodao-no-brasil-e-cita-alta-no-preco-2150866"
     }
   ]
 }
