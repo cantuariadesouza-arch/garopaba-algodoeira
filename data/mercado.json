@@ -1,5 +1,5 @@
 {
-  "atualizado": "14/12/2026 07:29",
+  "atualizado": "14/12/2026 09:19",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -218,6 +218,10 @@
     {
       "d": "2026-12-11",
       "v": 6.1919
+    },
+    {
+      "d": "2026-12-14",
+      "v": 6.18
     }
   ],
   "eurCom": [
@@ -264,10 +268,10 @@
   ],
   "fonte": {
     "esalq": "CEPEA/ESALQ 8 dias",
-    "eur": "PTAX BCB",
+    "eur": "Comercial (intradia)",
     "eurCom": "Comercial (fechamento)",
     "ice": "ICE NY Mar/27",
-    "usd": "PTAX BCB",
+    "usd": "Comercial (intradia)",
     "usdCom": "Comercial (fechamento)",
     "usdFut": "Futuro B3 WDO Jan/27"
   },
@@ -485,7 +489,7 @@
       "v": 23587.96
     }
   ],
-  "nota": "",
+  "nota": "Algodão em NY: cotação de hoje ainda não confirmada; o gráfico mostra o fechamento de 11/12.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -674,6 +678,10 @@
     {
       "d": "2026-12-11",
       "v": 5.7407
+    },
+    {
+      "d": "2026-12-14",
+      "v": 5.7692
     }
   ],
   "usdCom": [
@@ -764,5 +772,5 @@
       "v": 5.764
     }
   ],
-  "verificado": "14/12 07:29"
+  "verificado": "14/12 09:19"
 }

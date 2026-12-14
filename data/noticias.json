@@ -1,6 +1,30 @@
 {
   "itens": [
     {
+      "c": "Câmbio",
+      "d": "2026-12-14",
+      "f": "Jovem Pan",
+      "r": "Moeda americana abriu a segunda-feira subindo frente ao real, após fechar a sexta-feira em R$ 5,7445, segundo a Reuters.",
+      "t": "Dólar começa a semana em alta de 0,43%, a R$ 5,7692",
+      "u": "https://jovempan.com.br/economia/dolar-abre-14-12-2026/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-14",
+      "f": "Infobae",
+      "r": "Moeda europeia recua na abertura em relação ao fechamento anterior de R$ 6,21, segundo dados da Dow Jones.",
+      "t": "Euro abre a segunda-feira a R$ 6,18, em queda de 0,42%",
+      "u": "https://www.infobae.com/noticias/2026/12/14/euro-hoy-en-brasil-cotizacion-de-apertura-del-14-de-diciembre/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-13",
+      "f": "Folha Agrícola",
+      "r": "Safra menor nos EUA, estoques globais em queda e compras chinesas sustentam a alta; exportação brasileira recorde e poliéster barato são contrapesos.",
+      "t": "Algodão passa de 90 centavos em NY com oferta mundial mais apertada",
+      "u": "https://folhaagricola.com.br/2026/12/13/algodao-muda-de-patamar-em-ny-com-oferta-mundial-mais-apertada-e-china-as-compras-alta-tera-folego-em-2027/"
+    },
+    {
       "c": "Algodão",
       "d": "2026-12-11",
       "f": "Pro Farmer",
@@ -49,36 +73,12 @@
       "u": "https://www.bra1.com.br/agronegocio/id-743028/algodao_amplia_area_plantada_na_bahia__mas_enfrenta_riscos_climaticos_e_economicos"
     },
     {
-      "c": "Economia",
-      "d": "2026-12-11",
-      "f": "CNN Brasil",
-      "r": "Brent fica abaixo de US$ 85 após votação nos EUA sobre a guerra com o Irã; dólar recuou ao longo do dia.",
-      "t": "Petróleo despenca cerca de 6% e dólar cai junto do exterior",
-      "u": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-11-dezembro-2026/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-10",
-      "f": "InfoMoney",
-      "r": "Moeda americana fechou a R$ 5,7816 pressionada pelo cenário externo e pela desidratação do pacote fiscal no Congresso.",
-      "t": "Dólar sobe 1,7% e encosta em R$ 5,80 com exterior e pacote fiscal",
-      "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10122026/"
-    },
-    {
       "c": "Algodão",
       "d": "2026-12-10",
       "f": "American Ag Network",
       "r": "WASDE de dezembro reduziu produção dos EUA para 12,65 milhões de fardos, elevou exportações e cortou safra da Índia.",
       "t": "USDA corta safra americana e estoques finais de algodão para 3 milhões de fardos",
       "u": "https://www.americanagnetwork.com/2026/12/10/december-wasde-corn-stocks-climb-as-exports-trimmed-cotton-tightens"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-10",
-      "f": "Investing.com / Reuters",
-      "r": "Consultoria prevê cerca de 2,10 milhões de hectares e exportações de 3,45 milhões de t; preço em NY acima de 90 centavos.",
-      "t": "Safras & Mercado amplia estimativa de área de algodão para 2026/27",
-      "u": "https://br.investing.com/news/commodities-news/safras--mercado-eleva-previsao-de-area-com-algodao-no-brasil-e-cita-alta-no-preco-2150866"
     }
   ]
 }
