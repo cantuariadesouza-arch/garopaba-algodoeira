@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<meta name="appv" content="2026-12-14.1">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Garopaba Algodoeira</title>
@@ -903,8 +904,12 @@ if(window.GP?.perfil)gpSetup();else document.addEventListener('gp-ready',gpSetup
 async function gRefresh(manual){const b=$('#gref'),rl=[...(window.GP?.rl||[])];if(!rl.length||b.disabled)return;b.disabled=true;b.classList.add('spin');const t0=Date.now();
  try{await Promise.all(rl.map(f=>Promise.resolve(f()).catch(()=>{})))}finally{setTimeout(()=>{b.disabled=false;b.classList.remove('spin')},Math.max(0,700-(Date.now()-t0)))}
  if(manual){const m=$('#rfm');m.hidden=false;m.textContent='Dados atualizados às '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+'.';clearTimeout(gRefresh.tm);gRefresh.tm=setTimeout(()=>{m.hidden=true},3500)}}
-$('#gref').addEventListener('click',()=>gRefresh(true));
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')gRefresh(false)});
+/* ---- versão nova do app: recarrega sozinho ---- */
+const APPV=document.querySelector('meta[name=appv]')?.content||'';
+async function vCheck(){try{const t=await (await fetch('index.html?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/name="appv" content="([^"]+)"/);if(m&&APPV&&m[1]!==APPV){const k='gp_reload_'+m[1];if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');location.reload()}}catch(e){}}
+setInterval(vCheck,300000);setTimeout(vCheck,3000);
+$('#gref').addEventListener('click',()=>{gRefresh(true);vCheck()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){gRefresh(false);vCheck()}});
 /* ---- Exportar (PDF, Excel, WhatsApp, e-mail) ---- */
 const EXL={pdf:['https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js','https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.2/dist/jspdf.plugin.autotable.min.js'],xlsx:['https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js']};
 const exLoaded={};
