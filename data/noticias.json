@@ -1,6 +1,22 @@
 {
   "itens": [
     {
+      "c": "Algodão",
+      "d": "2026-12-14",
+      "f": "Pro Farmer",
+      "r": "Dólar americano na máxima em mais de um ano e meio e realização de lucros após alta forte da semana passada pressionaram o contrato.",
+      "t": "Algodão março cai 140 pontos em NY e fecha perto da mínima, a 90,99 centavos",
+      "u": "https://www.profarmer.com/news/after-bell/after-bell-chicago-wheat-notches-another-contract-low"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-14",
+      "f": "BPMoney",
+      "r": "Moeda americana subiu na segunda-feira com preocupação com o pacote fiscal brasileiro e expectativa de aperto monetário nos Estados Unidos.",
+      "t": "Dólar fecha em alta de 0,41%, a R$ 5,7739, com dúvida fiscal e juros nos EUA",
+      "u": "https://bpmoney.com.br/mercado/cambio/dolar-fecha-alta-041-r-5-7739-focus-fed/"
+    },
+    {
       "c": "Economia",
       "d": "2026-12-14",
       "f": "SpaceMoney",
@@ -15,22 +31,6 @@
       "r": "Encontro Trump–Xi em Miami pode definir trégua comercial; governo revê impacto do pacote fiscal de 2027 para R$ 92 bilhões.",
       "t": "Mercado acompanha cúpula do G20 e efeitos do pacote fiscal aprovado",
       "u": "https://bpmoney.com.br/economia/dolar-sobe-ibovespa-cai-g20-pacote-fiscal/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-14",
-      "f": "ADM Investor Services",
-      "r": "Contrato segura ganhos da semana passada, apoiado por vendas de exportação dos EUA fortes e WASDE altista; dólar forte limita avanço.",
-      "t": "Algodão março abre a semana estável em NY após maior fechamento desde setembro",
-      "u": "https://www.admis.com/wkly-futures-market-summary-for-12-14-26/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-14",
-      "f": "Jovem Pan",
-      "r": "Moeda americana abriu a segunda-feira subindo frente ao real, após fechar a sexta-feira em R$ 5,7445, segundo a Reuters.",
-      "t": "Dólar começa a semana em alta de 0,43%, a R$ 5,7692",
-      "u": "https://jovempan.com.br/economia/dolar-abre-14-12-2026/"
     },
     {
       "c": "Economia",
