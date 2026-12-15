@@ -1,84 +1,84 @@
 {
- "itens": [
-  {
-   "c": "Câmbio",
-   "d": "2026-12-15",
-   "f": "BPMoney",
-   "r": "Moeda americana era vendida a R$ 5,775 pela manhã, alta de 0,02%; investidores avaliam a ata do Copom e dados de emprego dos EUA.",
-   "t": "Dólar opera perto da estabilidade enquanto mercado lê a ata do Copom",
-   "u": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-estabilidade-ata-copom-15-12-2026/"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-15",
-   "f": "Jovem Pan",
-   "r": "Moeda americana recuou 0,05% na abertura, após fechar a R$ 5,7705 na véspera; mercado aguarda a ata do Copom.",
-   "t": "Dólar abre a terça-feira em leve queda, a R$ 5,7674",
-   "u": "https://jovempan.com.br/economia/dolar-abre-15-12-2026/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-14",
-   "f": "Pro Farmer",
-   "r": "Dólar americano na máxima em mais de um ano e meio e realização de lucros após alta forte da semana passada pressionaram o contrato.",
-   "t": "Algodão março cai 140 pontos em NY e fecha perto da mínima, a 90,99 centavos",
-   "u": "https://www.profarmer.com/news/after-bell/after-bell-chicago-wheat-notches-another-contract-low"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-14",
-   "f": "Investing.com (Reuters)",
-   "r": "Moeda americana acumula alta de 5,18% no ano; contrato futuro de janeiro, o mais líquido, rondava R$ 5,79 no fim da tarde.",
-   "t": "Dólar à vista sobe 0,40% e fecha a R$ 5,7733, acompanhando o exterior",
-   "u": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-040-a-r57733-na-venda-2153550"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-14",
-   "f": "Jovem Pan",
-   "r": "Vale e bancos pressionaram a bolsa na segunda-feira; índice oscilou entre 163.294 e 165.145 pontos durante o pregão.",
-   "t": "Ibovespa cai 0,98% e fecha aos 163.550 pontos na terceira baixa seguida",
-   "u": "https://jovempan.com.br/economia/ibovespa-fecha-14-12-2026/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-14",
-   "f": "InfoMoney",
-   "r": "Mediana do IPCA de 2026 segue acima do teto da meta; Selic projetada para o fim de 2026 permanece em 13,75%.",
-   "t": "Focus eleva projeção de inflação de 2026 pela quarta semana seguida, a 5,20%",
-   "u": "https://infomoney.com.br/mercados/boletim-focus-projecoes-14122026"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-13",
-   "f": "Folha Agrícola",
-   "r": "Safra menor nos EUA, estoques globais em queda e compras chinesas sustentam a alta; exportação brasileira recorde e poliéster barato são contrapesos.",
-   "t": "Algodão passa de 90 centavos em NY com oferta mundial mais apertada",
-   "u": "https://folhaagricola.com.br/2026/12/13/algodao-muda-de-patamar-em-ny-com-oferta-mundial-mais-apertada-e-china-as-compras-alta-tera-folego-em-2027/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-11",
-   "f": "Safras & Mercado",
-   "r": "Pluma posta na indústria em SP chegou a R$ 4,56/lp, alta de 3,64% na semana; em Rondonópolis, R$ 4,31/lp.",
-   "t": "Algodão no mercado interno segue firme e com mais negócios",
-   "u": "https://safras.com.br/mercado-domestico-de-algodao-apresenta-precos-firmes-e-maior-movimentacao/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-11",
-   "f": "Investing.com (Reuters)",
-   "r": "Adido do USDA em Pequim prevê safra de 7,2 milhões de t e importações de 1,4 milhão de t; Brasil detém 47% desse mercado.",
-   "t": "China deve produzir 4% menos algodão em 2026/27 e importar 11% menos",
-   "u": "https://br.investing.com/news/commodities-news/producao-de-algodao-da-china-em-202627-deve-cair-4-e-importacoes-11-2152340"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-11",
-   "f": "Pro Farmer",
-   "r": "Contrato atingiu a máxima em três meses e meio, perto da máxima do dia, e acumulou alta de 312 pontos na semana.",
-   "t": "Algodão março avança 110 pontos em NY e fecha a 92,39 centavos",
-   "u": "https://www.profarmer.com/news/after-bell/after-bell-falling-crude-oil-prices-weigh-grain-complex"
-  }
- ]
+  "itens": [
+    {
+      "c": "Câmbio",
+      "d": "2026-12-15",
+      "f": "SpaceMoney",
+      "r": "Às 11h07 a moeda americana era vendida a R$ 5,801, alta de 0,48%, com ata do Copom e cautela no exterior no radar.",
+      "t": "Dólar sobe e chega a R$ 5,80 depois da ata do Copom",
+      "u": "https://www.spacemoney.com.br/economia/dolar-hoje/dolar-hoje-sobe-ata-copom-cenario-externo/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-15",
+      "f": "Jovem Pan",
+      "r": "Moeda americana recuou 0,05% na abertura, após fechar a R$ 5,7705 na véspera; mercado aguarda a ata do Copom.",
+      "t": "Dólar abre a terça-feira em leve queda, a R$ 5,7674",
+      "u": "https://jovempan.com.br/economia/dolar-abre-15-12-2026/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-14",
+      "f": "Pro Farmer",
+      "r": "Dólar americano na máxima em mais de um ano e meio e realização de lucros após alta forte da semana passada pressionaram o contrato.",
+      "t": "Algodão março cai 140 pontos em NY e fecha perto da mínima, a 90,99 centavos",
+      "u": "https://www.profarmer.com/news/after-bell/after-bell-chicago-wheat-notches-another-contract-low"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-14",
+      "f": "Investing.com (Reuters)",
+      "r": "Moeda americana acumula alta de 5,18% no ano; contrato futuro de janeiro, o mais líquido, rondava R$ 5,79 no fim da tarde.",
+      "t": "Dólar à vista sobe 0,40% e fecha a R$ 5,7733, acompanhando o exterior",
+      "u": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-040-a-r57733-na-venda-2153550"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-14",
+      "f": "Jovem Pan",
+      "r": "Vale e bancos pressionaram a bolsa na segunda-feira; índice oscilou entre 163.294 e 165.145 pontos durante o pregão.",
+      "t": "Ibovespa cai 0,98% e fecha aos 163.550 pontos na terceira baixa seguida",
+      "u": "https://jovempan.com.br/economia/ibovespa-fecha-14-12-2026/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-14",
+      "f": "InfoMoney",
+      "r": "Mediana do IPCA de 2026 segue acima do teto da meta; Selic projetada para o fim de 2026 permanece em 13,75%.",
+      "t": "Focus eleva projeção de inflação de 2026 pela quarta semana seguida, a 5,20%",
+      "u": "https://infomoney.com.br/mercados/boletim-focus-projecoes-14122026"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-13",
+      "f": "Folha Agrícola",
+      "r": "Safra menor nos EUA, estoques globais em queda e compras chinesas sustentam a alta; exportação brasileira recorde e poliéster barato são contrapesos.",
+      "t": "Algodão passa de 90 centavos em NY com oferta mundial mais apertada",
+      "u": "https://folhaagricola.com.br/2026/12/13/algodao-muda-de-patamar-em-ny-com-oferta-mundial-mais-apertada-e-china-as-compras-alta-tera-folego-em-2027/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-11",
+      "f": "Safras & Mercado",
+      "r": "Pluma posta na indústria em SP chegou a R$ 4,56/lp, alta de 3,64% na semana; em Rondonópolis, R$ 4,31/lp.",
+      "t": "Algodão no mercado interno segue firme e com mais negócios",
+      "u": "https://safras.com.br/mercado-domestico-de-algodao-apresenta-precos-firmes-e-maior-movimentacao/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-11",
+      "f": "Investing.com (Reuters)",
+      "r": "Adido do USDA em Pequim prevê safra de 7,2 milhões de t e importações de 1,4 milhão de t; Brasil detém 47% desse mercado.",
+      "t": "China deve produzir 4% menos algodão em 2026/27 e importar 11% menos",
+      "u": "https://br.investing.com/news/commodities-news/producao-de-algodao-da-china-em-202627-deve-cair-4-e-importacoes-11-2152340"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-11",
+      "f": "Pro Farmer",
+      "r": "Contrato atingiu a máxima em três meses e meio, perto da máxima do dia, e acumulou alta de 312 pontos na semana.",
+      "t": "Algodão março avança 110 pontos em NY e fecha a 92,39 centavos",
+      "u": "https://www.profarmer.com/news/after-bell/after-bell-falling-crude-oil-prices-weigh-grain-complex"
+    }
+  ]
 }
