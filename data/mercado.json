@@ -517,7 +517,7 @@
       "v": 23308.75
     }
   ],
-  "nota": "Dólar, euro e algodão em NY são cotações intradia; o ESALQ de hoje sai no fim da tarde.",
+  "nota": "Dólar, euro e algodão em NY mostram a última cotação intradia confirmada; o ESALQ de hoje sai no fim da tarde.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -816,5 +816,5 @@
       "v": 5.787
     }
   ],
-  "verificado": "15/12 14:43"
+  "verificado": "15/12 15:17"
 }
