@@ -1,84 +1,84 @@
 {
-  "itens": [
-    {
-      "c": "Algodão",
-      "d": "2026-12-15",
-      "f": "Pro Farmer",
-      "r": "Segundo dia de queda do contrato de março, que encerrou a sessão no meio da faixa de oscilação do dia.",
-      "t": "Algodão março recua 72 pontos em NY e fecha a 90,27 centavos",
-      "u": "https://www.profarmer.com/news/after-bell/after-bell-wheat-bounces-late-session"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-15",
-      "f": "BPMoney",
-      "r": "Moeda chegou a R$ 5,81 na máxima, mas terminou com leve queda de 0,03%; ata do Copom e inflação ao produtor nos EUA no radar.",
-      "t": "Dólar devolve alta e fecha quase estável a R$ 5,77 após ata do Copom",
-      "u": "https://bpmoney.com.br/mercado/cambio/dolar-fecha-577-ata-copom-inflacao-eua-15-12"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-15",
-      "f": "Infobae",
-      "r": "Moeda europeia subiu 0,66% sobre a sessão anterior e acumula alta de 0,85% na semana, segundo dados da Dow Jones.",
-      "t": "Euro termina a terça-feira em alta, cotado a R$ 6,23",
-      "u": "https://www.infobae.com/noticias/2026/12/15/euro-hoy-en-brasil-cotizacion-de-cierre-del-15-de-diciembre/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-15",
-      "f": "IstoÉ Dinheiro",
-      "r": "BC vê expectativas de inflação de longo prazo longe da meta; mercado espera Selic mantida em 13,75% em janeiro.",
-      "t": "Ata do Copom indica juros altos por mais tempo e esfria aposta em corte no início de 2027",
-      "u": "https://istoedinheiro.com.br/dolar-hoje-cotacao-ata-copom-15-12-2026"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-14",
-      "f": "Pro Farmer",
-      "r": "Dólar americano na máxima em mais de um ano e meio e realização de lucros após alta forte da semana passada pressionaram o contrato.",
-      "t": "Algodão março cai 140 pontos em NY e fecha perto da mínima, a 90,99 centavos",
-      "u": "https://www.profarmer.com/news/after-bell/after-bell-chicago-wheat-notches-another-contract-low"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-14",
-      "f": "InfoMoney",
-      "r": "Mediana do IPCA de 2026 segue acima do teto da meta; Selic projetada para o fim de 2026 permanece em 13,75%.",
-      "t": "Focus eleva projeção de inflação de 2026 pela quarta semana seguida, a 5,20%",
-      "u": "https://infomoney.com.br/mercados/boletim-focus-projecoes-14122026"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-13",
-      "f": "Folha Agrícola",
-      "r": "Safra menor nos EUA, estoques globais em queda e compras chinesas sustentam a alta; exportação brasileira recorde e poliéster barato são contrapesos.",
-      "t": "Algodão passa de 90 centavos em NY com oferta mundial mais apertada",
-      "u": "https://folhaagricola.com.br/2026/12/13/algodao-muda-de-patamar-em-ny-com-oferta-mundial-mais-apertada-e-china-as-compras-alta-tera-folego-em-2027/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-11",
-      "f": "Safras & Mercado",
-      "r": "Pluma posta na indústria em SP chegou a R$ 4,56/lp, alta de 3,64% na semana; em Rondonópolis, R$ 4,31/lp.",
-      "t": "Algodão no mercado interno segue firme e com mais negócios",
-      "u": "https://safras.com.br/mercado-domestico-de-algodao-apresenta-precos-firmes-e-maior-movimentacao/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-11",
-      "f": "Investing.com (Reuters)",
-      "r": "Adido do USDA em Pequim prevê safra de 7,2 milhões de t e importações de 1,4 milhão de t; Brasil detém 47% desse mercado.",
-      "t": "China deve produzir 4% menos algodão em 2026/27 e importar 11% menos",
-      "u": "https://br.investing.com/news/commodities-news/producao-de-algodao-da-china-em-202627-deve-cair-4-e-importacoes-11-2152340"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-11",
-      "f": "Pro Farmer",
-      "r": "Contrato atingiu a máxima em três meses e meio, perto da máxima do dia, e acumulou alta de 312 pontos na semana.",
-      "t": "Algodão março avança 110 pontos em NY e fecha a 92,39 centavos",
-      "u": "https://www.profarmer.com/news/after-bell/after-bell-falling-crude-oil-prices-weigh-grain-complex"
-    }
-  ]
+ "itens": [
+  {
+   "c": "Algodão",
+   "d": "2026-12-15",
+   "f": "Pro Farmer",
+   "r": "Segundo dia de queda do contrato de março, que encerrou a sessão no meio da faixa de oscilação do dia.",
+   "t": "Algodão março recua 72 pontos em NY e fecha a 90,27 centavos",
+   "u": "https://www.profarmer.com/news/after-bell/after-bell-wheat-bounces-late-session"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-15",
+   "f": "Investing.com (Reuters)",
+   "r": "Moeda chegou a R$ 5,81 pela manhã e devolveu a alta; no ano, o dólar acumula valorização de 5,17% sobre o real.",
+   "t": "Dólar passa de R$ 5,80 durante o dia, mas fecha estável a R$ 5,7730",
+   "u": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-com-variacao-negativa-de-001-a-r57730-na-venda-2154647"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-15",
+   "f": "TradeMap",
+   "r": "Petróleo recuou cerca de 2%, ao menor nível em quatro meses; quarta queda seguida deixa a bolsa no menor patamar desde janeiro.",
+   "t": "Ibovespa cai 0,66% e fecha a 162.466 pontos, pressionado por petróleo e ata do Copom",
+   "u": "https://trademap.com.br/noticias/news-8716384"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-15",
+   "f": "AP (Yahoo Finance)",
+   "r": "Dúvidas sobre lucros com IA, inflação e juros pesaram sobre as big techs; Dow Jones perdeu 786 pontos.",
+   "t": "Bolsas de Nova York caem: S&P 500 recua 1,3% e Nasdaq 0,9%",
+   "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-15",
+   "f": "Jovem Pan",
+   "r": "Moeda europeia oscilou entre R$ 6,19 e R$ 6,24 ao longo da terça-feira, segundo dados da Reuters.",
+   "t": "Euro sobe 0,46% e fecha a R$ 6,2264",
+   "u": "https://jovempan.com.br/economia/euro-fecha-15-12-2026/"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-15",
+   "f": "IstoÉ Dinheiro",
+   "r": "BC vê expectativas de inflação de longo prazo longe da meta; mercado espera Selic mantida em 13,75% em janeiro.",
+   "t": "Ata do Copom indica juros altos por mais tempo e esfria aposta em corte no início de 2027",
+   "u": "https://istoedinheiro.com.br/dolar-hoje-cotacao-ata-copom-15-12-2026"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-14",
+   "f": "Pro Farmer",
+   "r": "Dólar americano na máxima em mais de um ano e meio e realização de lucros após alta forte da semana passada pressionaram o contrato.",
+   "t": "Algodão março cai 140 pontos em NY e fecha perto da mínima, a 90,99 centavos",
+   "u": "https://www.profarmer.com/news/after-bell/after-bell-chicago-wheat-notches-another-contract-low"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-14",
+   "f": "InfoMoney",
+   "r": "Mediana do IPCA de 2026 segue acima do teto da meta; Selic projetada para o fim de 2026 permanece em 13,75%.",
+   "t": "Focus eleva projeção de inflação de 2026 pela quarta semana seguida, a 5,20%",
+   "u": "https://infomoney.com.br/mercados/boletim-focus-projecoes-14122026"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-13",
+   "f": "Folha Agrícola",
+   "r": "Safra menor nos EUA, estoques globais em queda e compras chinesas sustentam a alta; exportação brasileira recorde e poliéster barato são contrapesos.",
+   "t": "Algodão passa de 90 centavos em NY com oferta mundial mais apertada",
+   "u": "https://folhaagricola.com.br/2026/12/13/algodao-muda-de-patamar-em-ny-com-oferta-mundial-mais-apertada-e-china-as-compras-alta-tera-folego-em-2027/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-11",
+   "f": "Investing.com (Reuters)",
+   "r": "Adido do USDA em Pequim prevê safra de 7,2 milhões de t e importações de 1,4 milhão de t; Brasil detém 47% desse mercado.",
+   "t": "China deve produzir 4% menos algodão em 2026/27 e importar 11% menos",
+   "u": "https://br.investing.com/news/commodities-news/producao-de-algodao-da-china-em-202627-deve-cair-4-e-importacoes-11-2152340"
+  }
+ ]
 }
