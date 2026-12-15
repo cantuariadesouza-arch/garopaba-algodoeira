@@ -1,5 +1,5 @@
 {
-  "atualizado": "15/12/2026 09:14",
+  "atualizado": "15/12/2026 10:18",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -433,6 +433,10 @@
     {
       "d": "2026-12-14",
       "v": 90.99
+    },
+    {
+      "d": "2026-12-15",
+      "v": 90.53
     }
   ],
   "nasdaq": [
@@ -513,7 +517,7 @@
       "v": 23308.75
     }
   ],
-  "nota": "Algodão em NY ainda sem cotação confirmada hoje; o gráfico mostra o fechamento de 14/12.",
+  "nota": "Dólar, euro e algodão em NY são cotações intradia; o ESALQ de hoje sai no fim da tarde.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -713,7 +717,7 @@
     },
     {
       "d": "2026-12-15",
-      "v": 5.7674
+      "v": 5.775
     }
   ],
   "usdCom": [
@@ -812,5 +816,5 @@
       "v": 5.787
     }
   ],
-  "verificado": "15/12 09:43"
+  "verificado": "15/12 10:18"
 }
