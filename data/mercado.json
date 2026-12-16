@@ -1,5 +1,5 @@
 {
-  "atualizado": "16/12/2026 11:19",
+  "atualizado": "16/12/2026 12:19",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -234,6 +234,10 @@
     {
       "d": "2026-12-15",
       "v": 6.2208
+    },
+    {
+      "d": "2026-12-16",
+      "v": 6.2027
     }
   ],
   "eurCom": [
@@ -288,7 +292,7 @@
   ],
   "fonte": {
     "esalq": "CEPEA/ESALQ 8 dias",
-    "eur": "PTAX BCB",
+    "eur": "Comercial (intradia)",
     "eurCom": "Comercial (fechamento)",
     "ice": "ICE NY Mar/27",
     "usd": "Comercial (intradia)",
@@ -452,7 +456,7 @@
     },
     {
       "d": "2026-12-16",
-      "v": 90.41
+      "v": 89.68
     }
   ],
   "nasdaq": [
@@ -537,7 +541,7 @@
       "v": 23106.43
     }
   ],
-  "nota": "Euro de hoje ainda não confirmado; mostra o último valor disponível (15/12). Algodão NY de hoje é intradia.",
+  "nota": "Dólar das 11h16, euro do início da manhã e algodão NY intradia; ESALQ de 16/12 sai no fim do dia.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -745,7 +749,7 @@
     },
     {
       "d": "2026-12-16",
-      "v": 5.763
+      "v": 5.768
     }
   ],
   "usdCom": [
@@ -848,5 +852,5 @@
       "v": 5.787
     }
   ],
-  "verificado": "16/12 11:44"
+  "verificado": "16/12 12:19"
 }
