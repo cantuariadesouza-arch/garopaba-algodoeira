@@ -1,5 +1,5 @@
 {
- "atualizado": "15/12/2026 19:40",
+ "atualizado": "16/12/2026 06:53",
  "esalq": [
   {
    "d": "2026-11-03",
@@ -108,6 +108,10 @@
   {
    "d": "2026-12-14",
    "v": 459.02
+  },
+  {
+   "d": "2026-12-15",
+   "v": 459.7
   }
  ],
  "eur": [
@@ -529,7 +533,7 @@
    "v": 23106.43
   }
  ],
- "nota": "ESALQ de 15/12 ainda não divulgado; nova tentativa amanhã às 7h. Dólar futuro de 15/12 sem ajuste confirmado.",
+ "nota": "",
  "selic": 13.75,
  "selicData": "2026-11-04",
  "sp500": [
@@ -836,5 +840,5 @@
    "v": 5.787
   }
  ],
- "verificado": "15/12 19:40"
+ "verificado": "16/12 06:53"
 }
