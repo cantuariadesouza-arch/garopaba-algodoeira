@@ -1,84 +1,84 @@
 {
-  "itens": [
-    {
-      "c": "Câmbio",
-      "d": "2026-12-16",
-      "f": "IstoÉ Dinheiro",
-      "r": "Às 9h10 a moeda subia sobre o fechamento de R$ 5,7730 de terça, com expectativa de novas altas de juros nos EUA.",
-      "t": "Dólar sobe 0,44% no início do pregão e chega a R$ 5,797",
-      "u": "https://istoedinheiro.com.br/dolar-hoje-16-12-2026-juros-eua"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-16",
-      "f": "Mais Soja (Cepea)",
-      "r": "Recesso de fim de ano desacelera o mercado à vista; muitos agentes adiam negócios para 2027 e tradings oferecem preços mais competitivos.",
-      "t": "Paridade de exportação do algodão passa de R$ 5 por libra-peso, maior nível desde 2022",
-      "u": "https://maissoja.com.br/algodao-cepea-paridade-de-exportacao-atinge-maior-patamar-desde-setembro-de-2022/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-16",
-      "f": "Jovem Pan",
-      "r": "Moeda americana começou o pregão acima do fechamento anterior de R$ 5,7823, segundo dados da Reuters.",
-      "t": "Dólar abre quarta-feira em alta de 0,24%, a R$ 5,7964",
-      "u": "https://jovempan.com.br/economia/dolar-abre-16-12-2026/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-15",
-      "f": "Pro Farmer",
-      "r": "Segundo dia de queda do contrato de março, que encerrou a sessão no meio da faixa de oscilação do dia.",
-      "t": "Algodão março recua 72 pontos em NY e fecha a 90,27 centavos",
-      "u": "https://www.profarmer.com/news/after-bell/after-bell-wheat-bounces-late-session"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-15",
-      "f": "Investing.com (Reuters)",
-      "r": "Moeda chegou a R$ 5,81 pela manhã e devolveu a alta; no ano, o dólar acumula valorização de 5,17% sobre o real.",
-      "t": "Dólar passa de R$ 5,80 durante o dia, mas fecha estável a R$ 5,7730",
-      "u": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-com-variacao-negativa-de-001-a-r57730-na-venda-2154647"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-15",
-      "f": "Canal Rural",
-      "r": "Terceiro levantamento prevê área de 85,3 milhões de hectares e produtividade média 1,1% menor; soja mantida em 181,6 milhões de t.",
-      "t": "Conab estima safra de grãos 2026/27 em 365,3 milhões de toneladas",
-      "u": "https://canalrural.com.br/agricultura/safra-brasileira-de-graos-e-estimada-em-3653-milhoes-de-toneladas-em-2026-27"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-15",
-      "f": "IstoÉ Dinheiro",
-      "r": "BC vê expectativas de inflação de longo prazo longe da meta; mercado espera Selic mantida em 13,75% em janeiro.",
-      "t": "Ata do Copom indica juros altos por mais tempo e esfria aposta em corte no início de 2027",
-      "u": "https://istoedinheiro.com.br/dolar-hoje-cotacao-ata-copom-15-12-2026"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-15",
-      "f": "TradeMap",
-      "r": "Petróleo recuou cerca de 2%, ao menor nível em quatro meses; quarta queda seguida deixa a bolsa no menor patamar desde janeiro.",
-      "t": "Ibovespa cai 0,66% e fecha a 162.466 pontos, pressionado por petróleo e ata do Copom",
-      "u": "https://trademap.com.br/noticias/news-8716384"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-14",
-      "f": "Pro Farmer",
-      "r": "Dólar americano na máxima em mais de um ano e meio e realização de lucros após alta forte da semana passada pressionaram o contrato.",
-      "t": "Algodão março cai 140 pontos em NY e fecha perto da mínima, a 90,99 centavos",
-      "u": "https://www.profarmer.com/news/after-bell/after-bell-chicago-wheat-notches-another-contract-low"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-13",
-      "f": "Folha Agrícola",
-      "r": "Safra menor nos EUA, estoques globais em queda e compras chinesas sustentam a alta; exportação brasileira recorde e poliéster barato são contrapesos.",
-      "t": "Algodão passa de 90 centavos em NY com oferta mundial mais apertada",
-      "u": "https://folhaagricola.com.br/2026/12/13/algodao-muda-de-patamar-em-ny-com-oferta-mundial-mais-apertada-e-china-as-compras-alta-tera-folego-em-2027/"
-    }
-  ]
+ "itens": [
+  {
+   "c": "Câmbio",
+   "d": "2026-12-16",
+   "f": "SpaceMoney",
+   "r": "Às 10h o dólar à vista recuava 0,26%, a R$ 5,756, depois de abrir em alta; na véspera fechou a R$ 5,7730.",
+   "t": "Dólar vira e cai frente ao real mesmo com a moeda americana forte no exterior",
+   "u": "https://www.spacemoney.com.br/economia/dolar-hoje/dolar-hoje-cai-real-alta-exterior"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-16",
+   "f": "Mais Soja (Cepea)",
+   "r": "Recesso de fim de ano desacelera o mercado à vista; muitos agentes adiam negócios para 2027 e tradings oferecem preços mais competitivos.",
+   "t": "Paridade de exportação do algodão passa de R$ 5 por libra-peso, maior nível desde 2022",
+   "u": "https://maissoja.com.br/algodao-cepea-paridade-de-exportacao-atinge-maior-patamar-desde-setembro-de-2022/"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-16",
+   "f": "Jovem Pan",
+   "r": "Moeda americana começou o pregão acima do fechamento anterior de R$ 5,7823, segundo dados da Reuters.",
+   "t": "Dólar abre quarta-feira em alta de 0,24%, a R$ 5,7964",
+   "u": "https://jovempan.com.br/economia/dolar-abre-16-12-2026/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-15",
+   "f": "Pro Farmer",
+   "r": "Segundo dia de queda do contrato de março, que encerrou a sessão no meio da faixa de oscilação do dia.",
+   "t": "Algodão março recua 72 pontos em NY e fecha a 90,27 centavos",
+   "u": "https://www.profarmer.com/news/after-bell/after-bell-wheat-bounces-late-session"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-15",
+   "f": "Investing.com (Reuters)",
+   "r": "Moeda chegou a R$ 5,81 pela manhã e devolveu a alta; no ano, o dólar acumula valorização de 5,17% sobre o real.",
+   "t": "Dólar passa de R$ 5,80 durante o dia, mas fecha estável a R$ 5,7730",
+   "u": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-com-variacao-negativa-de-001-a-r57730-na-venda-2154647"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-15",
+   "f": "Canal Rural",
+   "r": "Terceiro levantamento prevê área de 85,3 milhões de hectares e produtividade média 1,1% menor; soja mantida em 181,6 milhões de t.",
+   "t": "Conab estima safra de grãos 2026/27 em 365,3 milhões de toneladas",
+   "u": "https://canalrural.com.br/agricultura/safra-brasileira-de-graos-e-estimada-em-3653-milhoes-de-toneladas-em-2026-27"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-15",
+   "f": "IstoÉ Dinheiro",
+   "r": "BC vê expectativas de inflação de longo prazo longe da meta; mercado espera Selic mantida em 13,75% em janeiro.",
+   "t": "Ata do Copom indica juros altos por mais tempo e esfria aposta em corte no início de 2027",
+   "u": "https://istoedinheiro.com.br/dolar-hoje-cotacao-ata-copom-15-12-2026"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-15",
+   "f": "TradeMap",
+   "r": "Petróleo recuou cerca de 2%, ao menor nível em quatro meses; quarta queda seguida deixa a bolsa no menor patamar desde janeiro.",
+   "t": "Ibovespa cai 0,66% e fecha a 162.466 pontos, pressionado por petróleo e ata do Copom",
+   "u": "https://trademap.com.br/noticias/news-8716384"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-14",
+   "f": "Pro Farmer",
+   "r": "Dólar americano na máxima em mais de um ano e meio e realização de lucros após alta forte da semana passada pressionaram o contrato.",
+   "t": "Algodão março cai 140 pontos em NY e fecha perto da mínima, a 90,99 centavos",
+   "u": "https://www.profarmer.com/news/after-bell/after-bell-chicago-wheat-notches-another-contract-low"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-13",
+   "f": "Folha Agrícola",
+   "r": "Safra menor nos EUA, estoques globais em queda e compras chinesas sustentam a alta; exportação brasileira recorde e poliéster barato são contrapesos.",
+   "t": "Algodão passa de 90 centavos em NY com oferta mundial mais apertada",
+   "u": "https://folhaagricola.com.br/2026/12/13/algodao-muda-de-patamar-em-ny-com-oferta-mundial-mais-apertada-e-china-as-compras-alta-tera-folego-em-2027/"
+  }
+ ]
 }
