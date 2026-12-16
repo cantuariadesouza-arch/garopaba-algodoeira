@@ -1,5 +1,5 @@
 {
-  "atualizado": "16/12/2026 09:19",
+  "atualizado": "16/12/2026 09:44",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -449,6 +449,10 @@
     {
       "d": "2026-12-15",
       "v": 90.27
+    },
+    {
+      "d": "2026-12-16",
+      "v": 90.41
     }
   ],
   "nasdaq": [
@@ -533,7 +537,7 @@
       "v": 23106.43
     }
   ],
-  "nota": "Euro e algodão em NY de hoje ainda não confirmados; mostram o último valor disponível (15/12).",
+  "nota": "Euro de hoje ainda não confirmado; mostra o último valor disponível (15/12).",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -844,5 +848,5 @@
       "v": 5.787
     }
   ],
-  "verificado": "16/12 09:19"
+  "verificado": "16/12 09:44"
 }
