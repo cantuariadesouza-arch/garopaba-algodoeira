@@ -541,7 +541,7 @@
       "v": 23106.43
     }
   ],
-  "nota": "Dólar das 11h16, euro das 10h05 e algodão NY intradia (Mar/27); ESALQ de 16/12 sai no fim do dia.",
+  "nota": "Dólar das 16h03, euro das 10h05 e algodão NY intradia (Mar/27); ESALQ de 16/12 sai no fim do dia.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -852,5 +852,5 @@
       "v": 5.787
     }
   ],
-  "verificado": "16/12 15:43"
+  "verificado": "16/12 16:18"
 }

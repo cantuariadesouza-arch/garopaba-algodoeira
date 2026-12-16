@@ -3,6 +3,14 @@
     {
       "c": "Câmbio",
       "d": "2026-12-16",
+      "f": "Infobae (EFE)",
+      "r": "Dólar forte no exterior derruba a moeda europeia ao menor nível em cerca de 21 meses, o que pesa também sobre o euro no Brasil.",
+      "t": "Euro cai abaixo de US$ 1,07 pela primeira vez desde março de 2025",
+      "u": "https://infobae.com/america/agencias/2026/12/16/el-euro-cae-por-debajo-de-107-dolares-por-primera-vez-desde-marzo-de-2025"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-16",
       "f": "SpaceMoney",
       "r": "Por volta das 11h16 o dólar à vista caía 0,07%, a R$ 5,768; o contrato futuro de dezembro subia 0,22%, a R$ 5,809.",
       "t": "Dólar à vista recua levemente enquanto o futuro sobe com cautela fiscal",
@@ -15,14 +23,6 @@
       "r": "Recesso de fim de ano desacelera o mercado à vista; muitos agentes adiam negócios para 2027 e tradings oferecem preços mais competitivos.",
       "t": "Paridade de exportação do algodão passa de R$ 5 por libra-peso, maior nível desde 2022",
       "u": "https://maissoja.com.br/algodao-cepea-paridade-de-exportacao-atinge-maior-patamar-desde-setembro-de-2022/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-16",
-      "f": "Times Brasil",
-      "r": "Moeda abriu em alta, chegou a R$ 5,80 e passou a cair perto das 10h, na contramão da força do dólar no exterior.",
-      "t": "Dólar vira para queda e recua a R$ 5,75 após tocar R$ 5,80",
-      "u": "https://timesbrasil.com.br/mundo/dolar/dolar-cai-ante-o-real-e-contraria-movimento-no-exterior/"
     },
     {
       "c": "Algodão",
