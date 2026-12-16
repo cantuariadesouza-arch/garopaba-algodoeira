@@ -541,7 +541,7 @@
       "v": 23106.43
     }
   ],
-  "nota": "Dólar no fechamento de 16/12, euro pela PTAX de 16/12 e algodão NY no fechamento (Mar/27); ESALQ de 16/12 ainda não divulgado.",
+  "nota": "Dólar e algodão NY no fechamento de 16/12; euro pela PTAX de 16/12; ESALQ de 16/12 ainda não divulgado.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -856,5 +856,5 @@
       "v": 5.787
     }
   ],
-  "verificado": "16/12 18:12"
+  "verificado": "16/12 18:38"
 }
