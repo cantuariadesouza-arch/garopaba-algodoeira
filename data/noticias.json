@@ -1,6 +1,14 @@
 {
   "itens": [
     {
+      "c": "Câmbio",
+      "d": "2026-12-16",
+      "f": "IstoÉ Dinheiro",
+      "r": "Às 9h10 a moeda subia sobre o fechamento de R$ 5,7730 de terça, com expectativa de novas altas de juros nos EUA.",
+      "t": "Dólar sobe 0,44% no início do pregão e chega a R$ 5,797",
+      "u": "https://istoedinheiro.com.br/dolar-hoje-16-12-2026-juros-eua"
+    },
+    {
       "c": "Algodão",
       "d": "2026-12-16",
       "f": "Mais Soja (Cepea)",
@@ -71,14 +79,6 @@
       "r": "Safra menor nos EUA, estoques globais em queda e compras chinesas sustentam a alta; exportação brasileira recorde e poliéster barato são contrapesos.",
       "t": "Algodão passa de 90 centavos em NY com oferta mundial mais apertada",
       "u": "https://folhaagricola.com.br/2026/12/13/algodao-muda-de-patamar-em-ny-com-oferta-mundial-mais-apertada-e-china-as-compras-alta-tera-folego-em-2027/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-11",
-      "f": "Investing.com (Reuters)",
-      "r": "Adido do USDA em Pequim prevê safra de 7,2 milhões de t e importações de 1,4 milhão de t; Brasil detém 47% desse mercado.",
-      "t": "China deve produzir 4% menos algodão em 2026/27 e importar 11% menos",
-      "u": "https://br.investing.com/news/commodities-news/producao-de-algodao-da-china-em-202627-deve-cair-4-e-importacoes-11-2152340"
     }
   ]
 }
