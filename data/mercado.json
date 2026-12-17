@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12/2026 12:17",
+ "atualizado": "17/12/2026 12:43",
  "esalq": [
   {
    "d": "2026-11-03",
@@ -561,7 +561,7 @@
    "v": 23448.5
   }
  ],
- "nota": "Dólar de hoje à tarde; euro da manhã; algodão em NY ainda sem valor de hoje confirmado (mostra o fechamento de 16/12); ESALQ de 17/12 sai mais tarde.",
+ "nota": "Dólar das 9h42 e euro da manhã de hoje; algodão em NY ainda sem valor de hoje confirmado (mostra o fechamento de 16/12); ESALQ de 17/12 sai mais tarde.",
  "selic": 13.75,
  "selicData": "2026-11-04",
  "sp500": [
@@ -777,7 +777,7 @@
   },
   {
    "d": "2026-12-17",
-   "v": 5.723
+   "v": 5.735
   }
  ],
  "usdCom": [
@@ -892,5 +892,5 @@
    "v": 5.7735
   }
  ],
- "verificado": "17/12 12:17"
+ "verificado": "17/12 12:43"
 }
