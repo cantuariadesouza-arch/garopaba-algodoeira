@@ -569,7 +569,7 @@
       "v": 23448.5
     }
   ],
-  "nota": "Euro mostra o último valor intradia confirmado de hoje; algodão em NY é a última cotação do dia (ajuste oficial ainda não divulgado); ESALQ de 17/12 sai mais tarde.",
+  "nota": "Euro mostra o último valor intradia confirmado de hoje; algodão em NY é a última cotação do dia (ajuste oficial ainda não divulgado); ESALQ de 17/12 ainda não divulgado.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -904,5 +904,5 @@
       "v": 5.7735
     }
   ],
-  "verificado": "17/12 18:14"
+  "verificado": "17/12 18:38"
 }
