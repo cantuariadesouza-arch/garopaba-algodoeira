@@ -3,10 +3,26 @@
     {
       "c": "Câmbio",
       "d": "2026-12-17",
-      "f": "IstoÉ Dinheiro",
-      "r": "Moeda americana amplia a queda ao longo da quinta-feira, acompanhando o movimento global do dólar.",
-      "t": "Dólar recua para R$ 5,72 seguindo a fraqueza da moeda no exterior",
-      "u": "https://istoedinheiro.com.br/dolar-hoje-cotacao-17-de-dezembro-de-2026"
+      "f": "Gazeta Brasil",
+      "r": "Moeda americana tem forte queda acompanhando o enfraquecimento global do dólar; ainda acumula alta de 3,74% em dezembro.",
+      "t": "Dólar despenca 1,72% e encerra o dia a R$ 5,6771",
+      "u": "https://gazetabrasil.com.br/economia/2026/12/17/dolar-cai-e-ibovespa-sobe-veja-quais-acoes-dispararam-e-quais-sofreram-as-maiores-perdas/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-17",
+      "f": "Misto Brasil",
+      "r": "Bolsa sobe com Wall Street e alta do petróleo, enquanto o dólar recua mais de 1,5% no fim da tarde.",
+      "t": "Ibovespa avança 1,04% e fecha aos 165.314 pontos",
+      "u": "https://mistobrasil.com/2026/12/17/ibovespa-sobe-104-e-dolar-recua-a-r-567-na-quinta/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-17",
+      "f": "Trading Economics",
+      "r": "Vendas líquidas caem para cerca de 75 mil fardos na semana; corte na safra americana pelo USDA dá sustentação aos preços.",
+      "t": "Vendas fracas de exportação dos EUA seguram algodão abaixo de 90 centavos em NY",
+      "u": "https://tradingeconomics.com/commodity/cotton"
     },
     {
       "c": "Câmbio",
@@ -41,14 +57,6 @@
       "u": "https://trademap.com.br/noticias/news-8718531"
     },
     {
-      "c": "Economia",
-      "d": "2026-12-17",
-      "f": "Times Brasil",
-      "r": "Por volta das 13h15 a bolsa subia 1,16% e o dólar caía 0,8%, a R$ 5,71, puxados por bancos e exterior favorável.",
-      "t": "Ibovespa passa de 165 mil pontos e dólar recua com apetite global por risco",
-      "u": "https://timesbrasil.com.br/investimentos/acoes/ibovespa-dolar-apetite-por-risco-17-dezembro/"
-    },
-    {
       "c": "Algodão",
       "d": "2026-12-17",
       "f": "Folha Agrícola (Cepea)",
@@ -71,14 +79,6 @@
       "r": "Itaú BBA aponta média de R$ 4,13/lp em novembro; USDA corta produção mundial e eleva exportação brasileira para 3,6 milhões de t.",
       "t": "Algodão em Rondonópolis sobe 4% em novembro com dólar mais forte",
       "u": "https://nx1.com.br/2026/12/16/algodao-sobe-4-em-mato-grosso-com-dolar-forte-e-estoques-globais-menores-no-radar/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-15",
-      "f": "Pro Farmer",
-      "r": "Segundo dia de queda do contrato de março, que encerrou a sessão no meio da faixa de oscilação do dia.",
-      "t": "Algodão março recua 72 pontos em NY e fecha a 90,27 centavos",
-      "u": "https://www.profarmer.com/news/after-bell/after-bell-wheat-bounces-late-session"
     }
   ]
 }
