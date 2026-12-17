@@ -565,7 +565,7 @@
       "v": 23448.5
     }
   ],
-  "nota": "Dólar e euro mostram a cotação do fim da manhã; algodão em NY é valor intradia de hoje; ESALQ de 17/12 sai mais tarde.",
+  "nota": "Dólar e euro mostram a última cotação intradia confirmada de hoje; algodão em NY é valor intradia (pregão fecha às 16h20); ESALQ de 17/12 sai mais tarde.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -896,5 +896,5 @@
       "v": 5.7735
     }
   ],
-  "verificado": "17/12 15:38"
+  "verificado": "17/12 16:19"
 }
