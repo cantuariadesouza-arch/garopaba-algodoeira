@@ -3,6 +3,14 @@
   {
    "c": "Câmbio",
    "d": "2026-12-17",
+   "f": "IstoÉ Dinheiro",
+   "r": "Moeda americana amplia a queda ao longo da quinta-feira, acompanhando o movimento global do dólar.",
+   "t": "Dólar recua para R$ 5,72 seguindo a fraqueza da moeda no exterior",
+   "u": "https://istoedinheiro.com.br/dolar-hoje-cotacao-17-de-dezembro-de-2026"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-17",
    "f": "InfoMoney",
    "r": "Às 9h04 a moeda americana recuava 0,78%, a R$ 5,732 na venda, em dia de Relatório de Política Monetária do BC.",
    "t": "Dólar amplia queda e opera a R$ 5,73 na manhã de quinta",
@@ -55,14 +63,6 @@
    "r": "Bolsa interrompe sequência de quedas puxada por bancos; dólar comercial fecha a R$ 5,7774 e euro recua a R$ 6,1614.",
    "t": "Ibovespa sobe 0,7% e fecha aos 163.610 pontos",
    "u": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-alta-de-07-e-dolar-comercial-termina-a-r-57774/"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-16",
-   "f": "TradeMap",
-   "r": "Taxas oficiais do Banco Central de 16/12 mostram queda do euro e do dólar frente ao real em relação a terça-feira.",
-   "t": "PTAX: euro recua 0,91% a R$ 6,1643 e dólar cai a R$ 5,7691",
-   "u": "https://trademap.com.br/noticias/news-8719278"
   },
   {
    "c": "Algodão",
