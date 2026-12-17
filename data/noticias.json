@@ -1,84 +1,84 @@
 {
- "itens": [
-  {
-   "c": "Câmbio",
-   "d": "2026-12-17",
-   "f": "IstoÉ Dinheiro",
-   "r": "Moeda americana amplia a queda ao longo da quinta-feira, acompanhando o movimento global do dólar.",
-   "t": "Dólar recua para R$ 5,72 seguindo a fraqueza da moeda no exterior",
-   "u": "https://istoedinheiro.com.br/dolar-hoje-cotacao-17-de-dezembro-de-2026"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-17",
-   "f": "Piranot",
-   "r": "Taxa oficial do Banco Central para o dia 17, usada como referência em contratos, fica em R$ 5,7256.",
-   "t": "PTAX do dólar fecha a R$ 5,7256 na quinta-feira",
-   "u": "https://www.piranot.com.br/2026/12/17/noticias/economia/dolar-ptax-fecha-em-r-57256-nesta-quinta-feira-17-12-2026-veja-a/"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-17",
-   "f": "TradeMap",
-   "r": "Taxa oficial do euro cai junto com o dólar, que ficou em R$ 5,7256 na PTAX; na semana o euro perde 1,05%.",
-   "t": "Euro PTAX recua 0,61% e fecha a R$ 6,1270",
-   "u": "https://trademap.com.br/noticias/news-8724338"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-17",
-   "f": "InfoMoney",
-   "r": "Brent era negociado perto de US$ 87,50 e WTI perto de US$ 79,80 no início da manhã; governo mantém imposto sobre exportação de óleo.",
-   "t": "Petróleo sobe com novos ataques a petroleiros no Oriente Médio",
-   "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-17",
-   "f": "TradeMap",
-   "r": "BC vê inflação acima do teto até o fim de 2027, voltando à banda só em 2028; câmbio e expectativas são riscos citados.",
-   "t": "Banco Central corta previsão do PIB de 2027 para 0,7% no Relatório de Política Monetária",
-   "u": "https://trademap.com.br/noticias/news-8718531"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-17",
-   "f": "Folha Agrícola (Cepea)",
-   "r": "Indicador Cepea/Esalq acumula alta de 4,91% em dezembro; festas e gargalos logísticos adiam negócios para 2027.",
-   "t": "Paridade de exportação do algodão supera R$ 5 por libra-peso, maior nível desde 2022",
-   "u": "https://folhaagricola.com.br/2026/12/17/paridade-de-exportacao-do-algodao-atinge-maior-patamar-desde-setembro-de-2022/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-16",
-   "f": "Pro Farmer",
-   "r": "Terceira queda seguida do contrato de março, que terminou o pregão mais perto da mínima do dia, com dólar americano firme.",
-   "t": "Algodão março cai 89 pontos em NY e fecha a 89,38 centavos",
-   "u": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-16",
-   "f": "Canal Rural",
-   "r": "Bolsa interrompe sequência de quedas puxada por bancos; dólar comercial fecha a R$ 5,7774 e euro recua a R$ 6,1614.",
-   "t": "Ibovespa sobe 0,7% e fecha aos 163.610 pontos",
-   "u": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-alta-de-07-e-dolar-comercial-termina-a-r-57774/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-16",
-   "f": "NX1 (Portal do Agronegócio)",
-   "r": "Itaú BBA aponta média de R$ 4,13/lp em novembro; USDA corta produção mundial e eleva exportação brasileira para 3,6 milhões de t.",
-   "t": "Algodão em Rondonópolis sobe 4% em novembro com dólar mais forte",
-   "u": "https://nx1.com.br/2026/12/16/algodao-sobe-4-em-mato-grosso-com-dolar-forte-e-estoques-globais-menores-no-radar/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-15",
-   "f": "Pro Farmer",
-   "r": "Segundo dia de queda do contrato de março, que encerrou a sessão no meio da faixa de oscilação do dia.",
-   "t": "Algodão março recua 72 pontos em NY e fecha a 90,27 centavos",
-   "u": "https://www.profarmer.com/news/after-bell/after-bell-wheat-bounces-late-session"
-  }
- ]
+  "itens": [
+    {
+      "c": "Câmbio",
+      "d": "2026-12-17",
+      "f": "IstoÉ Dinheiro",
+      "r": "Moeda americana amplia a queda ao longo da quinta-feira, acompanhando o movimento global do dólar.",
+      "t": "Dólar recua para R$ 5,72 seguindo a fraqueza da moeda no exterior",
+      "u": "https://istoedinheiro.com.br/dolar-hoje-cotacao-17-de-dezembro-de-2026"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-17",
+      "f": "Piranot",
+      "r": "Taxa oficial do Banco Central para o dia 17, usada como referência em contratos, fica em R$ 5,7256.",
+      "t": "PTAX do dólar fecha a R$ 5,7256 na quinta-feira",
+      "u": "https://www.piranot.com.br/2026/12/17/noticias/economia/dolar-ptax-fecha-em-r-57256-nesta-quinta-feira-17-12-2026-veja-a/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-17",
+      "f": "TradeMap",
+      "r": "Taxa oficial do euro cai junto com o dólar, que ficou em R$ 5,7256 na PTAX; na semana o euro perde 1,05%.",
+      "t": "Euro PTAX recua 0,61% e fecha a R$ 6,1270",
+      "u": "https://trademap.com.br/noticias/news-8724338"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-17",
+      "f": "InfoMoney",
+      "r": "Brent era negociado perto de US$ 87,50 e WTI perto de US$ 79,80 no início da manhã; governo mantém imposto sobre exportação de óleo.",
+      "t": "Petróleo sobe com novos ataques a petroleiros no Oriente Médio",
+      "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-17",
+      "f": "TradeMap",
+      "r": "BC vê inflação acima do teto até o fim de 2027, voltando à banda só em 2028; câmbio e expectativas são riscos citados.",
+      "t": "Banco Central corta previsão do PIB de 2027 para 0,7% no Relatório de Política Monetária",
+      "u": "https://trademap.com.br/noticias/news-8718531"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-17",
+      "f": "Times Brasil",
+      "r": "Por volta das 13h15 a bolsa subia 1,16% e o dólar caía 0,8%, a R$ 5,71, puxados por bancos e exterior favorável.",
+      "t": "Ibovespa passa de 165 mil pontos e dólar recua com apetite global por risco",
+      "u": "https://timesbrasil.com.br/investimentos/acoes/ibovespa-dolar-apetite-por-risco-17-dezembro/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-17",
+      "f": "Folha Agrícola (Cepea)",
+      "r": "Indicador Cepea/Esalq acumula alta de 4,91% em dezembro; festas e gargalos logísticos adiam negócios para 2027.",
+      "t": "Paridade de exportação do algodão supera R$ 5 por libra-peso, maior nível desde 2022",
+      "u": "https://folhaagricola.com.br/2026/12/17/paridade-de-exportacao-do-algodao-atinge-maior-patamar-desde-setembro-de-2022/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-16",
+      "f": "Pro Farmer",
+      "r": "Terceira queda seguida do contrato de março, que terminou o pregão mais perto da mínima do dia, com dólar americano firme.",
+      "t": "Algodão março cai 89 pontos em NY e fecha a 89,38 centavos",
+      "u": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-16",
+      "f": "NX1 (Portal do Agronegócio)",
+      "r": "Itaú BBA aponta média de R$ 4,13/lp em novembro; USDA corta produção mundial e eleva exportação brasileira para 3,6 milhões de t.",
+      "t": "Algodão em Rondonópolis sobe 4% em novembro com dólar mais forte",
+      "u": "https://nx1.com.br/2026/12/16/algodao-sobe-4-em-mato-grosso-com-dolar-forte-e-estoques-globais-menores-no-radar/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-15",
+      "f": "Pro Farmer",
+      "r": "Segundo dia de queda do contrato de março, que encerrou a sessão no meio da faixa de oscilação do dia.",
+      "t": "Algodão março recua 72 pontos em NY e fecha a 90,27 centavos",
+      "u": "https://www.profarmer.com/news/after-bell/after-bell-wheat-bounces-late-session"
+    }
+  ]
 }
