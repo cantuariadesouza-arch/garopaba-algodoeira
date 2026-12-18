@@ -1,5 +1,5 @@
 {
-  "atualizado": "17/12/2026 19:20",
+  "atualizado": "18/12/2026 06:53",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -116,6 +116,10 @@
     {
       "d": "2026-12-16",
       "v": 460.35
+    },
+    {
+      "d": "2026-12-17",
+      "v": 461.67
     }
   ],
   "eur": [
@@ -573,7 +577,7 @@
       "v": 24420.18
     }
   ],
-  "nota": "ESALQ de 17/12 ainda não divulgado; nova tentativa amanhã às 7h. Euro comercial e dólar futuro de 17/12 não confirmados; algodão NY é a última cotação do dia (ajuste oficial não confirmado).",
+  "nota": "",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -912,5 +916,5 @@
       "v": 5.7735
     }
   ],
-  "verificado": "17/12 19:20"
+  "verificado": "18/12 06:53"
 }
