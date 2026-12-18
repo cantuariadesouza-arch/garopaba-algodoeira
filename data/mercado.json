@@ -1,5 +1,5 @@
 {
-  "atualizado": "18/12/2026 11:19",
+  "atualizado": "18/12/2026 14:19",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -253,7 +253,7 @@
     },
     {
       "d": "2026-12-18",
-      "v": 6.08
+      "v": 6.0664
     }
   ],
   "eurCom": [
@@ -585,7 +585,7 @@
       "v": 24420.18
     }
   ],
-  "nota": "Dólar, euro e algodão em NY são valores intradia da manhã de hoje; fechamentos saem à tarde.",
+  "nota": "Dólar e euro pela PTAX de hoje (13h); algodão em NY é valor intradia da manhã, fechamento sai no fim da tarde.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -809,7 +809,7 @@
     },
     {
       "d": "2026-12-18",
-      "v": 5.679
+      "v": 5.6807
     }
   ],
   "usdCom": [
@@ -928,5 +928,5 @@
       "v": 5.7735
     }
   ],
-  "verificado": "18/12 13:39"
+  "verificado": "18/12 14:19"
 }

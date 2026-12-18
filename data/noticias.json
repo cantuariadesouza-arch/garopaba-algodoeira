@@ -1,6 +1,14 @@
 {
   "itens": [
     {
+      "c": "Câmbio",
+      "d": "2026-12-18",
+      "f": "TradeMap",
+      "r": "Boletim do Banco Central desta sexta mostra dólar PTAX a R$ 5,6807 e euro a R$ 6,0664; na semana, quedas de 1,05% e 2,03%.",
+      "t": "PTAX do dólar recua 0,78% e fecha a R$ 5,6807; euro cai quase 1%",
+      "u": "https://trademap.com.br/noticias/news-8729647"
+    },
+    {
       "c": "Economia",
       "d": "2026-12-18",
       "f": "InfoMoney",
@@ -15,14 +23,6 @@
       "r": "Contrato de março avança 0,83% na manhã de sexta, a 90,39 ¢/lb, depois de fechar quinta a 89,65 centavos.",
       "t": "Algodão sobe quase 1% em Nova York e volta acima de 90 centavos",
       "u": "https://tradingeconomics.com/commodity/cotton"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-18",
-      "f": "IstoÉ Dinheiro",
-      "r": "Às 9h22 o dólar à vista era vendido a R$ 5,679, alta de 0,02%, depois de cair 1,74% na quinta-feira.",
-      "t": "Dólar fica perto da estabilidade na abertura desta sexta, a R$ 5,679",
-      "u": "https://istoedinheiro.com.br/dolar-hoje-cotacao-18-dezembro-2026"
     },
     {
       "c": "Economia",
