@@ -1,84 +1,84 @@
 {
-  "itens": [
-    {
-      "c": "Algodão",
-      "d": "2026-12-18",
-      "f": "Trading Economics",
-      "r": "Referência do algodão sobe 2,16 centavos na sexta, a 91,81 ¢/lb, depois de fechar quinta a 89,65; alta de 15% no mês.",
-      "t": "Algodão salta 2,4% em Nova York e fecha a semana acima de 91 centavos",
-      "u": "https://tradingeconomics.com/commodity/cotton"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-18",
-      "f": "Brasil em Folhas",
-      "r": "Moeda americana oscilou entre R$ 5,653 e R$ 5,693 na sexta e encerrou a semana em queda; Ibovespa terminou perto da estabilidade.",
-      "t": "Dólar recua 0,32% e fecha a R$ 5,659, com perda de 1,58% na semana",
-      "u": "https://brasilemfolhas.com.br/2026/12/dolar-recua-para-r-5-659-e-ibovespa-fecha-em-alta/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-18",
-      "f": "Safras & Mercado",
-      "r": "Pluma posta em São Paulo fica perto de R$ 4,60/lp, alta de 0,88% na semana; Conab vê safra 2026/27 em 4,14 milhões de t.",
-      "t": "Mercado interno de algodão termina a semana com negócios lentos",
-      "u": "https://safras.com.br/mercado-brasileiro-de-algodao-encerra-com-negociacoes-lentas"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-18",
-      "f": "TradeMap",
-      "r": "Boletim do Banco Central desta sexta mostra dólar PTAX a R$ 5,6807 e euro a R$ 6,0664; na semana, quedas de 1,05% e 2,03%.",
-      "t": "PTAX do dólar recua 0,78% e fecha a R$ 5,6807; euro cai quase 1%",
-      "u": "https://trademap.com.br/noticias/news-8729647"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-18",
-      "f": "Money Times",
-      "r": "Orçamento traz recorde de R$ 68,7 bilhões em emendas parlamentares; alta de juros no Japão entra no radar dos mercados.",
-      "t": "Congresso aprova Orçamento de 2027 e Japão sobe juros ao maior nível em 30 anos",
-      "u": "https://www.moneytimes.com.br/ibovespa-ibov-busca-terceira-alta-seguida-contra-congresso-boj-e-micron-igdl/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-17",
-      "f": "Forbes Brasil (Reuters)",
-      "r": "Brent sobe 4,04% a US$ 89,66; Ibovespa avança 0,87% com Petrobras e dólar cai 1,74%, a R$ 5,677.",
-      "t": "Petróleo dispara com ataques a petroleiros e puxa Ibovespa para 165 mil pontos",
-      "u": "https://forbes.com.br/forbes-money/2026/12/ibovespa-sobe-quase-1-com-petrobras-e-petroleo-dolar-cai-a-r-567/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-17",
-      "f": "Trading Economics",
-      "r": "Vendas líquidas caem para cerca de 75 mil fardos na semana; corte na safra americana pelo USDA dá sustentação aos preços.",
-      "t": "Vendas fracas de exportação dos EUA seguram algodão abaixo de 90 centavos em NY",
-      "u": "https://tradingeconomics.com/commodity/cotton"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-17",
-      "f": "TradeMap",
-      "r": "BC vê inflação acima do teto até o fim de 2027, voltando à banda só em 2028; câmbio e expectativas são riscos citados.",
-      "t": "Banco Central corta previsão do PIB de 2027 para 0,7% no Relatório de Política Monetária",
-      "u": "https://trademap.com.br/noticias/news-8718531"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-17",
-      "f": "Folha Agrícola (Cepea)",
-      "r": "Indicador Cepea/Esalq acumula alta de 4,91% em dezembro; festas e gargalos logísticos adiam negócios para 2027.",
-      "t": "Paridade de exportação do algodão supera R$ 5 por libra-peso, maior nível desde 2022",
-      "u": "https://folhaagricola.com.br/2026/12/17/paridade-de-exportacao-do-algodao-atinge-maior-patamar-desde-setembro-de-2022/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-16",
-      "f": "Pro Farmer",
-      "r": "Terceira queda seguida do contrato de março, que terminou o pregão mais perto da mínima do dia, com dólar americano firme.",
-      "t": "Algodão março cai 89 pontos em NY e fecha a 89,38 centavos",
-      "u": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex"
-    }
-  ]
+ "itens": [
+  {
+   "c": "Algodão",
+   "d": "2026-12-18",
+   "f": "Trading Economics",
+   "r": "Referência do algodão sobe 2,16 centavos na sexta, a 91,81 ¢/lb, depois de fechar quinta a 89,65; alta de 15% no mês.",
+   "t": "Algodão salta 2,4% em Nova York e fecha a semana acima de 91 centavos",
+   "u": "https://tradingeconomics.com/commodity/cotton"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-18",
+   "f": "Brasil em Folhas",
+   "r": "Moeda americana oscilou entre R$ 5,653 e R$ 5,693 na sexta e encerrou a semana em queda; Ibovespa terminou perto da estabilidade.",
+   "t": "Dólar recua 0,32% e fecha a R$ 5,659, com perda de 1,58% na semana",
+   "u": "https://brasilemfolhas.com.br/2026/12/dolar-recua-para-r-5-659-e-ibovespa-fecha-em-alta/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-18",
+   "f": "Safras & Mercado",
+   "r": "Pluma posta em São Paulo fica perto de R$ 4,60/lp, alta de 0,88% na semana; Conab vê safra 2026/27 em 4,14 milhões de t.",
+   "t": "Mercado interno de algodão termina a semana com negócios lentos",
+   "u": "https://safras.com.br/mercado-brasileiro-de-algodao-encerra-com-negociacoes-lentas"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-18",
+   "f": "TradeMap",
+   "r": "Boletim do Banco Central desta sexta mostra dólar PTAX a R$ 5,6807 e euro a R$ 6,0664; na semana, quedas de 1,05% e 2,03%.",
+   "t": "PTAX do dólar recua 0,78% e fecha a R$ 5,6807; euro cai quase 1%",
+   "u": "https://trademap.com.br/noticias/news-8729647"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-18",
+   "f": "Money Times",
+   "r": "Orçamento traz recorde de R$ 68,7 bilhões em emendas parlamentares; alta de juros no Japão entra no radar dos mercados.",
+   "t": "Congresso aprova Orçamento de 2027 e Japão sobe juros ao maior nível em 30 anos",
+   "u": "https://www.moneytimes.com.br/ibovespa-ibov-busca-terceira-alta-seguida-contra-congresso-boj-e-micron-igdl/"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-17",
+   "f": "Forbes Brasil (Reuters)",
+   "r": "Brent sobe 4,04% a US$ 89,66; Ibovespa avança 0,87% com Petrobras e dólar cai 1,74%, a R$ 5,677.",
+   "t": "Petróleo dispara com ataques a petroleiros e puxa Ibovespa para 165 mil pontos",
+   "u": "https://forbes.com.br/forbes-money/2026/12/ibovespa-sobe-quase-1-com-petrobras-e-petroleo-dolar-cai-a-r-567/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-17",
+   "f": "Trading Economics",
+   "r": "Vendas líquidas caem para cerca de 75 mil fardos na semana; corte na safra americana pelo USDA dá sustentação aos preços.",
+   "t": "Vendas fracas de exportação dos EUA seguram algodão abaixo de 90 centavos em NY",
+   "u": "https://tradingeconomics.com/commodity/cotton"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-17",
+   "f": "TradeMap",
+   "r": "BC vê inflação acima do teto até o fim de 2027, voltando à banda só em 2028; câmbio e expectativas são riscos citados.",
+   "t": "Banco Central corta previsão do PIB de 2027 para 0,7% no Relatório de Política Monetária",
+   "u": "https://trademap.com.br/noticias/news-8718531"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-17",
+   "f": "Folha Agrícola (Cepea)",
+   "r": "Indicador Cepea/Esalq acumula alta de 4,91% em dezembro; festas e gargalos logísticos adiam negócios para 2027.",
+   "t": "Paridade de exportação do algodão supera R$ 5 por libra-peso, maior nível desde 2022",
+   "u": "https://folhaagricola.com.br/2026/12/17/paridade-de-exportacao-do-algodao-atinge-maior-patamar-desde-setembro-de-2022/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-16",
+   "f": "Pro Farmer",
+   "r": "Terceira queda seguida do contrato de março, que terminou o pregão mais perto da mínima do dia, com dólar americano firme.",
+   "t": "Algodão março cai 89 pontos em NY e fecha a 89,38 centavos",
+   "u": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex"
+  }
+ ]
 }
