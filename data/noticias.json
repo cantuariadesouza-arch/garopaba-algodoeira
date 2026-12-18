@@ -1,84 +1,84 @@
 {
-  "itens": [
-    {
-      "c": "Câmbio",
-      "d": "2026-12-18",
-      "f": "IstoÉ Dinheiro",
-      "r": "Às 9h22 o dólar à vista era vendido a R$ 5,679, alta de 0,02%, depois de cair 1,74% na quinta-feira.",
-      "t": "Dólar fica perto da estabilidade na abertura desta sexta, a R$ 5,679",
-      "u": "https://istoedinheiro.com.br/dolar-hoje-cotacao-18-dezembro-2026"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-18",
-      "f": "Money Times",
-      "r": "Orçamento traz recorde de R$ 68,7 bilhões em emendas parlamentares; alta de juros no Japão entra no radar dos mercados.",
-      "t": "Congresso aprova Orçamento de 2027 e Japão sobe juros ao maior nível em 30 anos",
-      "u": "https://www.moneytimes.com.br/ibovespa-ibov-busca-terceira-alta-seguida-contra-congresso-boj-e-micron-igdl/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-17",
-      "f": "Forbes Brasil (Reuters)",
-      "r": "Brent sobe 4,04% a US$ 89,66; Ibovespa avança 0,87% com Petrobras e dólar cai 1,74%, a R$ 5,677.",
-      "t": "Petróleo dispara com ataques a petroleiros e puxa Ibovespa para 165 mil pontos",
-      "u": "https://forbes.com.br/forbes-money/2026/12/ibovespa-sobe-quase-1-com-petrobras-e-petroleo-dolar-cai-a-r-567/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-17",
-      "f": "InfoMoney",
-      "r": "Moeda americana tem forte queda no dia, acompanhando o enfraquecimento do dólar no exterior e o apetite por ativos de risco.",
-      "t": "Dólar cai 1,7% e fecha a R$ 5,67 com busca global por risco",
-      "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-17",
-      "f": "Trading Economics",
-      "r": "Vendas líquidas caem para cerca de 75 mil fardos na semana; corte na safra americana pelo USDA dá sustentação aos preços.",
-      "t": "Vendas fracas de exportação dos EUA seguram algodão abaixo de 90 centavos em NY",
-      "u": "https://tradingeconomics.com/commodity/cotton"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-17",
-      "f": "Piranot",
-      "r": "Taxa oficial do Banco Central para o dia 17, usada como referência em contratos, fica em R$ 5,7256.",
-      "t": "PTAX do dólar fecha a R$ 5,7256 na quinta-feira",
-      "u": "https://www.piranot.com.br/2026/12/17/noticias/economia/dolar-ptax-fecha-em-r-57256-nesta-quinta-feira-17-12-2026-veja-a/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-17",
-      "f": "TradeMap",
-      "r": "BC vê inflação acima do teto até o fim de 2027, voltando à banda só em 2028; câmbio e expectativas são riscos citados.",
-      "t": "Banco Central corta previsão do PIB de 2027 para 0,7% no Relatório de Política Monetária",
-      "u": "https://trademap.com.br/noticias/news-8718531"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-17",
-      "f": "Folha Agrícola (Cepea)",
-      "r": "Indicador Cepea/Esalq acumula alta de 4,91% em dezembro; festas e gargalos logísticos adiam negócios para 2027.",
-      "t": "Paridade de exportação do algodão supera R$ 5 por libra-peso, maior nível desde 2022",
-      "u": "https://folhaagricola.com.br/2026/12/17/paridade-de-exportacao-do-algodao-atinge-maior-patamar-desde-setembro-de-2022/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-16",
-      "f": "Pro Farmer",
-      "r": "Terceira queda seguida do contrato de março, que terminou o pregão mais perto da mínima do dia, com dólar americano firme.",
-      "t": "Algodão março cai 89 pontos em NY e fecha a 89,38 centavos",
-      "u": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-16",
-      "f": "NX1 (Portal do Agronegócio)",
-      "r": "Itaú BBA aponta média de R$ 4,13/lp em novembro; USDA corta produção mundial e eleva exportação brasileira para 3,6 milhões de t.",
-      "t": "Algodão em Rondonópolis sobe 4% em novembro com dólar mais forte",
-      "u": "https://nx1.com.br/2026/12/16/algodao-sobe-4-em-mato-grosso-com-dolar-forte-e-estoques-globais-menores-no-radar/"
-    }
-  ]
+ "itens": [
+  {
+   "c": "Câmbio",
+   "d": "2026-12-18",
+   "f": "IstoÉ Dinheiro",
+   "r": "Às 9h22 o dólar à vista era vendido a R$ 5,679, alta de 0,02%, depois de cair 1,74% na quinta-feira.",
+   "t": "Dólar fica perto da estabilidade na abertura desta sexta, a R$ 5,679",
+   "u": "https://istoedinheiro.com.br/dolar-hoje-cotacao-18-dezembro-2026"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-18",
+   "f": "Money Times",
+   "r": "Orçamento traz recorde de R$ 68,7 bilhões em emendas parlamentares; alta de juros no Japão entra no radar dos mercados.",
+   "t": "Congresso aprova Orçamento de 2027 e Japão sobe juros ao maior nível em 30 anos",
+   "u": "https://www.moneytimes.com.br/ibovespa-ibov-busca-terceira-alta-seguida-contra-congresso-boj-e-micron-igdl/"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-17",
+   "f": "Forbes Brasil (Reuters)",
+   "r": "Brent sobe 4,04% a US$ 89,66; Ibovespa avança 0,87% com Petrobras e dólar cai 1,74%, a R$ 5,677.",
+   "t": "Petróleo dispara com ataques a petroleiros e puxa Ibovespa para 165 mil pontos",
+   "u": "https://forbes.com.br/forbes-money/2026/12/ibovespa-sobe-quase-1-com-petrobras-e-petroleo-dolar-cai-a-r-567/"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-17",
+   "f": "InfoMoney",
+   "r": "Moeda americana tem forte queda no dia, acompanhando o enfraquecimento do dólar no exterior e o apetite por ativos de risco.",
+   "t": "Dólar cai 1,7% e fecha a R$ 5,67 com busca global por risco",
+   "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-17",
+   "f": "Trading Economics",
+   "r": "Vendas líquidas caem para cerca de 75 mil fardos na semana; corte na safra americana pelo USDA dá sustentação aos preços.",
+   "t": "Vendas fracas de exportação dos EUA seguram algodão abaixo de 90 centavos em NY",
+   "u": "https://tradingeconomics.com/commodity/cotton"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-17",
+   "f": "Piranot",
+   "r": "Taxa oficial do Banco Central para o dia 17, usada como referência em contratos, fica em R$ 5,7256.",
+   "t": "PTAX do dólar fecha a R$ 5,7256 na quinta-feira",
+   "u": "https://www.piranot.com.br/2026/12/17/noticias/economia/dolar-ptax-fecha-em-r-57256-nesta-quinta-feira-17-12-2026-veja-a/"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-17",
+   "f": "TradeMap",
+   "r": "BC vê inflação acima do teto até o fim de 2027, voltando à banda só em 2028; câmbio e expectativas são riscos citados.",
+   "t": "Banco Central corta previsão do PIB de 2027 para 0,7% no Relatório de Política Monetária",
+   "u": "https://trademap.com.br/noticias/news-8718531"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-17",
+   "f": "Folha Agrícola (Cepea)",
+   "r": "Indicador Cepea/Esalq acumula alta de 4,91% em dezembro; festas e gargalos logísticos adiam negócios para 2027.",
+   "t": "Paridade de exportação do algodão supera R$ 5 por libra-peso, maior nível desde 2022",
+   "u": "https://folhaagricola.com.br/2026/12/17/paridade-de-exportacao-do-algodao-atinge-maior-patamar-desde-setembro-de-2022/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-16",
+   "f": "Pro Farmer",
+   "r": "Terceira queda seguida do contrato de março, que terminou o pregão mais perto da mínima do dia, com dólar americano firme.",
+   "t": "Algodão março cai 89 pontos em NY e fecha a 89,38 centavos",
+   "u": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-16",
+   "f": "NX1 (Portal do Agronegócio)",
+   "r": "Itaú BBA aponta média de R$ 4,13/lp em novembro; USDA corta produção mundial e eleva exportação brasileira para 3,6 milhões de t.",
+   "t": "Algodão em Rondonópolis sobe 4% em novembro com dólar mais forte",
+   "u": "https://nx1.com.br/2026/12/16/algodao-sobe-4-em-mato-grosso-com-dolar-forte-e-estoques-globais-menores-no-radar/"
+  }
+ ]
 }
