@@ -585,7 +585,7 @@
    "v": 24420.18
   }
  ],
- "nota": "Algodão em NY: 90,39 ¢ é preço intradia de hoje (manhã); fechamento sai à tarde.",
+ "nota": "Dólar, euro e algodão em NY são valores intradia da manhã de hoje; fechamentos saem à tarde.",
  "selic": 13.75,
  "selicData": "2026-11-04",
  "sp500": [
@@ -928,5 +928,5 @@
    "v": 5.7735
   }
  ],
- "verificado": "18/12 11:43"
+ "verificado": "18/12 12:27"
 }
