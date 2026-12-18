@@ -1,84 +1,84 @@
 {
- "itens": [
-  {
-   "c": "Câmbio",
-   "d": "2026-12-18",
-   "f": "TradeMap",
-   "r": "Boletim do Banco Central desta sexta mostra dólar PTAX a R$ 5,6807 e euro a R$ 6,0664; na semana, quedas de 1,05% e 2,03%.",
-   "t": "PTAX do dólar recua 0,78% e fecha a R$ 5,6807; euro cai quase 1%",
-   "u": "https://trademap.com.br/noticias/news-8729647"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-18",
-   "f": "InfoMoney",
-   "r": "Bolsa cai na manhã de sexta acompanhando o exterior; dólar comercial oscila perto de R$ 5,67 e PTAX parcial fica em R$ 5,679.",
-   "t": "Ibovespa recua com exterior negativo e perde os 164 mil pontos",
-   "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-18",
-   "f": "Trading Economics",
-   "r": "Contrato de março avança 0,83% na manhã de sexta, a 90,39 ¢/lb, depois de fechar quinta a 89,65 centavos.",
-   "t": "Algodão sobe quase 1% em Nova York e volta acima de 90 centavos",
-   "u": "https://tradingeconomics.com/commodity/cotton"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-18",
-   "f": "Money Times",
-   "r": "Orçamento traz recorde de R$ 68,7 bilhões em emendas parlamentares; alta de juros no Japão entra no radar dos mercados.",
-   "t": "Congresso aprova Orçamento de 2027 e Japão sobe juros ao maior nível em 30 anos",
-   "u": "https://www.moneytimes.com.br/ibovespa-ibov-busca-terceira-alta-seguida-contra-congresso-boj-e-micron-igdl/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-17",
-   "f": "Forbes Brasil (Reuters)",
-   "r": "Brent sobe 4,04% a US$ 89,66; Ibovespa avança 0,87% com Petrobras e dólar cai 1,74%, a R$ 5,677.",
-   "t": "Petróleo dispara com ataques a petroleiros e puxa Ibovespa para 165 mil pontos",
-   "u": "https://forbes.com.br/forbes-money/2026/12/ibovespa-sobe-quase-1-com-petrobras-e-petroleo-dolar-cai-a-r-567/"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-17",
-   "f": "InfoMoney",
-   "r": "Moeda americana tem forte queda no dia, acompanhando o enfraquecimento do dólar no exterior e o apetite por ativos de risco.",
-   "t": "Dólar cai 1,7% e fecha a R$ 5,67 com busca global por risco",
-   "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-17",
-   "f": "Trading Economics",
-   "r": "Vendas líquidas caem para cerca de 75 mil fardos na semana; corte na safra americana pelo USDA dá sustentação aos preços.",
-   "t": "Vendas fracas de exportação dos EUA seguram algodão abaixo de 90 centavos em NY",
-   "u": "https://tradingeconomics.com/commodity/cotton"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-17",
-   "f": "TradeMap",
-   "r": "BC vê inflação acima do teto até o fim de 2027, voltando à banda só em 2028; câmbio e expectativas são riscos citados.",
-   "t": "Banco Central corta previsão do PIB de 2027 para 0,7% no Relatório de Política Monetária",
-   "u": "https://trademap.com.br/noticias/news-8718531"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-17",
-   "f": "Folha Agrícola (Cepea)",
-   "r": "Indicador Cepea/Esalq acumula alta de 4,91% em dezembro; festas e gargalos logísticos adiam negócios para 2027.",
-   "t": "Paridade de exportação do algodão supera R$ 5 por libra-peso, maior nível desde 2022",
-   "u": "https://folhaagricola.com.br/2026/12/17/paridade-de-exportacao-do-algodao-atinge-maior-patamar-desde-setembro-de-2022/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-16",
-   "f": "Pro Farmer",
-   "r": "Terceira queda seguida do contrato de março, que terminou o pregão mais perto da mínima do dia, com dólar americano firme.",
-   "t": "Algodão março cai 89 pontos em NY e fecha a 89,38 centavos",
-   "u": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex"
-  }
- ]
+  "itens": [
+    {
+      "c": "Câmbio",
+      "d": "2026-12-18",
+      "f": "TradeMap",
+      "r": "Boletim do Banco Central desta sexta mostra dólar PTAX a R$ 5,6807 e euro a R$ 6,0664; na semana, quedas de 1,05% e 2,03%.",
+      "t": "PTAX do dólar recua 0,78% e fecha a R$ 5,6807; euro cai quase 1%",
+      "u": "https://trademap.com.br/noticias/news-8729647"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-18",
+      "f": "InfoMoney",
+      "r": "Bolsa cai na manhã de sexta acompanhando o exterior; dólar comercial oscila perto de R$ 5,67 e PTAX parcial fica em R$ 5,679.",
+      "t": "Ibovespa recua com exterior negativo e perde os 164 mil pontos",
+      "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-18",
+      "f": "Trading Economics",
+      "r": "Contrato de março avança 0,83% na manhã de sexta, a 90,39 ¢/lb, depois de fechar quinta a 89,65 centavos.",
+      "t": "Algodão sobe quase 1% em Nova York e volta acima de 90 centavos",
+      "u": "https://tradingeconomics.com/commodity/cotton"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-18",
+      "f": "Money Times",
+      "r": "Orçamento traz recorde de R$ 68,7 bilhões em emendas parlamentares; alta de juros no Japão entra no radar dos mercados.",
+      "t": "Congresso aprova Orçamento de 2027 e Japão sobe juros ao maior nível em 30 anos",
+      "u": "https://www.moneytimes.com.br/ibovespa-ibov-busca-terceira-alta-seguida-contra-congresso-boj-e-micron-igdl/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-17",
+      "f": "Forbes Brasil (Reuters)",
+      "r": "Brent sobe 4,04% a US$ 89,66; Ibovespa avança 0,87% com Petrobras e dólar cai 1,74%, a R$ 5,677.",
+      "t": "Petróleo dispara com ataques a petroleiros e puxa Ibovespa para 165 mil pontos",
+      "u": "https://forbes.com.br/forbes-money/2026/12/ibovespa-sobe-quase-1-com-petrobras-e-petroleo-dolar-cai-a-r-567/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-17",
+      "f": "InfoMoney",
+      "r": "Moeda americana tem forte queda no dia, acompanhando o enfraquecimento do dólar no exterior e o apetite por ativos de risco.",
+      "t": "Dólar cai 1,7% e fecha a R$ 5,67 com busca global por risco",
+      "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-17",
+      "f": "Trading Economics",
+      "r": "Vendas líquidas caem para cerca de 75 mil fardos na semana; corte na safra americana pelo USDA dá sustentação aos preços.",
+      "t": "Vendas fracas de exportação dos EUA seguram algodão abaixo de 90 centavos em NY",
+      "u": "https://tradingeconomics.com/commodity/cotton"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-17",
+      "f": "TradeMap",
+      "r": "BC vê inflação acima do teto até o fim de 2027, voltando à banda só em 2028; câmbio e expectativas são riscos citados.",
+      "t": "Banco Central corta previsão do PIB de 2027 para 0,7% no Relatório de Política Monetária",
+      "u": "https://trademap.com.br/noticias/news-8718531"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-17",
+      "f": "Folha Agrícola (Cepea)",
+      "r": "Indicador Cepea/Esalq acumula alta de 4,91% em dezembro; festas e gargalos logísticos adiam negócios para 2027.",
+      "t": "Paridade de exportação do algodão supera R$ 5 por libra-peso, maior nível desde 2022",
+      "u": "https://folhaagricola.com.br/2026/12/17/paridade-de-exportacao-do-algodao-atinge-maior-patamar-desde-setembro-de-2022/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-16",
+      "f": "Pro Farmer",
+      "r": "Terceira queda seguida do contrato de março, que terminou o pregão mais perto da mínima do dia, com dólar americano firme.",
+      "t": "Algodão março cai 89 pontos em NY e fecha a 89,38 centavos",
+      "u": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex"
+    }
+  ]
 }
