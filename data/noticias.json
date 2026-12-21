@@ -1,12 +1,36 @@
 {
   "itens": [
     {
+      "c": "Câmbio",
+      "d": "2026-12-21",
+      "f": "Investing.com (Reuters)",
+      "r": "Dólar à vista fechou a R$ 5,6551, recuo de 0,07%, com mercado esvaziado pelas festas e atenção à inflação no Brasil e nos EUA.",
+      "t": "Dólar termina estável frente ao real em sessão de pouca liquidez",
+      "u": "https://br.investing.com/news/forex-news/dolar-fecha-estavel-ante-o-real-em-dia-de-liquidez-reduzida-nos-mercados-2159143"
+    },
+    {
       "c": "Economia",
       "d": "2026-12-21",
       "f": "SpaceMoney",
-      "r": "STF confirma acordo que adia CBS, IBS e Imposto Seletivo de janeiro para março; mudança pode reduzir arrecadação federal em até R$ 11,3 bilhões.",
-      "t": "Toffoli homologa adiamento da CBS e do IBS para março de 2027",
-      "u": "https://www.spacemoney.com.br/economia/legislacao/toffoli-adia-cbs-ibs-reforma-tributaria-marco-2027/"
+      "r": "Bolsa subiu com apetite global a risco e adiamento da reforma tributária, fechando aos 167.388 pontos; dólar recuou.",
+      "t": "Ibovespa avança 1,41% e encerra perto dos 167,4 mil pontos",
+      "u": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-21-12-2026"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-21",
+      "f": "Jovem Pan",
+      "r": "Moeda europeia encerrou a segunda-feira em queda frente ao real, acompanhando o dia de baixa liquidez no câmbio.",
+      "t": "Euro recua 0,29% e fecha a R$ 6,038",
+      "u": "https://jovempan.com.br/economia/euro-fecha-21-12-2026/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-21",
+      "f": "Investing.com (Reuters)",
+      "r": "Tensões geopolíticas pesaram mais que os temores de excesso de oferta e levaram os contratos de petróleo a fechar em alta.",
+      "t": "Petróleo sobe com ataques no Oriente Médio",
+      "u": "https://br.investing.com/news/commodities-news/petroleo-fecha-em-alta-com-ataques-no-oriente-medio-se-sobrepondo-a-preocupacoes-com-excesso-de-oferta-2159144"
     },
     {
       "c": "Algodão",
@@ -25,22 +49,6 @@
       "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
     },
     {
-      "c": "Câmbio",
-      "d": "2026-12-21",
-      "f": "Exame",
-      "r": "Boletim Focus desta segunda elevou a estimativa para o câmbio no fim de 2026 a R$ 5,68.",
-      "t": "Focus sobe projeção do dólar para R$ 5,68 no fim de dezembro",
-      "u": "https://exame.com/economia/focus-dolar-568-dezembro-2026/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-21",
-      "f": "Portal do Agronegócio",
-      "r": "Moeda americana avança cerca de 0,4% pela manhã, após fechar sexta perto de R$ 5,66; investidores aguardam IPCA-15 e PCE.",
-      "t": "Dólar sobe para R$ 5,68 com fiscal e inflação americana no radar",
-      "u": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-sobe-a-r-5-68-com-cenario-fiscal-reforma-tributaria-e-inflacao-dos-eua-no-radar"
-    },
-    {
       "c": "Algodão",
       "d": "2026-12-19",
       "f": "Agronews",
@@ -55,14 +63,6 @@
       "r": "Referência do algodão sobe 2,16 centavos na sexta, a 91,81 ¢/lb, depois de fechar quinta a 89,65; alta de 15% no mês.",
       "t": "Algodão salta 2,4% em Nova York e fecha a semana acima de 91 centavos",
       "u": "https://tradingeconomics.com/commodity/cotton"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-18",
-      "f": "Brasil em Folhas",
-      "r": "Moeda americana oscilou entre R$ 5,653 e R$ 5,693 na sexta e encerrou a semana em queda; Ibovespa terminou perto da estabilidade.",
-      "t": "Dólar recua 0,32% e fecha a R$ 5,659, com perda de 1,58% na semana",
-      "u": "https://brasilemfolhas.com.br/2026/12/dolar-recua-para-r-5-659-e-ibovespa-fecha-em-alta/"
     },
     {
       "c": "Algodão",

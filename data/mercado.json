@@ -1,5 +1,5 @@
 {
-  "atualizado": "21/12/2026 17:44",
+  "atualizado": "21/12/2026 19:22",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -316,14 +316,18 @@
     {
       "d": "2026-12-16",
       "v": 6.1614
+    },
+    {
+      "d": "2026-12-21",
+      "v": 6.038
     }
   ],
   "fonte": {
     "esalq": "CEPEA/ESALQ 8 dias",
-    "eur": "Comercial (intradia)",
+    "eur": "PTAX BCB",
     "eurCom": "Comercial (fechamento)",
     "ice": "ICE NY Mar/27",
-    "usd": "Comercial (intradia)",
+    "usd": "PTAX BCB",
     "usdCom": "Comercial (fechamento)",
     "usdFut": "Futuro B3 WDO Jan/27"
   },
@@ -419,6 +423,10 @@
     {
       "d": "2026-12-18",
       "v": 165061.41
+    },
+    {
+      "d": "2026-12-21",
+      "v": 167388.4
     }
   ],
   "ice": [
@@ -603,9 +611,13 @@
     {
       "d": "2026-12-18",
       "v": 24888.18
+    },
+    {
+      "d": "2026-12-21",
+      "v": 25017.28
     }
   ],
-  "nota": "Algodão em NY com valor intradia das 12h de Brasília (fechamento de hoje ainda não confirmado); ESALQ de 21/12 ainda não divulgado.",
+  "nota": "ESALQ de 21/12 ainda não divulgado; nova tentativa amanhã às 7h. Algodão NY de 21/12 segue com valor intradia (fechamento não confirmado); dólar futuro sem ajuste confirmado.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -700,6 +712,10 @@
     {
       "d": "2026-12-18",
       "v": 7301.33
+    },
+    {
+      "d": "2026-12-21",
+      "v": 7349.16
     }
   ],
   "usd": [
@@ -837,7 +853,7 @@
     },
     {
       "d": "2026-12-21",
-      "v": 5.6565
+      "v": 5.6759
     }
   ],
   "usdCom": [
@@ -924,6 +940,10 @@
     {
       "d": "2026-12-18",
       "v": 5.6592
+    },
+    {
+      "d": "2026-12-21",
+      "v": 5.6551
     }
   ],
   "usdFut": [
@@ -960,5 +980,5 @@
       "v": 5.7735
     }
   ],
-  "verificado": "21/12 18:38"
+  "verificado": "21/12 19:22"
 }
