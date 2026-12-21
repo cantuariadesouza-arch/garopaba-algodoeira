@@ -1,5 +1,5 @@
 {
-  "atualizado": "21/12/2026 14:19",
+  "atualizado": "21/12/2026 15:19",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -605,7 +605,7 @@
       "v": 24888.18
     }
   ],
-  "nota": "Algodão em NY: valor intradia das 12h de Brasília; dólar e euro pela PTAX de hoje (13h35).",
+  "nota": "Dólar intradia das 15h03; euro pela PTAX de hoje (13h35); algodão em NY com valor intradia das 12h de Brasília.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -837,7 +837,7 @@
     },
     {
       "d": "2026-12-21",
-      "v": 5.6759
+      "v": 5.672
     }
   ],
   "usdCom": [
@@ -960,5 +960,5 @@
       "v": 5.7735
     }
   ],
-  "verificado": "21/12 14:43"
+  "verificado": "21/12 15:19"
 }
