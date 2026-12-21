@@ -605,7 +605,7 @@
       "v": 24888.18
     }
   ],
-  "nota": "Dólar com o fechamento de hoje; euro pela PTAX de hoje; algodão em NY com valor intradia das 12h de Brasília (fechamento de hoje ainda não confirmado).",
+  "nota": "Algodão em NY com valor intradia das 12h de Brasília (fechamento de hoje ainda não confirmado); ESALQ de 21/12 ainda não divulgado.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -960,5 +960,5 @@
       "v": 5.7735
     }
   ],
-  "verificado": "21/12 18:18"
+  "verificado": "21/12 18:38"
 }
