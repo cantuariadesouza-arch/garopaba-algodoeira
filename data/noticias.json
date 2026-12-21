@@ -1,6 +1,22 @@
 {
  "itens": [
   {
+   "c": "Economia",
+   "d": "2026-12-21",
+   "f": "Metrópoles",
+   "r": "Bolsa avançava 0,85% perto das 11h, a 166,5 mil pontos; adiamento da reforma tributária pode custar até R$ 11,3 bilhões.",
+   "t": "Ibovespa sobe com Petrobras e petróleo depois do Focus",
+   "u": "https://metropoles.com/brasil/ibovespa-opera-em-alta-apos-focus-impulsionado-por-acoes-da-petrobras"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-21",
+   "f": "InfoMoney",
+   "r": "Mercado vê IPCA de 5,38% e PIB de 0,60% em 2027; Selic projetada para o fim de 2027 cai para 12,75%.",
+   "t": "Focus eleva inflação esperada para 2027 e reduz projeção do PIB",
+   "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
+  },
+  {
    "c": "Câmbio",
    "d": "2026-12-21",
    "f": "Portal do Agronegócio",
@@ -55,22 +71,6 @@
    "r": "Orçamento traz recorde de R$ 68,7 bilhões em emendas parlamentares; alta de juros no Japão entra no radar dos mercados.",
    "t": "Congresso aprova Orçamento de 2027 e Japão sobe juros ao maior nível em 30 anos",
    "u": "https://www.moneytimes.com.br/ibovespa-ibov-busca-terceira-alta-seguida-contra-congresso-boj-e-micron-igdl/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-18",
-   "f": "InfoMoney",
-   "r": "Rombo externo soma 2,37% do PIB em 12 meses; Bradesco projeta IPCA de 5,3% e PIB de 0,4% em 2027.",
-   "t": "Déficit em conta corrente chega a US$ 4,4 bilhões em novembro",
-   "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-17",
-   "f": "Forbes Brasil (Reuters)",
-   "r": "Brent sobe 4,04% a US$ 89,66; Ibovespa avança 0,87% com Petrobras e dólar cai 1,74%, a R$ 5,677.",
-   "t": "Petróleo dispara com ataques a petroleiros e puxa Ibovespa para 165 mil pontos",
-   "u": "https://forbes.com.br/forbes-money/2026/12/ibovespa-sobe-quase-1-com-petrobras-e-petroleo-dolar-cai-a-r-567/"
   },
   {
    "c": "Algodão",
