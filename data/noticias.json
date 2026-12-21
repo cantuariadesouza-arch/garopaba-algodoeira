@@ -1,84 +1,84 @@
 {
- "itens": [
-  {
-   "c": "Câmbio",
-   "d": "2026-12-21",
-   "f": "Jovem Pan",
-   "r": "Moeda americana abriu esta segunda recuando 0,07%, a R$ 5,6741, após fechar a semana passada com perda de 1,58%.",
-   "t": "Dólar começa a semana em leve queda, perto de R$ 5,67",
-   "u": "https://jovempan.com.br/economia/dolar-abre-21-12-2026/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-21",
-   "f": "Paraná Shop",
-   "r": "IPCA-15 sai na quarta, junto com PIB e PCE dos EUA; B3 não abre nos dias 24 e 25 e volta em 28/12.",
-   "t": "Semana de Natal tem IPCA-15 e PCE americano no radar",
-   "u": "https://paranashop.com.br/post/bolsa-da-semana-21-12-2026"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-19",
-   "f": "Agronews",
-   "r": "Indicador Cepea/Esalq varia pouco na sexta; em Mato Grosso, Imea aponta pluma disponível a R$ 143,40 por arroba.",
-   "t": "Pluma fica estável no Cepea e acumula alta de 5,21% em dezembro",
-   "u": "https://www.agronews.tv.br/algodao-pluma-estavel-acumula-alta-521"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-18",
-   "f": "Trading Economics",
-   "r": "Referência do algodão sobe 2,16 centavos na sexta, a 91,81 ¢/lb, depois de fechar quinta a 89,65; alta de 15% no mês.",
-   "t": "Algodão salta 2,4% em Nova York e fecha a semana acima de 91 centavos",
-   "u": "https://tradingeconomics.com/commodity/cotton"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-18",
-   "f": "Brasil em Folhas",
-   "r": "Moeda americana oscilou entre R$ 5,653 e R$ 5,693 na sexta e encerrou a semana em queda; Ibovespa terminou perto da estabilidade.",
-   "t": "Dólar recua 0,32% e fecha a R$ 5,659, com perda de 1,58% na semana",
-   "u": "https://brasilemfolhas.com.br/2026/12/dolar-recua-para-r-5-659-e-ibovespa-fecha-em-alta/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-18",
-   "f": "Safras & Mercado",
-   "r": "Pluma posta em São Paulo fica perto de R$ 4,60/lp, alta de 0,88% na semana; Conab vê safra 2026/27 em 4,14 milhões de t.",
-   "t": "Mercado interno de algodão termina a semana com negócios lentos",
-   "u": "https://safras.com.br/mercado-brasileiro-de-algodao-encerra-com-negociacoes-lentas"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-18",
-   "f": "Money Times",
-   "r": "Orçamento traz recorde de R$ 68,7 bilhões em emendas parlamentares; alta de juros no Japão entra no radar dos mercados.",
-   "t": "Congresso aprova Orçamento de 2027 e Japão sobe juros ao maior nível em 30 anos",
-   "u": "https://www.moneytimes.com.br/ibovespa-ibov-busca-terceira-alta-seguida-contra-congresso-boj-e-micron-igdl/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-18",
-   "f": "InfoMoney",
-   "r": "Rombo externo soma 2,37% do PIB em 12 meses; Bradesco projeta IPCA de 5,3% e PIB de 0,4% em 2027.",
-   "t": "Déficit em conta corrente chega a US$ 4,4 bilhões em novembro",
-   "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-17",
-   "f": "Forbes Brasil (Reuters)",
-   "r": "Brent sobe 4,04% a US$ 89,66; Ibovespa avança 0,87% com Petrobras e dólar cai 1,74%, a R$ 5,677.",
-   "t": "Petróleo dispara com ataques a petroleiros e puxa Ibovespa para 165 mil pontos",
-   "u": "https://forbes.com.br/forbes-money/2026/12/ibovespa-sobe-quase-1-com-petrobras-e-petroleo-dolar-cai-a-r-567/"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-17",
-   "f": "Folha Agrícola (Cepea)",
-   "r": "Indicador Cepea/Esalq acumula alta de 4,91% em dezembro; festas e gargalos logísticos adiam negócios para 2027.",
-   "t": "Paridade de exportação do algodão supera R$ 5 por libra-peso, maior nível desde 2022",
-   "u": "https://folhaagricola.com.br/2026/12/17/paridade-de-exportacao-do-algodao-atinge-maior-patamar-desde-setembro-de-2022/"
-  }
- ]
+  "itens": [
+    {
+      "c": "Câmbio",
+      "d": "2026-12-21",
+      "f": "Portal do Agronegócio",
+      "r": "Moeda americana avança cerca de 0,4% pela manhã, após fechar sexta perto de R$ 5,66; investidores aguardam IPCA-15 e PCE.",
+      "t": "Dólar sobe para R$ 5,68 com fiscal e inflação americana no radar",
+      "u": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-sobe-a-r-5-68-com-cenario-fiscal-reforma-tributaria-e-inflacao-dos-eua-no-radar"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-21",
+      "f": "Paraná Shop",
+      "r": "IPCA-15 sai na quarta, junto com PIB e PCE dos EUA; B3 não abre nos dias 24 e 25 e volta em 28/12.",
+      "t": "Semana de Natal tem IPCA-15 e PCE americano no radar",
+      "u": "https://paranashop.com.br/post/bolsa-da-semana-21-12-2026"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-19",
+      "f": "Agronews",
+      "r": "Indicador Cepea/Esalq varia pouco na sexta; em Mato Grosso, Imea aponta pluma disponível a R$ 143,40 por arroba.",
+      "t": "Pluma fica estável no Cepea e acumula alta de 5,21% em dezembro",
+      "u": "https://www.agronews.tv.br/algodao-pluma-estavel-acumula-alta-521"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-18",
+      "f": "Trading Economics",
+      "r": "Referência do algodão sobe 2,16 centavos na sexta, a 91,81 ¢/lb, depois de fechar quinta a 89,65; alta de 15% no mês.",
+      "t": "Algodão salta 2,4% em Nova York e fecha a semana acima de 91 centavos",
+      "u": "https://tradingeconomics.com/commodity/cotton"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-18",
+      "f": "Brasil em Folhas",
+      "r": "Moeda americana oscilou entre R$ 5,653 e R$ 5,693 na sexta e encerrou a semana em queda; Ibovespa terminou perto da estabilidade.",
+      "t": "Dólar recua 0,32% e fecha a R$ 5,659, com perda de 1,58% na semana",
+      "u": "https://brasilemfolhas.com.br/2026/12/dolar-recua-para-r-5-659-e-ibovespa-fecha-em-alta/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-18",
+      "f": "Safras & Mercado",
+      "r": "Pluma posta em São Paulo fica perto de R$ 4,60/lp, alta de 0,88% na semana; Conab vê safra 2026/27 em 4,14 milhões de t.",
+      "t": "Mercado interno de algodão termina a semana com negócios lentos",
+      "u": "https://safras.com.br/mercado-brasileiro-de-algodao-encerra-com-negociacoes-lentas"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-18",
+      "f": "Money Times",
+      "r": "Orçamento traz recorde de R$ 68,7 bilhões em emendas parlamentares; alta de juros no Japão entra no radar dos mercados.",
+      "t": "Congresso aprova Orçamento de 2027 e Japão sobe juros ao maior nível em 30 anos",
+      "u": "https://www.moneytimes.com.br/ibovespa-ibov-busca-terceira-alta-seguida-contra-congresso-boj-e-micron-igdl/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-18",
+      "f": "InfoMoney",
+      "r": "Rombo externo soma 2,37% do PIB em 12 meses; Bradesco projeta IPCA de 5,3% e PIB de 0,4% em 2027.",
+      "t": "Déficit em conta corrente chega a US$ 4,4 bilhões em novembro",
+      "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-17",
+      "f": "Forbes Brasil (Reuters)",
+      "r": "Brent sobe 4,04% a US$ 89,66; Ibovespa avança 0,87% com Petrobras e dólar cai 1,74%, a R$ 5,677.",
+      "t": "Petróleo dispara com ataques a petroleiros e puxa Ibovespa para 165 mil pontos",
+      "u": "https://forbes.com.br/forbes-money/2026/12/ibovespa-sobe-quase-1-com-petrobras-e-petroleo-dolar-cai-a-r-567/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-17",
+      "f": "Folha Agrícola (Cepea)",
+      "r": "Indicador Cepea/Esalq acumula alta de 4,91% em dezembro; festas e gargalos logísticos adiam negócios para 2027.",
+      "t": "Paridade de exportação do algodão supera R$ 5 por libra-peso, maior nível desde 2022",
+      "u": "https://folhaagricola.com.br/2026/12/17/paridade-de-exportacao-do-algodao-atinge-maior-patamar-desde-setembro-de-2022/"
+    }
+  ]
 }
