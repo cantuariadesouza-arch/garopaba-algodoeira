@@ -1,6 +1,30 @@
 {
   "itens": [
     {
+      "c": "Câmbio",
+      "d": "2026-12-21",
+      "f": "Jovem Pan",
+      "r": "Moeda americana abriu esta segunda recuando 0,07%, a R$ 5,6741, após fechar a semana passada com perda de 1,58%.",
+      "t": "Dólar começa a semana em leve queda, perto de R$ 5,67",
+      "u": "https://jovempan.com.br/economia/dolar-abre-21-12-2026/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-21",
+      "f": "Paraná Shop",
+      "r": "IPCA-15 sai na quarta, junto com PIB e PCE dos EUA; B3 não abre nos dias 24 e 25 e volta em 28/12.",
+      "t": "Semana de Natal tem IPCA-15 e PCE americano no radar",
+      "u": "https://paranashop.com.br/post/bolsa-da-semana-21-12-2026"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-19",
+      "f": "Agronews",
+      "r": "Indicador Cepea/Esalq varia pouco na sexta; em Mato Grosso, Imea aponta pluma disponível a R$ 143,40 por arroba.",
+      "t": "Pluma fica estável no Cepea e acumula alta de 5,21% em dezembro",
+      "u": "https://www.agronews.tv.br/algodao-pluma-estavel-acumula-alta-521"
+    },
+    {
       "c": "Algodão",
       "d": "2026-12-18",
       "f": "Trading Economics",
@@ -23,14 +47,6 @@
       "r": "Pluma posta em São Paulo fica perto de R$ 4,60/lp, alta de 0,88% na semana; Conab vê safra 2026/27 em 4,14 milhões de t.",
       "t": "Mercado interno de algodão termina a semana com negócios lentos",
       "u": "https://safras.com.br/mercado-brasileiro-de-algodao-encerra-com-negociacoes-lentas"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-18",
-      "f": "TradeMap",
-      "r": "Boletim do Banco Central desta sexta mostra dólar PTAX a R$ 5,6807 e euro a R$ 6,0664; na semana, quedas de 1,05% e 2,03%.",
-      "t": "PTAX do dólar recua 0,78% e fecha a R$ 5,6807; euro cai quase 1%",
-      "u": "https://trademap.com.br/noticias/news-8729647"
     },
     {
       "c": "Economia",
@@ -57,28 +73,12 @@
       "u": "https://forbes.com.br/forbes-money/2026/12/ibovespa-sobe-quase-1-com-petrobras-e-petroleo-dolar-cai-a-r-567/"
     },
     {
-      "c": "Economia",
-      "d": "2026-12-17",
-      "f": "TradeMap",
-      "r": "BC vê inflação acima do teto até o fim de 2027, voltando à banda só em 2028; câmbio e expectativas são riscos citados.",
-      "t": "Banco Central corta previsão do PIB de 2027 para 0,7% no Relatório de Política Monetária",
-      "u": "https://trademap.com.br/noticias/news-8718531"
-    },
-    {
       "c": "Algodão",
       "d": "2026-12-17",
       "f": "Folha Agrícola (Cepea)",
       "r": "Indicador Cepea/Esalq acumula alta de 4,91% em dezembro; festas e gargalos logísticos adiam negócios para 2027.",
       "t": "Paridade de exportação do algodão supera R$ 5 por libra-peso, maior nível desde 2022",
       "u": "https://folhaagricola.com.br/2026/12/17/paridade-de-exportacao-do-algodao-atinge-maior-patamar-desde-setembro-de-2022/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-11",
-      "f": "Investing.com (Reuters)",
-      "r": "Safra chinesa 2026/27 estimada em 7,2 milhões de t; importações de 1,4 milhão de t, com Brasil detendo 47% do mercado.",
-      "t": "USDA prevê queda de 4% na produção de algodão da China e de 11% nas importações",
-      "u": "https://br.investing.com/news/commodities-news/producao-de-algodao-da-china-em-202627-deve-cair-4-e-importacoes-11-2152340"
     }
   ]
 }

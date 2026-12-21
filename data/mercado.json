@@ -1,5 +1,5 @@
 {
-  "atualizado": "19/12/2026 06:54",
+  "atualizado": "21/12/2026 09:20",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -258,6 +258,10 @@
     {
       "d": "2026-12-18",
       "v": 6.0664
+    },
+    {
+      "d": "2026-12-21",
+      "v": 6.06
     }
   ],
   "eurCom": [
@@ -316,10 +320,10 @@
   ],
   "fonte": {
     "esalq": "CEPEA/ESALQ 8 dias",
-    "eur": "PTAX BCB",
+    "eur": "Comercial (intradia)",
     "eurCom": "Comercial (fechamento)",
     "ice": "ICE NY Mar/27",
-    "usd": "PTAX BCB",
+    "usd": "Comercial (intradia)",
     "usdCom": "Comercial (fechamento)",
     "usdFut": "Futuro B3 WDO Jan/27"
   },
@@ -500,7 +504,11 @@
     },
     {
       "d": "2026-12-18",
-      "v": 91.81
+      "v": 91.82
+    },
+    {
+      "d": "2026-12-21",
+      "v": 91.03
     }
   ],
   "nasdaq": [
@@ -826,6 +834,10 @@
     {
       "d": "2026-12-18",
       "v": 5.6807
+    },
+    {
+      "d": "2026-12-21",
+      "v": 5.6741
     }
   ],
   "usdCom": [
@@ -948,5 +960,5 @@
       "v": 5.7735
     }
   ],
-  "verificado": "19/12 06:54"
+  "verificado": "21/12 09:20"
 }
