@@ -1,6 +1,14 @@
 {
  "itens": [
   {
+   "c": "Economia",
+   "d": "2026-12-22",
+   "f": "Times Brasil",
+   "r": "Bolsa caía 1,31% no fim da manhã; Brent para março passava de US$ 91 e dólar subia frente ao real.",
+   "t": "Ibovespa recua mais de 1% enquanto petróleo dispara",
+   "u": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-dolar-petroleo-hoje-22-dezembro-2026"
+  },
+  {
    "c": "Câmbio",
    "d": "2026-12-22",
    "f": "SpaceMoney",
@@ -71,14 +79,6 @@
    "r": "Pluma posta em São Paulo fica perto de R$ 4,60/lp, alta de 0,88% na semana; Conab vê safra 2026/27 em 4,14 milhões de t.",
    "t": "Mercado interno de algodão termina a semana com negócios lentos",
    "u": "https://safras.com.br/mercado-brasileiro-de-algodao-encerra-com-negociacoes-lentas"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-17",
-   "f": "Folha Agrícola (Cepea)",
-   "r": "Indicador Cepea/Esalq acumula alta de 4,91% em dezembro; festas e gargalos logísticos adiam negócios para 2027.",
-   "t": "Paridade de exportação do algodão supera R$ 5 por libra-peso, maior nível desde 2022",
-   "u": "https://folhaagricola.com.br/2026/12/17/paridade-de-exportacao-do-algodao-atinge-maior-patamar-desde-setembro-de-2022/"
   }
  ]
 }
