@@ -1,5 +1,5 @@
 {
-  "atualizado": "21/12/2026 19:22",
+  "atualizado": "22/12/2026 06:53",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -124,6 +124,10 @@
     {
       "d": "2026-12-18",
       "v": 461.04
+    },
+    {
+      "d": "2026-12-21",
+      "v": 461.56
     }
   ],
   "eur": [
@@ -617,7 +621,7 @@
       "v": 25017.28
     }
   ],
-  "nota": "ESALQ de 21/12 ainda não divulgado; nova tentativa amanhã às 7h. Algodão NY de 21/12 segue com valor intradia (fechamento não confirmado); dólar futuro sem ajuste confirmado.",
+  "nota": "",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -980,5 +984,5 @@
       "v": 5.7735
     }
   ],
-  "verificado": "21/12 19:22"
+  "verificado": "22/12 06:53"
 }
