@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 13:19",
+ "atualizado": "22/12/2026 14:19",
  "esalq": [
   {
    "d": "2026-11-03",
@@ -269,7 +269,7 @@
   },
   {
    "d": "2026-12-22",
-   "v": 6.04
+   "v": 6.0622
   }
  ],
  "eurCom": [
@@ -629,7 +629,7 @@
    "v": 25017.28
   }
  ],
- "nota": "Dólar das 10h21, euro da abertura e algodão em NY intradia da manhã (sem cotação mais recente confirmada); ESALQ de 22/12 sai no fim do dia.",
+ "nota": "Dólar das 12h50; euro pela PTAX de fechamento de hoje (sem cotação comercial recente confirmada); algodão em NY intradia da manhã; ESALQ de 22/12 sai no fim do dia.",
  "selic": 13.75,
  "selicData": "2026-11-04",
  "sp500": [
@@ -869,7 +869,7 @@
   },
   {
    "d": "2026-12-22",
-   "v": 5.6726
+   "v": 5.662
   }
  ],
  "usdCom": [
@@ -996,5 +996,5 @@
    "v": 5.7735
   }
  ],
- "verificado": "22/12 13:43"
+ "verificado": "22/12 14:19"
 }

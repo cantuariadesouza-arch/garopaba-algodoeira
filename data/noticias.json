@@ -1,6 +1,30 @@
 {
  "itens": [
   {
+   "c": "Câmbio",
+   "d": "2026-12-22",
+   "f": "TradeMap",
+   "r": "Taxa oficial do Banco Central para o dólar ficou em R$ 5,6635 (-0,22%) e a do euro em R$ 6,0622 (-0,28%).",
+   "t": "PTAX do dólar e do euro fecham em queda nesta terça",
+   "u": "https://trademap.com.br/noticias/news-8740568"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-22",
+   "f": "SpaceMoney",
+   "r": "Comercial era vendido a R$ 5,662 às 12h50; mercado aguarda IPCA-15 e PCE americano nesta quarta-feira.",
+   "t": "Dólar sobe a R$ 5,66 em sessão de pouca liquidez",
+   "u": "https://www.spacemoney.com.br/economia/dolar-hoje/dolar-hoje-sobe-real-liquidez-reduzida-pce-ipca-15/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-22",
+   "f": "NX1 (Portal do Agronegócio)",
+   "r": "Março/27 recuou para 89,60 ¢/lb na segunda; Cepea vê preços internos sustentados por oferta restrita e liquidez menor no fim de ano.",
+   "t": "Pluma segue firme no Brasil apesar da queda de 2,4% em Nova York",
+   "u": "https://nx1.com.br/2026/12/22/algodao-cai-24-em-nova-york-mas-precos-seguem-firmes-no-mercado-brasileiro-com-oferta-restrita-e-menor-liquidez/"
+  },
+  {
    "c": "Economia",
    "d": "2026-12-22",
    "f": "Times Brasil",
@@ -9,20 +33,12 @@
    "u": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-dolar-petroleo-hoje-22-dezembro-2026"
   },
   {
-   "c": "Câmbio",
+   "c": "Economia",
    "d": "2026-12-22",
-   "f": "Portal do Agronegócio",
-   "r": "À vista subia 0,29%, a R$ 5,6726, às 10h21; cobrança de CBS e IBS foi adiada para março de 2027.",
-   "t": "Dólar avança para R$ 5,67 com reforma tributária e inflação no radar",
-   "u": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-sobe-a-r-5-67-e-ibovespa-recua-com-inflacao-e-reforma-tributaria-no-radar"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-22",
-   "f": "Infobae",
-   "r": "Moeda europeia iniciou a sessão em queda de 0,19% frente ao real e acumula recuo de 2,79% na semana.",
-   "t": "Euro abre o dia cotado a cerca de R$ 6,04",
-   "u": "https://www.infobae.com/noticias/2026/12/22/precio-del-euro-hoy-en-brasil-cotizacion-de-apertura-del-22-de-diciembre/"
+   "f": "IstoÉ Dinheiro",
+   "r": "Dólar subia 0,19% pela manhã; IBGE divulga o IPCA-15 de dezembro às 9h e o PCE americano sai às 10h30.",
+   "t": "IPCA-15 e PCE dos EUA saem nesta quarta e deixam mercado cauteloso",
+   "u": "https://istoedinheiro.com.br/dolar-hoje-22-12-2026-ipca-15-pce"
   },
   {
    "c": "Algodão",
@@ -31,14 +47,6 @@
    "r": "Contrato março/27 fechou a 89,60 ¢/lb, queda de 2,22 centavos; índice Cotlook A recuou para 97,55 ¢/lb.",
    "t": "Correção técnica derruba algodão em mais de 2% em Nova York",
    "u": "https://safras.com.br/algodao-registra-fortes-perdas-nos-principais-vencimentos-em-ny-com-correcao-tecnica"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-21",
-   "f": "Conexão Tocantins (Daycoval)",
-   "r": "Projeção é de alta de 0,67% no IPCA-15 de quarta; governo prevê superávit primário de R$ 40 bilhões em 2027.",
-   "t": "Mercado espera aceleração do IPCA-15 de dezembro",
-   "u": "https://conexaoto.com.br/2026/12/21/abertura-de-mercado-expectativa-de-aceleracao-do-ipca-15-e-juros-nos-eua-em-foco"
   },
   {
    "c": "Economia",
@@ -71,14 +79,6 @@
    "r": "Indicador Cepea/Esalq varia pouco na sexta; em Mato Grosso, Imea aponta pluma disponível a R$ 143,40 por arroba.",
    "t": "Pluma fica estável no Cepea e acumula alta de 5,21% em dezembro",
    "u": "https://www.agronews.tv.br/algodao-pluma-estavel-acumula-alta-521"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-18",
-   "f": "Safras & Mercado",
-   "r": "Pluma posta em São Paulo fica perto de R$ 4,60/lp, alta de 0,88% na semana; Conab vê safra 2026/27 em 4,14 milhões de t.",
-   "t": "Mercado interno de algodão termina a semana com negócios lentos",
-   "u": "https://safras.com.br/mercado-brasileiro-de-algodao-encerra-com-negociacoes-lentas"
   }
  ]
 }
