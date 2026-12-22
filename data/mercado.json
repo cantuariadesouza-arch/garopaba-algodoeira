@@ -1,5 +1,5 @@
 {
-  "atualizado": "22/12/2026 09:19",
+  "atualizado": "22/12/2026 10:18",
   "esalq": [
     {
       "d": "2026-11-03",
@@ -525,6 +525,10 @@
     {
       "d": "2026-12-21",
       "v": 89.6
+    },
+    {
+      "d": "2026-12-22",
+      "v": 89.65
     }
   ],
   "nasdaq": [
@@ -625,7 +629,7 @@
       "v": 25017.28
     }
   ],
-  "nota": "NY ainda sem cotação confirmada hoje: algodão mostra o fechamento oficial de 21/12 (Mar/27). Dólar e euro são da abertura.",
+  "nota": "Dólar e algodão em NY são intradia desta manhã; euro ainda mostra a cotação de abertura.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -865,7 +869,7 @@
     },
     {
       "d": "2026-12-22",
-      "v": 5.6525
+      "v": 5.668
     }
   ],
   "usdCom": [
@@ -992,5 +996,5 @@
       "v": 5.7735
     }
   ],
-  "verificado": "22/12 09:43"
+  "verificado": "22/12 10:18"
 }
