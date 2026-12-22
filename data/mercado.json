@@ -629,7 +629,7 @@
       "v": 25017.28
     }
   ],
-  "nota": "Dólar das 12h50; euro pela PTAX de fechamento de hoje (sem cotação comercial mais recente confirmada); algodão em NY intradia da manhã; ESALQ de 22/12 sai no fim do dia.",
+  "nota": "Dólar das 12h50 e euro pela PTAX de hoje (sem cotação comercial mais recente confirmada); algodão em NY intradia; ESALQ de 22/12 sai no fim do dia.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -996,5 +996,5 @@
       "v": 5.7735
     }
   ],
-  "verificado": "22/12 14:43"
+  "verificado": "22/12 15:18"
 }
