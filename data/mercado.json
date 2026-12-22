@@ -629,7 +629,7 @@
    "v": 25017.28
   }
  ],
- "nota": "Dólar, euro e algodão em NY são valores intradia da manhã; ESALQ de 22/12 sai no fim do dia.",
+ "nota": "Dólar, euro e algodão em NY são valores intradia da manhã (sem cotação mais recente confirmada); ESALQ de 22/12 sai no fim do dia.",
  "selic": 13.75,
  "selicData": "2026-11-04",
  "sp500": [
@@ -996,5 +996,5 @@
    "v": 5.7735
   }
  ],
- "verificado": "22/12 12:18"
+ "verificado": "22/12 12:43"
 }
