@@ -1,84 +1,84 @@
 {
-  "itens": [
-    {
-      "c": "Economia",
-      "d": "2026-12-22",
-      "f": "Times Brasil",
-      "r": "Bolsa caía 1,31% no fim da manhã; Brent para março passava de US$ 91 e dólar subia frente ao real.",
-      "t": "Ibovespa recua mais de 1% enquanto petróleo dispara",
-      "u": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-dolar-petroleo-hoje-22-dezembro-2026"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-22",
-      "f": "Portal do Agronegócio",
-      "r": "À vista subia 0,29%, a R$ 5,6726, às 10h21; cobrança de CBS e IBS foi adiada para março de 2027.",
-      "t": "Dólar avança para R$ 5,67 com reforma tributária e inflação no radar",
-      "u": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-sobe-a-r-5-67-e-ibovespa-recua-com-inflacao-e-reforma-tributaria-no-radar"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-22",
-      "f": "Infobae",
-      "r": "Moeda europeia iniciou a sessão em queda de 0,19% frente ao real e acumula recuo de 2,79% na semana.",
-      "t": "Euro abre o dia cotado a cerca de R$ 6,04",
-      "u": "https://www.infobae.com/noticias/2026/12/22/precio-del-euro-hoy-en-brasil-cotizacion-de-apertura-del-22-de-diciembre/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-21",
-      "f": "Safras & Mercado",
-      "r": "Contrato março/27 fechou a 89,60 ¢/lb, queda de 2,22 centavos; índice Cotlook A recuou para 97,55 ¢/lb.",
-      "t": "Correção técnica derruba algodão em mais de 2% em Nova York",
-      "u": "https://safras.com.br/algodao-registra-fortes-perdas-nos-principais-vencimentos-em-ny-com-correcao-tecnica"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-21",
-      "f": "Conexão Tocantins (Daycoval)",
-      "r": "Projeção é de alta de 0,67% no IPCA-15 de quarta; governo prevê superávit primário de R$ 40 bilhões em 2027.",
-      "t": "Mercado espera aceleração do IPCA-15 de dezembro",
-      "u": "https://conexaoto.com.br/2026/12/21/abertura-de-mercado-expectativa-de-aceleracao-do-ipca-15-e-juros-nos-eua-em-foco"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-21",
-      "f": "Investing.com (Reuters)",
-      "r": "Tensões geopolíticas pesaram mais que os temores de excesso de oferta e levaram os contratos de petróleo a fechar em alta.",
-      "t": "Petróleo sobe com ataques no Oriente Médio",
-      "u": "https://br.investing.com/news/commodities-news/petroleo-fecha-em-alta-com-ataques-no-oriente-medio-se-sobrepondo-a-preocupacoes-com-excesso-de-oferta-2159144"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-21",
-      "f": "CompreRural (Imea)",
-      "r": "Mato Grosso semeou 0,47% dos 1,44 milhão de hectares previstos; Imea estima 310 arrobas/ha e produção 1,5% menor.",
-      "t": "Plantio do algodão 2026/27 começa em Mato Grosso",
-      "u": "https://comprerural.com/mato-grosso-inicia-plantio-do-algodao-da-safra-2026-27-revela-imea"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-21",
-      "f": "InfoMoney",
-      "r": "Mercado vê IPCA de 5,38% e PIB de 0,60% em 2027; Selic projetada para o fim de 2027 cai para 12,75%.",
-      "t": "Focus eleva inflação esperada para 2027 e reduz projeção do PIB",
-      "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-19",
-      "f": "Agronews",
-      "r": "Indicador Cepea/Esalq varia pouco na sexta; em Mato Grosso, Imea aponta pluma disponível a R$ 143,40 por arroba.",
-      "t": "Pluma fica estável no Cepea e acumula alta de 5,21% em dezembro",
-      "u": "https://www.agronews.tv.br/algodao-pluma-estavel-acumula-alta-521"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-18",
-      "f": "Safras & Mercado",
-      "r": "Pluma posta em São Paulo fica perto de R$ 4,60/lp, alta de 0,88% na semana; Conab vê safra 2026/27 em 4,14 milhões de t.",
-      "t": "Mercado interno de algodão termina a semana com negócios lentos",
-      "u": "https://safras.com.br/mercado-brasileiro-de-algodao-encerra-com-negociacoes-lentas"
-    }
-  ]
+ "itens": [
+  {
+   "c": "Economia",
+   "d": "2026-12-22",
+   "f": "Times Brasil",
+   "r": "Bolsa caía 1,31% no fim da manhã; Brent para março passava de US$ 91 e dólar subia frente ao real.",
+   "t": "Ibovespa recua mais de 1% enquanto petróleo dispara",
+   "u": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-dolar-petroleo-hoje-22-dezembro-2026"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-22",
+   "f": "Portal do Agronegócio",
+   "r": "À vista subia 0,29%, a R$ 5,6726, às 10h21; cobrança de CBS e IBS foi adiada para março de 2027.",
+   "t": "Dólar avança para R$ 5,67 com reforma tributária e inflação no radar",
+   "u": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-sobe-a-r-5-67-e-ibovespa-recua-com-inflacao-e-reforma-tributaria-no-radar"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-22",
+   "f": "Infobae",
+   "r": "Moeda europeia iniciou a sessão em queda de 0,19% frente ao real e acumula recuo de 2,79% na semana.",
+   "t": "Euro abre o dia cotado a cerca de R$ 6,04",
+   "u": "https://www.infobae.com/noticias/2026/12/22/precio-del-euro-hoy-en-brasil-cotizacion-de-apertura-del-22-de-diciembre/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-21",
+   "f": "Safras & Mercado",
+   "r": "Contrato março/27 fechou a 89,60 ¢/lb, queda de 2,22 centavos; índice Cotlook A recuou para 97,55 ¢/lb.",
+   "t": "Correção técnica derruba algodão em mais de 2% em Nova York",
+   "u": "https://safras.com.br/algodao-registra-fortes-perdas-nos-principais-vencimentos-em-ny-com-correcao-tecnica"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-21",
+   "f": "Conexão Tocantins (Daycoval)",
+   "r": "Projeção é de alta de 0,67% no IPCA-15 de quarta; governo prevê superávit primário de R$ 40 bilhões em 2027.",
+   "t": "Mercado espera aceleração do IPCA-15 de dezembro",
+   "u": "https://conexaoto.com.br/2026/12/21/abertura-de-mercado-expectativa-de-aceleracao-do-ipca-15-e-juros-nos-eua-em-foco"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-21",
+   "f": "Investing.com (Reuters)",
+   "r": "Tensões geopolíticas pesaram mais que os temores de excesso de oferta e levaram os contratos de petróleo a fechar em alta.",
+   "t": "Petróleo sobe com ataques no Oriente Médio",
+   "u": "https://br.investing.com/news/commodities-news/petroleo-fecha-em-alta-com-ataques-no-oriente-medio-se-sobrepondo-a-preocupacoes-com-excesso-de-oferta-2159144"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-21",
+   "f": "CompreRural (Imea)",
+   "r": "Mato Grosso semeou 0,47% dos 1,44 milhão de hectares previstos; Imea estima 310 arrobas/ha e produção 1,5% menor.",
+   "t": "Plantio do algodão 2026/27 começa em Mato Grosso",
+   "u": "https://comprerural.com/mato-grosso-inicia-plantio-do-algodao-da-safra-2026-27-revela-imea"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-21",
+   "f": "InfoMoney",
+   "r": "Mercado vê IPCA de 5,38% e PIB de 0,60% em 2027; Selic projetada para o fim de 2027 cai para 12,75%.",
+   "t": "Focus eleva inflação esperada para 2027 e reduz projeção do PIB",
+   "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-19",
+   "f": "Agronews",
+   "r": "Indicador Cepea/Esalq varia pouco na sexta; em Mato Grosso, Imea aponta pluma disponível a R$ 143,40 por arroba.",
+   "t": "Pluma fica estável no Cepea e acumula alta de 5,21% em dezembro",
+   "u": "https://www.agronews.tv.br/algodao-pluma-estavel-acumula-alta-521"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-18",
+   "f": "Safras & Mercado",
+   "r": "Pluma posta em São Paulo fica perto de R$ 4,60/lp, alta de 0,88% na semana; Conab vê safra 2026/27 em 4,14 milhões de t.",
+   "t": "Mercado interno de algodão termina a semana com negócios lentos",
+   "u": "https://safras.com.br/mercado-brasileiro-de-algodao-encerra-com-negociacoes-lentas"
+  }
+ ]
 }
