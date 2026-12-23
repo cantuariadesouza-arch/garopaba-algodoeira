@@ -3,6 +3,14 @@
   {
    "c": "Câmbio",
    "d": "2026-12-23",
+   "f": "Conexão MT",
+   "r": "Moeda americana perdia força ao longo da manhã, rondando R$ 5,64, após a prévia da inflação de dezembro vir acima do esperado.",
+   "t": "Dólar cede para perto de R$ 5,64 depois do IPCA-15",
+   "u": "https://conexaomt.com/agronegocio/dolar-recua-a-r-564-apos-ipca-15-acelerar-a-067-com-equipe-de-trabuco-no-radar/"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-23",
    "f": "Jovem Pan",
    "r": "Na abertura desta quarta, a moeda americana recuava 0,06%, negociada a R$ 5,6568, com IPCA-15 e dados dos EUA no foco.",
    "t": "Dólar abre em leve queda, perto de R$ 5,66",
@@ -63,14 +71,6 @@
    "r": "Acordo homologado por Toffoli adia cobrança de CBS, IBS e Seletivo para 1º/3/2027; Dino levou o caso ao plenário presencial.",
    "t": "Adiamento da reforma tributária para março vai ao plenário do STF",
    "u": "https://www.spacemoney.com.br/economia/dolar-hoje/dolar-reforma-adiada-ipca-15"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-22",
-   "f": "SpaceMoney",
-   "r": "Bolsa fechou a 165.945 pontos, devolvendo parte dos ganhos das quatro sessões anteriores, pressionada por Nova York.",
-   "t": "Ibovespa cai 0,86% e encerra a terça perto dos 166 mil pontos",
-   "u": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-22-12-2026"
   },
   {
    "c": "Algodão",
