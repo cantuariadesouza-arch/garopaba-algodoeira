@@ -1,6 +1,14 @@
 {
  "itens": [
   {
+   "c": "Câmbio",
+   "d": "2026-12-23",
+   "f": "Investing.com (Reuters)",
+   "r": "Às 10h07 a moeda recuava 0,03%, a R$ 5,6530 na venda, após fechar terça a R$ 5,6546.",
+   "t": "Dólar oscila perto da estabilidade com inflação no Brasil e nos EUA no radar",
+   "u": "https://br.investing.com/news/forex-news/dolar-sobe-ante-real-enquanto-mercado-monitora-dados-de-inflacao-do-brasil-e-dos-eua-2160476"
+  },
+  {
    "c": "Economia",
    "d": "2026-12-23",
    "f": "IstoÉ Dinheiro",
@@ -15,14 +23,6 @@
    "r": "Março/27 subiu 0,50 centavo, a 90,10 ¢/lb, na terça; EUA beneficiaram 9,49 milhões de fardos até 15/12, abaixo do ciclo anterior.",
    "t": "Algodão recupera parte das perdas e fecha em alta na ICE de Nova York",
    "u": "https://folhaagricola.com.br/2026/12/23/algodao-fecha-em-alta-em-nova-york-nesta-3a-feira-apos-perdas-da-sessao-anterior/"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-23",
-   "f": "Jovem Pan",
-   "r": "Moeda abriu com recuo de 0,06%, cotada a R$ 5,6568, ante fechamento anterior de R$ 5,6602.",
-   "t": "Dólar comercial começa a quarta em leve queda, a R$ 5,66",
-   "u": "https://jovempan.com.br/economia/dolar-abre-23-12-2026/"
   },
   {
    "c": "Câmbio",
