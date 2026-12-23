@@ -1,6 +1,14 @@
 {
  "itens": [
   {
+   "c": "Economia",
+   "d": "2026-12-23",
+   "f": "IstoÉ Dinheiro",
+   "r": "Prévia da inflação subiu de 0,22% em novembro para 0,67% em dezembro e acumula 5,08% em 2026; dólar abriu perto de R$ 5,66.",
+   "t": "IPCA-15 acelera para 0,67% em dezembro",
+   "u": "https://istoedinheiro.com.br/dolar-hoje-ipca-15-pib-pce-eua-23-12-2026"
+  },
+  {
    "c": "Algodão",
    "d": "2026-12-23",
    "f": "Folha Agrícola",
@@ -63,14 +71,6 @@
    "r": "Mato Grosso semeou 0,47% dos 1,44 milhão de hectares previstos; Imea estima 310 arrobas/ha e produção 1,5% menor.",
    "t": "Plantio do algodão 2026/27 começa em Mato Grosso",
    "u": "https://comprerural.com/mato-grosso-inicia-plantio-do-algodao-da-safra-2026-27-revela-imea"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-21",
-   "f": "Investing.com (Reuters)",
-   "r": "Tensões geopolíticas pesaram mais que os temores de excesso de oferta e levaram os contratos de petróleo a fechar em alta.",
-   "t": "Petróleo sobe com ataques no Oriente Médio",
-   "u": "https://br.investing.com/news/commodities-news/petroleo-fecha-em-alta-com-ataques-no-oriente-medio-se-sobrepondo-a-preocupacoes-com-excesso-de-oferta-2159144"
   },
   {
    "c": "Economia",
