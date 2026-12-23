@@ -1,5 +1,5 @@
 {
- "atualizado": "23/12/2026 11:43",
+ "atualizado": "23/12/2026 14:44",
  "esalq": [
   {
    "d": "2026-11-03",
@@ -277,7 +277,7 @@
   },
   {
    "d": "2026-12-23",
-   "v": 6.0467
+   "v": 6.0358
   }
  ],
  "eurCom": [
@@ -645,7 +645,7 @@
    "v": 24745.98
   }
  ],
- "nota": "Dólar e euro mostram valores da manhã de hoje (intradia); algodão em NY mostra o fechamento de 22/12, pregão de hoje ainda sem valor confirmado.",
+ "nota": "Dólar e euro mostram a PTAX de hoje (13h09); algodão em NY mostra o fechamento de 22/12, pregão de hoje ainda sem valor confirmado.",
  "selic": 13.75,
  "selicData": "2026-11-04",
  "sp500": [
@@ -893,7 +893,7 @@
   },
   {
    "d": "2026-12-23",
-   "v": 5.6658
+   "v": 5.6568
   }
  ],
  "usdCom": [
@@ -1024,5 +1024,5 @@
    "v": 5.7735
   }
  ],
- "verificado": "23/12 14:18"
+ "verificado": "23/12 14:44"
 }
