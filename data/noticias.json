@@ -1,1 +1,84 @@
-{"itens": [{"c": "Algodão", "d": "2026-12-22", "f": "IndexBox", "r": "Contrato março/27 ganhou 0,50 centavo na ICE; média do algodão upland à vista nos EUA subiu para 86,06 ¢/lb.", "t": "Algodão volta a subir em Nova York e março/27 fecha a 90,10 ¢/lb", "u": "https://www.indexbox.io/blog/nearby-cotton-futures-rise-as-usda-reports-no-pima-spot-trades/"}, {"c": "Economia", "d": "2026-12-22", "f": "SpaceMoney", "r": "Bolsa fechou a 165.945 pontos, devolvendo parte dos ganhos das quatro sessões anteriores, pressionada por Nova York.", "t": "Ibovespa cai 0,86% e encerra a terça perto dos 166 mil pontos", "u": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-22-12-2026"}, {"c": "Câmbio", "d": "2026-12-22", "f": "InfoMoney", "r": "Moeda americana encerrou praticamente estável, com investidores atentos ao exterior e aos dados de inflação nos EUA e no Brasil.", "t": "Dólar termina o dia estável, na casa de R$ 5,65", "u": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/"}, {"c": "Câmbio", "d": "2026-12-22", "f": "TradeMap", "r": "Taxa oficial do Banco Central para o dólar ficou em R$ 5,6635 (-0,22%) e a do euro em R$ 6,0622 (-0,28%).", "t": "PTAX do dólar e do euro fecham em queda nesta terça", "u": "https://trademap.com.br/noticias/news-8740568"}, {"c": "Algodão", "d": "2026-12-22", "f": "NX1 (Portal do Agronegócio)", "r": "Março/27 recuou para 89,60 ¢/lb na segunda; Cepea vê preços internos sustentados por oferta restrita e liquidez menor no fim de ano.", "t": "Pluma segue firme no Brasil apesar da queda de 2,4% em Nova York", "u": "https://nx1.com.br/2026/12/22/algodao-cai-24-em-nova-york-mas-precos-seguem-firmes-no-mercado-brasileiro-com-oferta-restrita-e-menor-liquidez/"}, {"c": "Economia", "d": "2026-12-22", "f": "SpaceMoney", "r": "Acordo homologado por Toffoli adia cobrança de CBS, IBS e Seletivo para 1º/3/2027; Dino levou o caso ao plenário presencial.", "t": "Adiamento da reforma tributária para março vai ao plenário do STF", "u": "https://www.spacemoney.com.br/economia/dolar-hoje/dolar-reforma-adiada-ipca-15"}, {"c": "Algodão", "d": "2026-12-21", "f": "Safras & Mercado", "r": "Contrato março/27 fechou a 89,60 ¢/lb, queda de 2,22 centavos; índice Cotlook A recuou para 97,55 ¢/lb.", "t": "Correção técnica derruba algodão em mais de 2% em Nova York", "u": "https://safras.com.br/algodao-registra-fortes-perdas-nos-principais-vencimentos-em-ny-com-correcao-tecnica"}, {"c": "Economia", "d": "2026-12-21", "f": "Investing.com (Reuters)", "r": "Tensões geopolíticas pesaram mais que os temores de excesso de oferta e levaram os contratos de petróleo a fechar em alta.", "t": "Petróleo sobe com ataques no Oriente Médio", "u": "https://br.investing.com/news/commodities-news/petroleo-fecha-em-alta-com-ataques-no-oriente-medio-se-sobrepondo-a-preocupacoes-com-excesso-de-oferta-2159144"}, {"c": "Algodão", "d": "2026-12-21", "f": "CompreRural (Imea)", "r": "Mato Grosso semeou 0,47% dos 1,44 milhão de hectares previstos; Imea estima 310 arrobas/ha e produção 1,5% menor.", "t": "Plantio do algodão 2026/27 começa em Mato Grosso", "u": "https://comprerural.com/mato-grosso-inicia-plantio-do-algodao-da-safra-2026-27-revela-imea"}, {"c": "Economia", "d": "2026-12-21", "f": "InfoMoney", "r": "Mercado vê IPCA de 5,38% e PIB de 0,60% em 2027; Selic projetada para o fim de 2027 cai para 12,75%.", "t": "Focus eleva inflação esperada para 2027 e reduz projeção do PIB", "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"}]}
+{
+ "itens": [
+  {
+   "c": "Algodão",
+   "d": "2026-12-23",
+   "f": "Folha Agrícola",
+   "r": "Março/27 subiu 0,50 centavo, a 90,10 ¢/lb, na terça; EUA beneficiaram 9,49 milhões de fardos até 15/12, abaixo do ciclo anterior.",
+   "t": "Algodão recupera parte das perdas e fecha em alta na ICE de Nova York",
+   "u": "https://folhaagricola.com.br/2026/12/23/algodao-fecha-em-alta-em-nova-york-nesta-3a-feira-apos-perdas-da-sessao-anterior/"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-23",
+   "f": "Jovem Pan",
+   "r": "Moeda abriu com recuo de 0,06%, cotada a R$ 5,6568, ante fechamento anterior de R$ 5,6602.",
+   "t": "Dólar comercial começa a quarta em leve queda, a R$ 5,66",
+   "u": "https://jovempan.com.br/economia/dolar-abre-23-12-2026/"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-23",
+   "f": "Infobae",
+   "r": "Moeda europeia iniciou a quarta com alta de 0,06%, acumulando queda de 1,75% na última semana.",
+   "t": "Euro abre o dia perto de R$ 6,03 no Brasil",
+   "u": "https://www.infobae.com/noticias/2026/12/23/precio-del-euro-hoy-en-brasil-cotizacion-de-apertura-del-23-de-diciembre/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-22",
+   "f": "Notícias Agrícolas",
+   "r": "Dados da Secex até a terceira semana do mês mostram média diária de embarques de pluma 11,3% menor.",
+   "t": "Ritmo diário de exportação de algodão cai 11,3% em dezembro",
+   "u": "https://www.noticiasagricolas.com.br/noticia/433413"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-22",
+   "f": "NX1 (Portal do Agronegócio)",
+   "r": "Março/27 recuou para 89,60 ¢/lb na segunda; Cepea vê preços internos sustentados por oferta restrita e liquidez menor no fim de ano.",
+   "t": "Pluma segue firme no Brasil apesar da queda de 2,4% em Nova York",
+   "u": "https://nx1.com.br/2026/12/22/algodao-cai-24-em-nova-york-mas-precos-seguem-firmes-no-mercado-brasileiro-com-oferta-restrita-e-menor-liquidez/"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-22",
+   "f": "SpaceMoney",
+   "r": "Acordo homologado por Toffoli adia cobrança de CBS, IBS e Seletivo para 1º/3/2027; Dino levou o caso ao plenário presencial.",
+   "t": "Adiamento da reforma tributária para março vai ao plenário do STF",
+   "u": "https://www.spacemoney.com.br/economia/dolar-hoje/dolar-reforma-adiada-ipca-15"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-22",
+   "f": "SpaceMoney",
+   "r": "Bolsa fechou a 165.945 pontos, devolvendo parte dos ganhos das quatro sessões anteriores, pressionada por Nova York.",
+   "t": "Ibovespa cai 0,86% e encerra a terça perto dos 166 mil pontos",
+   "u": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-22-12-2026"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-21",
+   "f": "CompreRural (Imea)",
+   "r": "Mato Grosso semeou 0,47% dos 1,44 milhão de hectares previstos; Imea estima 310 arrobas/ha e produção 1,5% menor.",
+   "t": "Plantio do algodão 2026/27 começa em Mato Grosso",
+   "u": "https://comprerural.com/mato-grosso-inicia-plantio-do-algodao-da-safra-2026-27-revela-imea"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-21",
+   "f": "Investing.com (Reuters)",
+   "r": "Tensões geopolíticas pesaram mais que os temores de excesso de oferta e levaram os contratos de petróleo a fechar em alta.",
+   "t": "Petróleo sobe com ataques no Oriente Médio",
+   "u": "https://br.investing.com/news/commodities-news/petroleo-fecha-em-alta-com-ataques-no-oriente-medio-se-sobrepondo-a-preocupacoes-com-excesso-de-oferta-2159144"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-21",
+   "f": "InfoMoney",
+   "r": "Mercado vê IPCA de 5,38% e PIB de 0,60% em 2027; Selic projetada para o fim de 2027 cai para 12,75%.",
+   "t": "Focus eleva inflação esperada para 2027 e reduz projeção do PIB",
+   "u": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
+  }
+ ]
+}
