@@ -1,84 +1,84 @@
 {
-  "itens": [
-    {
-      "c": "Câmbio",
-      "d": "2026-12-23",
-      "f": "Jovem Pan",
-      "r": "Na abertura desta quarta, a moeda americana recuava 0,06%, negociada a R$ 5,6568, com IPCA-15 e dados dos EUA no foco.",
-      "t": "Dólar abre em leve queda, perto de R$ 5,66",
-      "u": "https://jovempan.com.br/economia/dolar-abre-23-12-2026/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-23",
-      "f": "Investing.com (Reuters)",
-      "r": "Às 10h07 a moeda recuava 0,03%, a R$ 5,6530 na venda, após fechar terça a R$ 5,6546.",
-      "t": "Dólar oscila perto da estabilidade com inflação no Brasil e nos EUA no radar",
-      "u": "https://br.investing.com/news/forex-news/dolar-sobe-ante-real-enquanto-mercado-monitora-dados-de-inflacao-do-brasil-e-dos-eua-2160476"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-23",
-      "f": "IstoÉ Dinheiro",
-      "r": "Prévia da inflação subiu de 0,22% em novembro para 0,67% em dezembro e acumula 5,08% em 2026; dólar abriu perto de R$ 5,66.",
-      "t": "IPCA-15 acelera para 0,67% em dezembro",
-      "u": "https://istoedinheiro.com.br/dolar-hoje-ipca-15-pib-pce-eua-23-12-2026"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-23",
-      "f": "Folha Agrícola",
-      "r": "Março/27 subiu 0,50 centavo, a 90,10 ¢/lb, na terça; EUA beneficiaram 9,49 milhões de fardos até 15/12, abaixo do ciclo anterior.",
-      "t": "Algodão recupera parte das perdas e fecha em alta na ICE de Nova York",
-      "u": "https://folhaagricola.com.br/2026/12/23/algodao-fecha-em-alta-em-nova-york-nesta-3a-feira-apos-perdas-da-sessao-anterior/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-23",
-      "f": "Infobae",
-      "r": "Moeda europeia iniciou a quarta com alta de 0,06%, acumulando queda de 1,75% na última semana.",
-      "t": "Euro abre o dia perto de R$ 6,03 no Brasil",
-      "u": "https://www.infobae.com/noticias/2026/12/23/precio-del-euro-hoy-en-brasil-cotizacion-de-apertura-del-23-de-diciembre/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-22",
-      "f": "Notícias Agrícolas",
-      "r": "Dados da Secex até a terceira semana do mês mostram média diária de embarques de pluma 11,3% menor.",
-      "t": "Ritmo diário de exportação de algodão cai 11,3% em dezembro",
-      "u": "https://www.noticiasagricolas.com.br/noticia/433413"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-22",
-      "f": "NX1 (Portal do Agronegócio)",
-      "r": "Março/27 recuou para 89,60 ¢/lb na segunda; Cepea vê preços internos sustentados por oferta restrita e liquidez menor no fim de ano.",
-      "t": "Pluma segue firme no Brasil apesar da queda de 2,4% em Nova York",
-      "u": "https://nx1.com.br/2026/12/22/algodao-cai-24-em-nova-york-mas-precos-seguem-firmes-no-mercado-brasileiro-com-oferta-restrita-e-menor-liquidez/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-22",
-      "f": "SpaceMoney",
-      "r": "Acordo homologado por Toffoli adia cobrança de CBS, IBS e Seletivo para 1º/3/2027; Dino levou o caso ao plenário presencial.",
-      "t": "Adiamento da reforma tributária para março vai ao plenário do STF",
-      "u": "https://www.spacemoney.com.br/economia/dolar-hoje/dolar-reforma-adiada-ipca-15"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-22",
-      "f": "SpaceMoney",
-      "r": "Bolsa fechou a 165.945 pontos, devolvendo parte dos ganhos das quatro sessões anteriores, pressionada por Nova York.",
-      "t": "Ibovespa cai 0,86% e encerra a terça perto dos 166 mil pontos",
-      "u": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-22-12-2026"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-21",
-      "f": "CompreRural (Imea)",
-      "r": "Mato Grosso semeou 0,47% dos 1,44 milhão de hectares previstos; Imea estima 310 arrobas/ha e produção 1,5% menor.",
-      "t": "Plantio do algodão 2026/27 começa em Mato Grosso",
-      "u": "https://comprerural.com/mato-grosso-inicia-plantio-do-algodao-da-safra-2026-27-revela-imea"
-    }
-  ]
+ "itens": [
+  {
+   "c": "Câmbio",
+   "d": "2026-12-23",
+   "f": "Jovem Pan",
+   "r": "Na abertura desta quarta, a moeda americana recuava 0,06%, negociada a R$ 5,6568, com IPCA-15 e dados dos EUA no foco.",
+   "t": "Dólar abre em leve queda, perto de R$ 5,66",
+   "u": "https://jovempan.com.br/economia/dolar-abre-23-12-2026/"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-23",
+   "f": "Investing.com (Reuters)",
+   "r": "Às 10h07 a moeda recuava 0,03%, a R$ 5,6530 na venda, após fechar terça a R$ 5,6546.",
+   "t": "Dólar oscila perto da estabilidade com inflação no Brasil e nos EUA no radar",
+   "u": "https://br.investing.com/news/forex-news/dolar-sobe-ante-real-enquanto-mercado-monitora-dados-de-inflacao-do-brasil-e-dos-eua-2160476"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-23",
+   "f": "IstoÉ Dinheiro",
+   "r": "Prévia da inflação subiu de 0,22% em novembro para 0,67% em dezembro e acumula 5,08% em 2026; dólar abriu perto de R$ 5,66.",
+   "t": "IPCA-15 acelera para 0,67% em dezembro",
+   "u": "https://istoedinheiro.com.br/dolar-hoje-ipca-15-pib-pce-eua-23-12-2026"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-23",
+   "f": "Folha Agrícola",
+   "r": "Março/27 subiu 0,50 centavo, a 90,10 ¢/lb, na terça; EUA beneficiaram 9,49 milhões de fardos até 15/12, abaixo do ciclo anterior.",
+   "t": "Algodão recupera parte das perdas e fecha em alta na ICE de Nova York",
+   "u": "https://folhaagricola.com.br/2026/12/23/algodao-fecha-em-alta-em-nova-york-nesta-3a-feira-apos-perdas-da-sessao-anterior/"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-23",
+   "f": "Infobae",
+   "r": "Moeda europeia iniciou a quarta com alta de 0,06%, acumulando queda de 1,75% na última semana.",
+   "t": "Euro abre o dia perto de R$ 6,03 no Brasil",
+   "u": "https://www.infobae.com/noticias/2026/12/23/precio-del-euro-hoy-en-brasil-cotizacion-de-apertura-del-23-de-diciembre/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-22",
+   "f": "Notícias Agrícolas",
+   "r": "Dados da Secex até a terceira semana do mês mostram média diária de embarques de pluma 11,3% menor.",
+   "t": "Ritmo diário de exportação de algodão cai 11,3% em dezembro",
+   "u": "https://www.noticiasagricolas.com.br/noticia/433413"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-22",
+   "f": "NX1 (Portal do Agronegócio)",
+   "r": "Março/27 recuou para 89,60 ¢/lb na segunda; Cepea vê preços internos sustentados por oferta restrita e liquidez menor no fim de ano.",
+   "t": "Pluma segue firme no Brasil apesar da queda de 2,4% em Nova York",
+   "u": "https://nx1.com.br/2026/12/22/algodao-cai-24-em-nova-york-mas-precos-seguem-firmes-no-mercado-brasileiro-com-oferta-restrita-e-menor-liquidez/"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-22",
+   "f": "SpaceMoney",
+   "r": "Acordo homologado por Toffoli adia cobrança de CBS, IBS e Seletivo para 1º/3/2027; Dino levou o caso ao plenário presencial.",
+   "t": "Adiamento da reforma tributária para março vai ao plenário do STF",
+   "u": "https://www.spacemoney.com.br/economia/dolar-hoje/dolar-reforma-adiada-ipca-15"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-22",
+   "f": "SpaceMoney",
+   "r": "Bolsa fechou a 165.945 pontos, devolvendo parte dos ganhos das quatro sessões anteriores, pressionada por Nova York.",
+   "t": "Ibovespa cai 0,86% e encerra a terça perto dos 166 mil pontos",
+   "u": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-22-12-2026"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-21",
+   "f": "CompreRural (Imea)",
+   "r": "Mato Grosso semeou 0,47% dos 1,44 milhão de hectares previstos; Imea estima 310 arrobas/ha e produção 1,5% menor.",
+   "t": "Plantio do algodão 2026/27 começa em Mato Grosso",
+   "u": "https://comprerural.com/mato-grosso-inicia-plantio-do-algodao-da-safra-2026-27-revela-imea"
+  }
+ ]
 }
