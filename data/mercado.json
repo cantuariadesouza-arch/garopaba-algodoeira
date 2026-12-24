@@ -1,5 +1,5 @@
 {
- "atualizado": "24/12/2026 17:18",
+ "atualizado": "24/12/2026 19:14",
  "esalq": [
   {
    "d": "2026-11-03",
@@ -285,7 +285,7 @@
   },
   {
    "d": "2026-12-24",
-   "v": 6.04
+   "v": 6.0765
   }
  ],
  "eurCom": [
@@ -348,10 +348,10 @@
  ],
  "fonte": {
   "esalq": "CEPEA/ESALQ 8 dias",
-  "eur": "Comercial (intradia)",
+  "eur": "PTAX BCB",
   "eurCom": "Comercial (fechamento)",
   "ice": "ICE NY Mar/27",
-  "usd": "Comercial (intradia)",
+  "usd": "PTAX BCB",
   "usdCom": "Comercial (fechamento)",
   "usdFut": "Futuro B3 WDO Jan/27"
  },
@@ -667,9 +667,13 @@
   {
    "d": "2026-12-23",
    "v": 25028.96
+  },
+  {
+   "d": "2026-12-24",
+   "v": 25187.15
   }
  ],
- "nota": "Véspera de Natal: B3 sem pregão; dólar e euro mostram a abertura de hoje e NY o fechamento do pregão encurtado. ESALQ de 24/12 ainda não divulgado.",
+ "nota": "Véspera de Natal: B3 sem pregão (sem Ibovespa, dólar futuro e fechamento comercial). ESALQ de 24/12 ainda não divulgado; nova tentativa amanhã às 7h.",
  "selic": 13.75,
  "selicData": "2026-11-04",
  "sp500": [
@@ -776,6 +780,10 @@
   {
    "d": "2026-12-23",
    "v": 7378.44
+  },
+  {
+   "d": "2026-12-24",
+   "v": 7430.92
   }
  ],
  "usd": [
@@ -925,7 +933,7 @@
   },
   {
    "d": "2026-12-24",
-   "v": 5.6544
+   "v": 5.6779
   }
  ],
  "usdCom": [
@@ -1060,5 +1068,5 @@
    "v": 5.7735
   }
  ],
- "verificado": "24/12 18:38"
+ "verificado": "24/12 19:14"
 }

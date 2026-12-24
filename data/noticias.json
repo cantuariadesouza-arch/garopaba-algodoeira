@@ -1,20 +1,28 @@
 {
  "itens": [
   {
+   "c": "Câmbio",
+   "d": "2026-12-24",
+   "f": "TradeMap",
+   "r": "Banco Central divulgou PTAX antecipada; euro PTAX subiu para R$ 6,0765 em sessão de liquidez reduzida e sem pregão na B3.",
+   "t": "PTAX do dólar sobe 0,37% e fecha a R$ 5,6779 na véspera de Natal",
+   "u": "https://trademap.com.br/noticias/news-8747599"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-24",
+   "f": "N-Globe (Reuters)",
+   "r": "Nasdaq avançou 0,63%, a 25.187 pontos, e S&P 500 subiu 0,71%, a 7.430 pontos, após EUA e China estenderem trégua por seis meses.",
+   "t": "Wall Street sobe no pregão curto de Natal com extensão da trégua comercial",
+   "u": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
+  },
+  {
    "c": "Algodão",
    "d": "2026-12-24",
    "f": "Pro Farmer",
    "r": "Março/27 fechou a 88,19 ¢/lb, perto da mínima do dia e no menor nível em duas semanas; recuo semanal de 3,63 centavos.",
    "t": "Algodão cai 1,26 centavo em NY no pregão curto de véspera de Natal",
    "u": "https://www.profarmer.com/news/after-bell/after-bell-grains-tick-lower-holiday-shortened-session"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-24",
-   "f": "Jovem Pan (Reuters)",
-   "r": "Moeda americana começou a quinta subindo 0,16%, a R$ 5,6544, em sessão de liquidez reduzida e sem pregão na B3.",
-   "t": "Dólar abre a véspera de Natal em leve alta, a R$ 5,65",
-   "u": "https://jovempan.com.br/economia/dolar-abre-24-12-2026/"
   },
   {
    "c": "Economia",
@@ -47,14 +55,6 @@
    "r": "Contrato março/27 caiu 0,65 centavo na quarta; média do algodão disponível nos EUA também recuou, para 85,41 ¢/lb.",
    "t": "Algodão recua em Nova York e março/27 fecha a 89,45 ¢/lb",
    "u": "https://www.indexbox.io/blog/us-cotton-spot-prices-fall-on-dec-23-as-most-ice-futures-decline/"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-23",
-   "f": "TMC",
-   "r": "Moeda americana terminou a quarta em R$ 5,65, queda de 0,10%, oscilando entre R$ 5,64 e R$ 5,67; na semana recua 0,22%.",
-   "t": "Dólar encerra o dia em leve baixa, a R$ 5,65",
-   "u": "https://tmc.com.br/economia/dolar-hoje-cotacao-23-12-2026/"
   },
   {
    "c": "Algodão",
