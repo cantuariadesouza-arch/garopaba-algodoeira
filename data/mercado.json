@@ -669,7 +669,7 @@
    "v": 25028.96
   }
  ],
- "nota": "Véspera de Natal: B3 sem pregão; dólar, euro e NY mostram os valores das 10:17 (pregão de NY encerra mais cedo).",
+ "nota": "Véspera de Natal: B3 sem pregão e pouca negociação; dólar, euro e NY mostram os últimos valores confirmados (10:17). Pregão de NY encerra mais cedo.",
  "selic": 13.75,
  "selicData": "2026-11-04",
  "sp500": [
@@ -1060,5 +1060,5 @@
    "v": 5.7735
   }
  ],
- "verificado": "24/12 11:17"
+ "verificado": "24/12 11:43"
 }
