@@ -1,6 +1,14 @@
 {
  "itens": [
   {
+   "c": "Algodão",
+   "d": "2026-12-24",
+   "f": "Folha Agrícola",
+   "r": "Vendas semanais da safra 2026/27 nos EUA somaram 55,7 mil fardos, o segundo menor volume do ano comercial; embarques caíram 7,5%.",
+   "t": "Demanda externa fraca pelo algodão americano pesa na Bolsa de Nova York",
+   "u": "https://folhaagricola.com.br/2026/12/24/algodao-fecha-em-queda-em-ny-com-vendas-semanais-dos-eua-em-baixa/"
+  },
+  {
    "c": "Câmbio",
    "d": "2026-12-24",
    "f": "TradeMap",
@@ -71,14 +79,6 @@
    "r": "Dados da Secex até a terceira semana do mês mostram média diária de embarques de pluma 11,3% menor.",
    "t": "Ritmo diário de exportação de algodão cai 11,3% em dezembro",
    "u": "https://www.noticiasagricolas.com.br/noticia/433413"
-  },
-  {
-   "c": "Algodão",
-   "d": "2026-12-22",
-   "f": "NX1 (Portal do Agronegócio)",
-   "r": "Março/27 recuou para 89,60 ¢/lb na segunda; Cepea vê preços internos sustentados por oferta restrita e liquidez menor no fim de ano.",
-   "t": "Pluma segue firme no Brasil apesar da queda de 2,4% em Nova York",
-   "u": "https://nx1.com.br/2026/12/22/algodao-cai-24-em-nova-york-mas-precos-seguem-firmes-no-mercado-brasileiro-com-oferta-restrita-e-menor-liquidez/"
   }
  ]
 }
