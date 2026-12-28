@@ -1,1 +1,84 @@
-{"itens": [{"c": "Câmbio", "d": "2026-12-28", "f": "CNN Brasil", "r": "Às 9h55 o dólar à vista subia 0,43%, a R$ 5,6729, com aversão a risco após ataque americano a Cuba; Ibovespa recuava.", "t": "Dólar sobe e Ibovespa cai com tensão após ofensiva dos EUA em Cuba", "u": "https://www.cnnbrasil.com.br/economia/money/mercado/ibovespa-dolar-hoje-28-dezembr-2026/"}, {"c": "Economia", "d": "2026-12-28", "f": "Exame", "r": "Mercado subiu a projeção do IPCA de 2026 e cortou o PIB para 1,67%; Selic de 2027 segue em 12,75% e dólar em R$ 5,68.", "t": "Último Focus do ano eleva inflação de 2026 para 5,21%", "u": "https://exame.com/economia/boletim-focus-mercado-eleva-previsao-de-inflacao-de-2026-para-521/"}, {"c": "Economia", "d": "2026-12-28", "f": "ABC News (AP)", "r": "Trump anunciou bombardeio a instalações militares em Havana; futuros do S&P 500 caíram 0,6% e o Brent subiu para cerca de US$ 88.", "t": "Ataques dos EUA a Cuba derrubam futuros de Wall Street e mexem com petróleo", "u": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695"}, {"c": "Algodão", "d": "2026-12-24", "f": "Folha Agrícola", "r": "Vendas semanais da safra 2026/27 nos EUA somaram 55,7 mil fardos, o segundo menor volume do ano comercial; embarques caíram 7,5%.", "t": "Demanda externa fraca pelo algodão americano pesa na Bolsa de Nova York", "u": "https://folhaagricola.com.br/2026/12/24/algodao-fecha-em-queda-em-ny-com-vendas-semanais-dos-eua-em-baixa/"}, {"c": "Algodão", "d": "2026-12-24", "f": "Pro Farmer", "r": "Março/27 fechou a 88,19 ¢/lb, perto da mínima do dia e no menor nível em duas semanas; recuo semanal de 3,63 centavos.", "t": "Algodão cai 1,26 centavo em NY no pregão curto de véspera de Natal", "u": "https://www.profarmer.com/news/after-bell/after-bell-grains-tick-lower-holiday-shortened-session"}, {"c": "Câmbio", "d": "2026-12-24", "f": "TradeMap", "r": "Banco Central divulgou PTAX antecipada; euro PTAX subiu para R$ 6,0765 em sessão de liquidez reduzida e sem pregão na B3.", "t": "PTAX do dólar sobe 0,37% e fecha a R$ 5,6779 na véspera de Natal", "u": "https://trademap.com.br/noticias/news-8747599"}, {"c": "Algodão", "d": "2026-12-23", "f": "Safras & Mercado", "r": "Petróleo caro tornou a fibra mais competitiva; pluma na indústria paulista chega perto de R$ 4,60/lp, contra R$ 3,51 há um ano.", "t": "2026 foi ano favorável para vender algodão, com alta de quase 30% em NY", "u": "https://safras.com.br/algodao-tem-2026-favoravel-a-comercializacao-com-recuperacao-das-cotacoes-acima-das-expectativas-iniciais-dos-produtores"}, {"c": "Algodão", "d": "2026-12-23", "f": "IndexBox (USDA)", "r": "Contrato março/27 caiu 0,65 centavo na quarta; média do algodão disponível nos EUA também recuou, para 85,41 ¢/lb.", "t": "Algodão recua em Nova York e março/27 fecha a 89,45 ¢/lb", "u": "https://www.indexbox.io/blog/us-cotton-spot-prices-fall-on-dec-23-as-most-ice-futures-decline/"}, {"c": "Algodão", "d": "2026-12-23", "f": "Folha Agrícola", "r": "Março/27 subiu 0,50 centavo, a 90,10 ¢/lb, na terça; EUA beneficiaram 9,49 milhões de fardos até 15/12, abaixo do ciclo anterior.", "t": "Algodão recupera parte das perdas e fecha em alta na ICE de Nova York", "u": "https://folhaagricola.com.br/2026/12/23/algodao-fecha-em-alta-em-nova-york-nesta-3a-feira-apos-perdas-da-sessao-anterior/"}, {"c": "Algodão", "d": "2026-12-22", "f": "VG Notícias", "r": "Segundo o Cepea, cotações internas seguem sustentadas pelo mercado externo, apesar de negócios mais lentos antes das festas e da logística difícil.", "t": "Pluma termina dezembro com preços firmes e foco na exportação", "u": "https://www.vgnoticias.com.br/vgn-agro/algodao-encerra-dezembro-com-precos-firmes-e-negociacoes-voltadas-a-exportacao/156905"}]}
+{
+  "itens": [
+    {
+      "c": "Câmbio",
+      "d": "2026-12-28",
+      "f": "Piranot",
+      "r": "Banco Central fechou a PTAX do dia em R$ 5,6691, queda de 0,15% ante a véspera de Natal, mesmo com tensão externa.",
+      "t": "PTAX do dólar recua para R$ 5,6691 nesta segunda",
+      "u": "https://www.piranot.com.br/2026/12/28/noticias/economia/dolar-ptax-fecha-em-r-56691-nesta-segunda-feira-28-12-2026-veja-a/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-28",
+      "f": "CNN Brasil",
+      "r": "Às 9h55 o dólar à vista subia 0,43%, a R$ 5,6729, com aversão a risco após ataque americano a Cuba; Ibovespa recuava.",
+      "t": "Dólar sobe e Ibovespa cai com tensão após ofensiva dos EUA em Cuba",
+      "u": "https://www.cnnbrasil.com.br/economia/money/mercado/ibovespa-dolar-hoje-28-dezembr-2026/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-28",
+      "f": "Exame",
+      "r": "Mercado subiu a projeção do IPCA de 2026 e cortou o PIB para 1,67%; Selic de 2027 segue em 12,75% e dólar em R$ 5,68.",
+      "t": "Último Focus do ano eleva inflação de 2026 para 5,21%",
+      "u": "https://exame.com/economia/boletim-focus-mercado-eleva-previsao-de-inflacao-de-2026-para-521/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-28",
+      "f": "ABC News (AP)",
+      "r": "Trump anunciou bombardeio a instalações militares em Havana; futuros do S&P 500 caíram 0,6% e o Brent subiu para cerca de US$ 88.",
+      "t": "Ataques dos EUA a Cuba derrubam futuros de Wall Street e mexem com petróleo",
+      "u": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-24",
+      "f": "Folha Agrícola",
+      "r": "Vendas semanais da safra 2026/27 nos EUA somaram 55,7 mil fardos, o segundo menor volume do ano comercial; embarques caíram 7,5%.",
+      "t": "Demanda externa fraca pelo algodão americano pesa na Bolsa de Nova York",
+      "u": "https://folhaagricola.com.br/2026/12/24/algodao-fecha-em-queda-em-ny-com-vendas-semanais-dos-eua-em-baixa/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-24",
+      "f": "Pro Farmer",
+      "r": "Março/27 fechou a 88,19 ¢/lb, perto da mínima do dia e no menor nível em duas semanas; recuo semanal de 3,63 centavos.",
+      "t": "Algodão cai 1,26 centavo em NY no pregão curto de véspera de Natal",
+      "u": "https://www.profarmer.com/news/after-bell/after-bell-grains-tick-lower-holiday-shortened-session"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-24",
+      "f": "TradeMap",
+      "r": "Banco Central divulgou PTAX antecipada; euro PTAX subiu para R$ 6,0765 em sessão de liquidez reduzida e sem pregão na B3.",
+      "t": "PTAX do dólar sobe 0,37% e fecha a R$ 5,6779 na véspera de Natal",
+      "u": "https://trademap.com.br/noticias/news-8747599"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-23",
+      "f": "Safras & Mercado",
+      "r": "Petróleo caro tornou a fibra mais competitiva; pluma na indústria paulista chega perto de R$ 4,60/lp, contra R$ 3,51 há um ano.",
+      "t": "2026 foi ano favorável para vender algodão, com alta de quase 30% em NY",
+      "u": "https://safras.com.br/algodao-tem-2026-favoravel-a-comercializacao-com-recuperacao-das-cotacoes-acima-das-expectativas-iniciais-dos-produtores"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-23",
+      "f": "IndexBox (USDA)",
+      "r": "Contrato março/27 caiu 0,65 centavo na quarta; média do algodão disponível nos EUA também recuou, para 85,41 ¢/lb.",
+      "t": "Algodão recua em Nova York e março/27 fecha a 89,45 ¢/lb",
+      "u": "https://www.indexbox.io/blog/us-cotton-spot-prices-fall-on-dec-23-as-most-ice-futures-decline/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-23",
+      "f": "Folha Agrícola",
+      "r": "Março/27 subiu 0,50 centavo, a 90,10 ¢/lb, na terça; EUA beneficiaram 9,49 milhões de fardos até 15/12, abaixo do ciclo anterior.",
+      "t": "Algodão recupera parte das perdas e fecha em alta na ICE de Nova York",
+      "u": "https://folhaagricola.com.br/2026/12/23/algodao-fecha-em-alta-em-nova-york-nesta-3a-feira-apos-perdas-da-sessao-anterior/"
+    }
+  ]
+}
