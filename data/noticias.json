@@ -1,1 +1,84 @@
-{"itens": [{"c": "Câmbio", "d": "2026-12-29", "f": "Piranot", "r": "Boletim do Banco Central fixou a PTAX de venda do dólar em R$ 5,6797 nesta terça, perto do nível da véspera.", "t": "PTAX do dólar fica em R$ 5,68 nesta terça-feira", "u": "https://www.piranot.com.br/2026/12/29/noticias/economia/dolar-ptax-fecha-em-r-56797-nesta-terca-feira-29-12-2026-veja-a/"}, {"c": "Câmbio", "d": "2026-12-29", "f": "DCI", "r": "Por volta das 11h o dólar era negociado a R$ 5,681 (+0,04%), enquanto a Bolsa subia com a taxa de desemprego em 5%, menor nível da série.", "t": "Dólar fica perto de R$ 5,68 e Bolsa sobe com desemprego recorde de baixa", "u": "https://www.dci.com.br/economia/dolar-hoje/dolar-hoje-fica-perto-de-r-568-e-bolsa-sobe-com-desemprego-no-menor-nivel-historico/"}, {"c": "Algodão", "d": "2026-12-29", "f": "Mais Soja (Cepea)", "r": "Indicador Cepea/Esalq subiu 32,4% no ano até 23/12; embarques somaram 3,24 milhões de toneladas, recorde, mas média real ficou 0,7% abaixo de 2025.", "t": "Retrospectiva 2026: pluma se recupera com exportação recorde e alta externa", "u": "https://maissoja.com.br/retro-2026-algodao-cepea-precos-se-recuperam-com-exportacoes-recordes-e-valorizacao-externa/"}, {"c": "Algodão", "d": "2026-12-29", "f": "Folha Agrícola", "r": "Março/27 fechou a 84,19 ¢/lb (-4,54%) com realização de lucros dos fundos, que tinham a maior posição comprada em 14 semanas.", "t": "Liquidação de fundos derruba algodão mais de 4% em Nova York", "u": "https://folhaagricola.com.br/2026/12/29/algodao-despenca-mais-de-4-em-nova-york-nesta-2a-feira-com-movimento-de-liquidacao/"}, {"c": "Economia", "d": "2026-12-29", "f": "BM&C News", "r": "Agenda traz primário do Governo Central de novembro (mediana: déficit de R$ 9,5 bi), Pnad com desemprego esperado em 5,0% e IGP-M de dezembro.", "t": "Resultado fiscal, desemprego e Cuba no radar do mercado", "u": "https://bmcnews.com.br/economia/fiscal-emprego-cuba-pautam-agenda-dia-mercados/"}, {"c": "Economia", "d": "2026-12-29", "f": "The Rio Times", "r": "Prévia da inflação subiu 0,67% em dezembro e 5,08% em 12 meses, acima do teto; Selic segue em 13,75%.", "t": "IPCA-15 passa de 5% em 12 meses após queda do PIB", "u": "https://www.riotimesonline.com/the-big-read-brazil-29-december-2026"}, {"c": "Algodão", "d": "2026-12-28", "f": "Pro Farmer", "r": "Contrato março caiu os 400 pontos do limite diário e fechou a 84,19 ¢/lb, mínima em quatro semanas; limite de terça sobe para 500 pontos.", "t": "Algodão despenca no limite de baixa em Nova York", "u": "https://www.profarmer.com/news/after-bell/after-bell-cotton-sees-limit-down-day"}, {"c": "Câmbio", "d": "2026-12-28", "f": "Investing.com (Reuters)", "r": "Dólar à vista subiu 0,56% e fechou a R$ 5,6806 na venda, pressionado pela tensão após o ataque dos EUA a Cuba.", "t": "Dólar fecha em alta ante o real após ofensiva americana em Cuba", "u": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-056-a-r56806-na-venda-2161855"}, {"c": "Algodão", "d": "2026-12-28", "f": "TheFly / TipRanks", "r": "Março/27 caía 4,5%, a 84,19 ¢/lb, depois de Trump dizer que o aumento planejado das compras agrícolas chinesas acabou; soja e milho também recuaram.", "t": "Algodão lidera queda das commodities agrícolas após post de Trump sobre a China", "u": "https://www.tipranks.com/news/the-fly-commod/cotton-leads-farm-futures-lower-after-trump-china-post"}, {"c": "Economia", "d": "2026-12-28", "f": "InfoMoney", "r": "Último Focus do ano subiu a projeção do IPCA de 2026 e manteve a Selic esperada em 12,75%; PIB projetado foi cortado.", "t": "Focus eleva inflação de 2026 e mantém projeção de Selic", "u": "https://infomoney.com.br/economia/focus-mercado-eleva-projecao-de-inflacao-para-2026-e-mantem-selic-em-1275"}]}
+{
+  "itens": [
+    {
+      "c": "Câmbio",
+      "d": "2026-12-29",
+      "f": "Piranot",
+      "r": "Boletim do Banco Central fixou a PTAX de venda do dólar em R$ 5,6797 nesta terça, perto do nível da véspera.",
+      "t": "PTAX do dólar fica em R$ 5,68 nesta terça-feira",
+      "u": "https://www.piranot.com.br/2026/12/29/noticias/economia/dolar-ptax-fecha-em-r-56797-nesta-terca-feira-29-12-2026-veja-a/"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-29",
+      "f": "DCI",
+      "r": "Por volta das 11h o dólar era negociado a R$ 5,681 (+0,04%), enquanto a Bolsa subia com a taxa de desemprego em 5%, menor nível da série.",
+      "t": "Dólar fica perto de R$ 5,68 e Bolsa sobe com desemprego recorde de baixa",
+      "u": "https://www.dci.com.br/economia/dolar-hoje/dolar-hoje-fica-perto-de-r-568-e-bolsa-sobe-com-desemprego-no-menor-nivel-historico/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-29",
+      "f": "Mais Soja (Cepea)",
+      "r": "Indicador Cepea/Esalq subiu 32,4% no ano até 23/12; embarques somaram 3,24 milhões de toneladas, recorde, mas média real ficou 0,7% abaixo de 2025.",
+      "t": "Retrospectiva 2026: pluma se recupera com exportação recorde e alta externa",
+      "u": "https://maissoja.com.br/retro-2026-algodao-cepea-precos-se-recuperam-com-exportacoes-recordes-e-valorizacao-externa/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-29",
+      "f": "Folha Agrícola",
+      "r": "Março/27 fechou a 84,19 ¢/lb (-4,54%) com realização de lucros dos fundos, que tinham a maior posição comprada em 14 semanas.",
+      "t": "Liquidação de fundos derruba algodão mais de 4% em Nova York",
+      "u": "https://folhaagricola.com.br/2026/12/29/algodao-despenca-mais-de-4-em-nova-york-nesta-2a-feira-com-movimento-de-liquidacao/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-29",
+      "f": "BM&C News",
+      "r": "Agenda traz primário do Governo Central de novembro (mediana: déficit de R$ 9,5 bi), Pnad com desemprego esperado em 5,0% e IGP-M de dezembro.",
+      "t": "Resultado fiscal, desemprego e Cuba no radar do mercado",
+      "u": "https://bmcnews.com.br/economia/fiscal-emprego-cuba-pautam-agenda-dia-mercados/"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-29",
+      "f": "The Rio Times",
+      "r": "Prévia da inflação subiu 0,67% em dezembro e 5,08% em 12 meses, acima do teto; Selic segue em 13,75%.",
+      "t": "IPCA-15 passa de 5% em 12 meses após queda do PIB",
+      "u": "https://www.riotimesonline.com/the-big-read-brazil-29-december-2026"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-28",
+      "f": "Pro Farmer",
+      "r": "Contrato março caiu os 400 pontos do limite diário e fechou a 84,19 ¢/lb, mínima em quatro semanas; limite de terça sobe para 500 pontos.",
+      "t": "Algodão despenca no limite de baixa em Nova York",
+      "u": "https://www.profarmer.com/news/after-bell/after-bell-cotton-sees-limit-down-day"
+    },
+    {
+      "c": "Câmbio",
+      "d": "2026-12-28",
+      "f": "Investing.com (Reuters)",
+      "r": "Dólar à vista subiu 0,56% e fechou a R$ 5,6806 na venda, pressionado pela tensão após o ataque dos EUA a Cuba.",
+      "t": "Dólar fecha em alta ante o real após ofensiva americana em Cuba",
+      "u": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-056-a-r56806-na-venda-2161855"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-28",
+      "f": "TheFly / TipRanks",
+      "r": "Março/27 caía 4,5%, a 84,19 ¢/lb, depois de Trump dizer que o aumento planejado das compras agrícolas chinesas acabou; soja e milho também recuaram.",
+      "t": "Algodão lidera queda das commodities agrícolas após post de Trump sobre a China",
+      "u": "https://www.tipranks.com/news/the-fly-commod/cotton-leads-farm-futures-lower-after-trump-china-post"
+    },
+    {
+      "c": "Economia",
+      "d": "2026-12-28",
+      "f": "InfoMoney",
+      "r": "Último Focus do ano subiu a projeção do IPCA de 2026 e manteve a Selic esperada em 12,75%; PIB projetado foi cortado.",
+      "t": "Focus eleva inflação de 2026 e mantém projeção de Selic",
+      "u": "https://infomoney.com.br/economia/focus-mercado-eleva-projecao-de-inflacao-para-2026-e-mantem-selic-em-1275"
+    }
+  ]
+}
