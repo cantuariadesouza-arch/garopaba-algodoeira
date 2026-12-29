@@ -1,6 +1,14 @@
 {
  "itens": [
   {
+   "c": "Câmbio",
+   "d": "2026-12-29",
+   "f": "DCI",
+   "r": "Por volta das 11h o dólar era negociado a R$ 5,681 (+0,04%), enquanto a Bolsa subia com a taxa de desemprego em 5%, menor nível da série.",
+   "t": "Dólar fica perto de R$ 5,68 e Bolsa sobe com desemprego recorde de baixa",
+   "u": "https://www.dci.com.br/economia/dolar-hoje/dolar-hoje-fica-perto-de-r-568-e-bolsa-sobe-com-desemprego-no-menor-nivel-historico/"
+  },
+  {
    "c": "Algodão",
    "d": "2026-12-29",
    "f": "Mais Soja (Cepea)",
@@ -71,14 +79,6 @@
    "r": "Último Focus do ano subiu a projeção do IPCA de 2026 e manteve a Selic esperada em 12,75%; PIB projetado foi cortado.",
    "t": "Focus eleva inflação de 2026 e mantém projeção de Selic",
    "u": "https://infomoney.com.br/economia/focus-mercado-eleva-projecao-de-inflacao-para-2026-e-mantem-selic-em-1275"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-28",
-   "f": "ABC News (AP)",
-   "r": "Trump anunciou bombardeio a instalações militares em Havana; futuros do S&P 500 caíram 0,6% e o Brent subiu para cerca de US$ 88.",
-   "t": "Ataques dos EUA a Cuba derrubam futuros de Wall Street e mexem com petróleo",
-   "u": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695"
   }
  ]
 }
