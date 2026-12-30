@@ -1,1 +1,84 @@
-{"itens":[{"c":"Câmbio","d":"2026-12-30","f":"NC News","r":"Moeda americana subiu 0,92% no último pregão do ano, fechando a R$ 5,73; em dezembro avançou 2,91% e no ano 4,39%.","t":"Dólar encerra 2026 em alta, a R$ 5,73","u":"https://ncnews.com.br/2026/12/30/dolar-ibovespa-fechamento-2026/"},{"c":"Algodão","d":"2026-12-30","f":"Safras & Mercado","r":"Analista prevê que preços devolvam parte dos ganhos de 2026; contrato dez/27 em NY negocia cerca de 10 centavos abaixo do spot.","t":"El Niño mais fraco pode ampliar oferta mundial de algodão em 2027","u":"https://safras.com.br/enfraquecimento-do-el-nino-e-clima-mais-favoravel-podem-impulsionar-producao-mundial-de-algodao-em-2027"},{"c":"Câmbio","d":"2026-12-30","f":"Piranot","r":"Boletim do Banco Central das 13h fixou a PTAX de venda em R$ 5,6768, queda de 0,05%; euro PTAX ficou em R$ 6,0288.","t":"PTAX do dólar fecha o ano em R$ 5,6768","u":"https://www.piranot.com.br/2026/12/30/noticias/economia/dolar-ptax-fecha-em-r-56768-nesta-quarta-feira-30-12-2026-veja-a/"},{"c":"Câmbio","d":"2026-12-30","f":"Portal do Agronegócio","r":"Dólar comercial recuava 0,96%, a R$ 5,622, às 9h44 no último pregão do ano, com investidores atentos à ata do Fed.","t":"Dólar cai abaixo de R$ 5,63 no último pregão de 2026","u":"https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-cai-a-r-5-62-no-ultimo-pregao-de-2026-com-ata-do-fed-no-radar"},{"c":"Economia","d":"2026-12-30","f":"Portal Canaã","r":"Bolsa busca encerrar 2026 perto dos 168 mil pontos, em dia de queda do petróleo e do minério de ferro.","t":"Ibovespa tenta fechar o ano em 168 mil pontos com commodities em baixa","u":"https://portalcanaa.com.br/economia/mercado/acoes-hoje-30-12-ibovespa-tenta-fechar-o-ano-nos-168-mil-pontos-com-petroleo-e-minerio-em-queda/"},{"c":"Algodão","d":"2026-12-29","f":"Pro Farmer","r":"Março/27 recuou 116 pontos, a 83,03 ¢/lb, perto da mínima do dia, com nova venda técnica após o limite de baixa de segunda.","t":"Algodão estende queda em NY e marca mínima de quatro semanas","u":"https://www.profarmer.com/news/after-bell/after-bell-grains-rebound-despite-dollars-push-higher"},{"c":"Câmbio","d":"2026-12-29","f":"Antena 1 (Reuters)","r":"Moeda americana caiu 0,07% nesta terça e acumula alta de 3,42% em 2026; contrato futuro de janeiro também recuava.","t":"Dólar à vista fecha em leve baixa, a R$ 5,6766","u":"https://www.antena1.com.br/noticias/dolar-a-vista-fecha-em-baixa-de-007-a-r56766-na-venda"},{"c":"Algodão","d":"2026-12-29","f":"Mais Soja (Cepea)","r":"Indicador Cepea/Esalq subiu 32,4% no ano até 23/12; embarques somaram 3,24 milhões de toneladas, recorde, mas média real ficou 0,7% abaixo de 2025.","t":"Retrospectiva 2026: pluma se recupera com exportação recorde e alta externa","u":"https://maissoja.com.br/retro-2026-algodao-cepea-precos-se-recuperam-com-exportacoes-recordes-e-valorizacao-externa/"},{"c":"Algodão","d":"2026-12-29","f":"Folha Agrícola","r":"Março/27 fechou a 84,19 ¢/lb (-4,54%) com realização de lucros dos fundos, que tinham a maior posição comprada em 14 semanas.","t":"Liquidação de fundos derruba algodão mais de 4% em Nova York","u":"https://folhaagricola.com.br/2026/12/29/algodao-despenca-mais-de-4-em-nova-york-nesta-2a-feira-com-movimento-de-liquidacao/"},{"c":"Economia","d":"2026-12-29","f":"The Rio Times","r":"Prévia da inflação subiu 0,67% em dezembro e 5,08% em 12 meses, acima do teto; Selic segue em 13,75%.","t":"IPCA-15 passa de 5% em 12 meses após queda do PIB","u":"https://www.riotimesonline.com/the-big-read-brazil-29-december-2026"}]}
+{
+ "itens": [
+  {
+   "c": "Câmbio",
+   "d": "2026-12-30",
+   "f": "NC News",
+   "r": "Moeda americana subiu 0,92% no último pregão do ano, fechando a R$ 5,73; em dezembro avançou 2,91% e no ano 4,39%.",
+   "t": "Dólar encerra 2026 em alta, a R$ 5,73",
+   "u": "https://ncnews.com.br/2026/12/30/dolar-ibovespa-fechamento-2026/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-30",
+   "f": "Safras & Mercado",
+   "r": "Analista prevê que preços devolvam parte dos ganhos de 2026; contrato dez/27 em NY negocia cerca de 10 centavos abaixo do spot.",
+   "t": "El Niño mais fraco pode ampliar oferta mundial de algodão em 2027",
+   "u": "https://safras.com.br/enfraquecimento-do-el-nino-e-clima-mais-favoravel-podem-impulsionar-producao-mundial-de-algodao-em-2027"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-30",
+   "f": "Piranot",
+   "r": "Boletim do Banco Central das 13h fixou a PTAX de venda em R$ 5,6768, queda de 0,05%; euro PTAX ficou em R$ 6,0288.",
+   "t": "PTAX do dólar fecha o ano em R$ 5,6768",
+   "u": "https://www.piranot.com.br/2026/12/30/noticias/economia/dolar-ptax-fecha-em-r-56768-nesta-quarta-feira-30-12-2026-veja-a/"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-30",
+   "f": "Portal do Agronegócio",
+   "r": "Dólar comercial recuava 0,96%, a R$ 5,622, às 9h44 no último pregão do ano, com investidores atentos à ata do Fed.",
+   "t": "Dólar cai abaixo de R$ 5,63 no último pregão de 2026",
+   "u": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-cai-a-r-5-62-no-ultimo-pregao-de-2026-com-ata-do-fed-no-radar"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-30",
+   "f": "Portal Canaã",
+   "r": "Bolsa busca encerrar 2026 perto dos 168 mil pontos, em dia de queda do petróleo e do minério de ferro.",
+   "t": "Ibovespa tenta fechar o ano em 168 mil pontos com commodities em baixa",
+   "u": "https://portalcanaa.com.br/economia/mercado/acoes-hoje-30-12-ibovespa-tenta-fechar-o-ano-nos-168-mil-pontos-com-petroleo-e-minerio-em-queda/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-29",
+   "f": "Pro Farmer",
+   "r": "Março/27 recuou 116 pontos, a 83,03 ¢/lb, perto da mínima do dia, com nova venda técnica após o limite de baixa de segunda.",
+   "t": "Algodão estende queda em NY e marca mínima de quatro semanas",
+   "u": "https://www.profarmer.com/news/after-bell/after-bell-grains-rebound-despite-dollars-push-higher"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-29",
+   "f": "Antena 1 (Reuters)",
+   "r": "Moeda americana caiu 0,07% nesta terça e acumula alta de 3,42% em 2026; contrato futuro de janeiro também recuava.",
+   "t": "Dólar à vista fecha em leve baixa, a R$ 5,6766",
+   "u": "https://www.antena1.com.br/noticias/dolar-a-vista-fecha-em-baixa-de-007-a-r56766-na-venda"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-29",
+   "f": "Mais Soja (Cepea)",
+   "r": "Indicador Cepea/Esalq subiu 32,4% no ano até 23/12; embarques somaram 3,24 milhões de toneladas, recorde, mas média real ficou 0,7% abaixo de 2025.",
+   "t": "Retrospectiva 2026: pluma se recupera com exportação recorde e alta externa",
+   "u": "https://maissoja.com.br/retro-2026-algodao-cepea-precos-se-recuperam-com-exportacoes-recordes-e-valorizacao-externa/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-29",
+   "f": "Folha Agrícola",
+   "r": "Março/27 fechou a 84,19 ¢/lb (-4,54%) com realização de lucros dos fundos, que tinham a maior posição comprada em 14 semanas.",
+   "t": "Liquidação de fundos derruba algodão mais de 4% em Nova York",
+   "u": "https://folhaagricola.com.br/2026/12/29/algodao-despenca-mais-de-4-em-nova-york-nesta-2a-feira-com-movimento-de-liquidacao/"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-29",
+   "f": "The Rio Times",
+   "r": "Prévia da inflação subiu 0,67% em dezembro e 5,08% em 12 meses, acima do teto; Selic segue em 13,75%.",
+   "t": "IPCA-15 passa de 5% em 12 meses após queda do PIB",
+   "u": "https://www.riotimesonline.com/the-big-read-brazil-29-december-2026"
+  }
+ ]
+}
