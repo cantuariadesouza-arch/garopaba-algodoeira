@@ -1,6 +1,22 @@
 {
  "itens": [
   {
+   "c": "Câmbio",
+   "d": "2026-12-30",
+   "f": "Jovem Pan",
+   "r": "Moeda americana abriu a quarta-feira subindo 0,71%, cotada a R$ 5,7138 no mercado à vista.",
+   "t": "Dólar abre quarta-feira em alta, acima de R$ 5,71",
+   "u": "https://jovempan.com.br/economia/dolar-abre-30-12-2026/"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-30",
+   "f": "Portal Canaã",
+   "r": "Bolsa busca encerrar 2026 perto dos 168 mil pontos, em dia de queda do petróleo e do minério de ferro.",
+   "t": "Ibovespa tenta fechar o ano em 168 mil pontos com commodities em baixa",
+   "u": "https://portalcanaa.com.br/economia/mercado/acoes-hoje-30-12-ibovespa-tenta-fechar-o-ano-nos-168-mil-pontos-com-petroleo-e-minerio-em-queda/"
+  },
+  {
    "c": "Algodão",
    "d": "2026-12-29",
    "f": "Pro Farmer",
@@ -63,22 +79,6 @@
    "r": "Contrato março caiu os 400 pontos do limite diário e fechou a 84,19 ¢/lb, mínima em quatro semanas; limite de terça sobe para 500 pontos.",
    "t": "Algodão despenca no limite de baixa em Nova York",
    "u": "https://www.profarmer.com/news/after-bell/after-bell-cotton-sees-limit-down-day"
-  },
-  {
-   "c": "Câmbio",
-   "d": "2026-12-28",
-   "f": "Investing.com (Reuters)",
-   "r": "Dólar à vista subiu 0,56% e fechou a R$ 5,6806 na venda, pressionado pela tensão após o ataque dos EUA a Cuba.",
-   "t": "Dólar fecha em alta ante o real após ofensiva americana em Cuba",
-   "u": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-056-a-r56806-na-venda-2161855"
-  },
-  {
-   "c": "Economia",
-   "d": "2026-12-28",
-   "f": "InfoMoney",
-   "r": "Último Focus do ano subiu a projeção do IPCA de 2026 e manteve a Selic esperada em 12,75%; PIB projetado foi cortado.",
-   "t": "Focus eleva inflação de 2026 e mantém projeção de Selic",
-   "u": "https://infomoney.com.br/economia/focus-mercado-eleva-projecao-de-inflacao-para-2026-e-mantem-selic-em-1275"
   }
  ]
 }
