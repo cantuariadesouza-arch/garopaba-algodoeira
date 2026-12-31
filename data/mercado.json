@@ -729,7 +729,7 @@
       "v": 24729.82
     }
   ],
-  "nota": "ESALQ de 30/12 ainda não divulgado; nova tentativa amanhã às 7h. Sem confirmação do ajuste de NY (30/12), do dólar futuro e do euro comercial de 29 e 30/12.",
+  "nota": "ESALQ de 30/12 ainda não divulgado.",
   "selic": 13.75,
   "selicData": "2026-11-04",
   "sp500": [
@@ -1160,5 +1160,5 @@
       "v": 5.7735
     }
   ],
-  "verificado": "30/12 19:40"
+  "verificado": "31/12 06:54"
 }
