@@ -745,7 +745,7 @@
    "v": 24493.17
   }
  ],
- "nota": "Sem câmbio nem B3 em 31/12 (dólar e euro mostram 30/12); ESALQ de 31/12 ainda não divulgado; nova tentativa amanhã às 7h; dólar futuro sem fechamento confirmado desde 16/12.",
+ "nota": "ESALQ de 31/12 ainda não divulgado.",
  "selic": 13.75,
  "selicData": "2026-11-04",
  "sp500": [
@@ -1180,5 +1180,5 @@
    "v": 5.7735
   }
  ],
- "verificado": "31/12 19:25"
+ "verificado": "01/01 06:54"
 }
