@@ -3,6 +3,14 @@
     {
       "c": "Algodão",
       "d": "2026-12-31",
+      "f": "Folha Agrícola",
+      "r": "Futuros em NY voltaram a subir após duas sessões de perdas; no Brasil, exportações recordes de 3,24 milhões de toneladas sustentam a pluma.",
+      "t": "Algodão retoma alta em Nova York depois de fortes quedas",
+      "u": "https://folhaagricola.com.br/2026/12/31/algodao-sobe-em-nova-york-apos-duas-sessoes-de-fortes-perdas/"
+    },
+    {
+      "c": "Algodão",
+      "d": "2026-12-31",
       "f": "Paraná Urgente",
       "r": "Contrato março/27 encerrou o ano a 84,32 centavos por libra-peso; cacau, café e açúcar também oscilaram na ICE.",
       "t": "Algodão recua 0,22% em NY no último pregão de 2026",
@@ -71,14 +79,6 @@
       "r": "Analista prevê que preços devolvam parte dos ganhos de 2026; contrato dez/27 em NY negocia cerca de 10 centavos abaixo do spot.",
       "t": "El Niño mais fraco pode ampliar oferta mundial de algodão em 2027",
       "u": "https://safras.com.br/enfraquecimento-do-el-nino-e-clima-mais-favoravel-podem-impulsionar-producao-mundial-de-algodao-em-2027"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-28",
-      "f": "Bloomberg Línea",
-      "r": "Último Focus de 2026 aponta Selic de 12,75% no fim de 2027, IPCA de 5,38% e dólar a R$ 5,55.",
-      "t": "Mercado projeta Selic a 12,75% e dólar a R$ 5,55 em 2027",
-      "u": "https://www.bloomberglinea.com.br/brasil/em-ultimo-boletim-focus-do-ano-economistas-projetam-selic-em-1275-em-2027/"
     }
   ]
 }
