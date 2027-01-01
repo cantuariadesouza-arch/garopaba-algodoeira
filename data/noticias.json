@@ -1,84 +1,84 @@
 {
-  "itens": [
-    {
-      "c": "Algodão",
-      "d": "2026-12-31",
-      "f": "Paraná Urgente",
-      "r": "Contrato março/27 encerrou o ano a 84,32 centavos por libra-peso; cacau, café e açúcar também oscilaram na ICE.",
-      "t": "Algodão recua 0,22% em NY no último pregão de 2026",
-      "u": "https://www.paranaurgente.com.br/noticia/bolsa-de-nova-york-encerra-o-ano-de-2026-com-variacoes-nas-commodities-agricolas"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-31",
-      "f": "CenárioMT",
-      "r": "Indicador Cepea/Esalq subiu 32,4% no ano até 23/12; exportações de 3,24 milhões de toneladas até dezembro superam todo o volume de 2025.",
-      "t": "Pluma valoriza 32,4% em 2026 mesmo com safra recorde",
-      "u": "https://cenariomt.com.br/agro/preco-do-algodao-acumula-alta-de-324-em-2026-apesar-de-producao-recorde/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-31",
-      "f": "The Motley Fool",
-      "r": "S&P 500 recuou 0,9% e Nasdaq 0,96%; petróleo subiu cerca de 6% com temor de ataques dos EUA ao Irã e tarifa sobre cobre.",
-      "t": "Wall Street cai no último pregão de 2026 com petróleo em forte alta",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-31",
-      "f": "Price Futures Group",
-      "r": "Contrato março/27 recuperou-se na quarta, mas a tendência gráfica segue de baixa; suportes em 82,00 e 80,90 centavos.",
-      "t": "Algodão em NY mantém viés de baixa apesar de repique",
-      "u": "https://blog.pricegroup.com/2026/12/31/softs-report-12-31-2026/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-30",
-      "f": "Sim Notícias (CNN Brasil)",
-      "r": "Contrato março/27 recuperou parte das perdas recentes na quarta; café também avançou, enquanto o cacau caiu mais de 3%.",
-      "t": "Algodão sobe 1,78% em Nova York e fecha a 84,51 centavos",
-      "u": "https://simnoticias.com.br/cnn-brasil/cacau-cai-mais-de-3-em-nova-york-cafe-e-algodao-sobem/"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-30",
-      "f": "Investing.com (Reuters)",
-      "r": "Moeda americana acumulou alta de 4,34% no ano; PTAX de venda ficou em R$ 5,6768 e o contrato futuro de fevereiro subia perto de 1%.",
-      "t": "Dólar sobe 0,89% no último pregão e fecha 2026 a R$ 5,7270",
-      "u": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-089-a-r57270-na-venda-2162982"
-    },
-    {
-      "c": "Câmbio",
-      "d": "2026-12-30",
-      "f": "Jornal de Brasília",
-      "r": "Dólar acumulou alta de 3,17% no ano pela PTAX; sem mercado nem expediente bancário ao público no dia 31.",
-      "t": "Última PTAX de 2026 fica em R$ 5,6768 e vale também para 31/12",
-      "u": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/dolar-fecha-2026-com-ptax-de-r-56768-e-acumula-alta-anual-de-317/"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-30",
-      "f": "InfoMoney",
-      "r": "Queda do petróleo no exterior pesou sobre a estatal; mercado acompanhou dados de contas públicas e emprego formal.",
-      "t": "Ibovespa oscila na última sessão do ano pressionado por Petrobras",
-      "u": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/"
-    },
-    {
-      "c": "Algodão",
-      "d": "2026-12-30",
-      "f": "Safras & Mercado",
-      "r": "Analista prevê que preços devolvam parte dos ganhos de 2026; contrato dez/27 em NY negocia cerca de 10 centavos abaixo do spot.",
-      "t": "El Niño mais fraco pode ampliar oferta mundial de algodão em 2027",
-      "u": "https://safras.com.br/enfraquecimento-do-el-nino-e-clima-mais-favoravel-podem-impulsionar-producao-mundial-de-algodao-em-2027"
-    },
-    {
-      "c": "Economia",
-      "d": "2026-12-28",
-      "f": "Bloomberg Línea",
-      "r": "Último Focus de 2026 aponta Selic de 12,75% no fim de 2027, IPCA de 5,38% e dólar a R$ 5,55.",
-      "t": "Mercado projeta Selic a 12,75% e dólar a R$ 5,55 em 2027",
-      "u": "https://www.bloomberglinea.com.br/brasil/em-ultimo-boletim-focus-do-ano-economistas-projetam-selic-em-1275-em-2027/"
-    }
-  ]
+ "itens": [
+  {
+   "c": "Algodão",
+   "d": "2026-12-31",
+   "f": "Paraná Urgente",
+   "r": "Contrato março/27 encerrou o ano a 84,32 centavos por libra-peso; cacau, café e açúcar também oscilaram na ICE.",
+   "t": "Algodão recua 0,22% em NY no último pregão de 2026",
+   "u": "https://www.paranaurgente.com.br/noticia/bolsa-de-nova-york-encerra-o-ano-de-2026-com-variacoes-nas-commodities-agricolas"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-31",
+   "f": "CenárioMT",
+   "r": "Indicador Cepea/Esalq subiu 32,4% no ano até 23/12; exportações de 3,24 milhões de toneladas até dezembro superam todo o volume de 2025.",
+   "t": "Pluma valoriza 32,4% em 2026 mesmo com safra recorde",
+   "u": "https://cenariomt.com.br/agro/preco-do-algodao-acumula-alta-de-324-em-2026-apesar-de-producao-recorde/"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-31",
+   "f": "The Motley Fool",
+   "r": "S&P 500 recuou 0,9% e Nasdaq 0,96%; petróleo subiu cerca de 6% com temor de ataques dos EUA ao Irã e tarifa sobre cobre.",
+   "t": "Wall Street cai no último pregão de 2026 com petróleo em forte alta",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-31",
+   "f": "Price Futures Group",
+   "r": "Contrato março/27 recuperou-se na quarta, mas a tendência gráfica segue de baixa; suportes em 82,00 e 80,90 centavos.",
+   "t": "Algodão em NY mantém viés de baixa apesar de repique",
+   "u": "https://blog.pricegroup.com/2026/12/31/softs-report-12-31-2026/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-30",
+   "f": "Sim Notícias (CNN Brasil)",
+   "r": "Contrato março/27 recuperou parte das perdas recentes na quarta; café também avançou, enquanto o cacau caiu mais de 3%.",
+   "t": "Algodão sobe 1,78% em Nova York e fecha a 84,51 centavos",
+   "u": "https://simnoticias.com.br/cnn-brasil/cacau-cai-mais-de-3-em-nova-york-cafe-e-algodao-sobem/"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-30",
+   "f": "Investing.com (Reuters)",
+   "r": "Moeda americana acumulou alta de 4,34% no ano; PTAX de venda ficou em R$ 5,6768 e o contrato futuro de fevereiro subia perto de 1%.",
+   "t": "Dólar sobe 0,89% no último pregão e fecha 2026 a R$ 5,7270",
+   "u": "https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-089-a-r57270-na-venda-2162982"
+  },
+  {
+   "c": "Câmbio",
+   "d": "2026-12-30",
+   "f": "Jornal de Brasília",
+   "r": "Dólar acumulou alta de 3,17% no ano pela PTAX; sem mercado nem expediente bancário ao público no dia 31.",
+   "t": "Última PTAX de 2026 fica em R$ 5,6768 e vale também para 31/12",
+   "u": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/dolar-fecha-2026-com-ptax-de-r-56768-e-acumula-alta-anual-de-317/"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-30",
+   "f": "InfoMoney",
+   "r": "Queda do petróleo no exterior pesou sobre a estatal; mercado acompanhou dados de contas públicas e emprego formal.",
+   "t": "Ibovespa oscila na última sessão do ano pressionado por Petrobras",
+   "u": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/"
+  },
+  {
+   "c": "Algodão",
+   "d": "2026-12-30",
+   "f": "Safras & Mercado",
+   "r": "Analista prevê que preços devolvam parte dos ganhos de 2026; contrato dez/27 em NY negocia cerca de 10 centavos abaixo do spot.",
+   "t": "El Niño mais fraco pode ampliar oferta mundial de algodão em 2027",
+   "u": "https://safras.com.br/enfraquecimento-do-el-nino-e-clima-mais-favoravel-podem-impulsionar-producao-mundial-de-algodao-em-2027"
+  },
+  {
+   "c": "Economia",
+   "d": "2026-12-28",
+   "f": "Bloomberg Línea",
+   "r": "Último Focus de 2026 aponta Selic de 12,75% no fim de 2027, IPCA de 5,38% e dólar a R$ 5,55.",
+   "t": "Mercado projeta Selic a 12,75% e dólar a R$ 5,55 em 2027",
+   "u": "https://www.bloomberglinea.com.br/brasil/em-ultimo-boletim-focus-do-ano-economistas-projetam-selic-em-1275-em-2027/"
+  }
+ ]
 }
